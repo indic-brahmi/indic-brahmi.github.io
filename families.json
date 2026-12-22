@@ -1,0 +1,308 @@
+{
+  "Brahmi": {
+    "script": "Brahmi",
+    "display_code": "Brah",
+    "language": "und",
+    "stored_script": "Brah",
+    "source": "NotoSansBrahmi-Regular.ttf",
+    "desktop": "fonts/Brahmi.ttf",
+    "web": "fonts/Brahmi.woff2"
+  },
+  "Malayalam-Brahmi": {
+    "script": "Malayalam",
+    "display_code": "Mlym",
+    "language": "ml",
+    "stored_script": "Brah",
+    "source": "NotoSerifMalayalam-VariableFont_wght.ttf",
+    "desktop": "fonts/Malayalam-Brahmi.ttf",
+    "web": "fonts/Malayalam-Brahmi.woff2"
+  },
+  "Grandhi-Brahmi": {
+    "script": "Grantha",
+    "display_code": "Gran",
+    "language": "sa",
+    "stored_script": "Brah",
+    "source": "NotoSansGrantha-Regular.ttf",
+    "desktop": "fonts/Grandhi-Brahmi.ttf",
+    "web": "fonts/Grandhi-Brahmi.woff2"
+  },
+  "Tamil-Brahmi": {
+    "script": "Tamil",
+    "display_code": "Taml",
+    "language": "ta",
+    "stored_script": "Brah",
+    "source": "NotoSansTamil-Regular.ttf",
+    "desktop": "fonts/Tamil-Brahmi.ttf",
+    "web": "fonts/Tamil-Brahmi.woff2"
+  },
+  "Telugu-Brahmi": {
+    "script": "Telugu",
+    "display_code": "Telu",
+    "language": "te",
+    "stored_script": "Brah",
+    "source": "NotoSansTelugu-Regular.ttf",
+    "desktop": "fonts/Telugu-Brahmi.ttf",
+    "web": "fonts/Telugu-Brahmi.woff2"
+  },
+  "Nagari-Brahmi": {
+    "script": "Devanagari",
+    "display_code": "Deva",
+    "language": "hi",
+    "stored_script": "Brah",
+    "source": "NotoSansDevanagari-Regular.ttf",
+    "desktop": "fonts/Nagari-Brahmi.ttf",
+    "web": "fonts/Nagari-Brahmi.woff2"
+  },
+  "Gurumukhi-Brahmi": {
+    "script": "Gurmukhi",
+    "display_code": "Guru",
+    "language": "pa",
+    "stored_script": "Brah",
+    "source": "NotoSansGurmukhi-Regular.ttf",
+    "desktop": "fonts/Gurumukhi-Brahmi.ttf",
+    "web": "fonts/Gurumukhi-Brahmi.woff2"
+  },
+  "Bengali-Brahmi": {
+    "script": "Bengali",
+    "display_code": "Beng",
+    "language": "bn",
+    "stored_script": "Brah",
+    "source": "NotoSansBengali-Regular.ttf",
+    "desktop": "fonts/Bengali-Brahmi.ttf",
+    "web": "fonts/Bengali-Brahmi.woff2"
+  },
+  "Assamese-Brahmi": {
+    "script": "Bengali",
+    "display_code": "Beng",
+    "language": "as",
+    "stored_script": "Brah",
+    "source": "NotoSansBengali-Regular.ttf",
+    "desktop": "fonts/Assamese-Brahmi.ttf",
+    "web": "fonts/Assamese-Brahmi.woff2"
+  },
+  "Tigalari-Brahmi": {
+    "script": "Tulu-Tigalari",
+    "display_code": "Tutg",
+    "language": "tcy",
+    "stored_script": "Brah",
+    "source": "Mallige_Unicode_v2.ttf",
+    "desktop": "fonts/Tigalari-Brahmi.ttf",
+    "web": "fonts/Tigalari-Brahmi.woff2"
+  },
+  "Meitei-Brahmi": {
+    "script": "Meetei Mayek",
+    "display_code": "Mtei",
+    "language": "mni",
+    "stored_script": "Brah",
+    "source": "NotoSansMeeteiMayek-Regular.ttf",
+    "desktop": "fonts/Meitei-Brahmi.ttf",
+    "web": "fonts/Meitei-Brahmi.woff2"
+  },
+  "Ahom-Brahmi": {
+    "script": "Ahom",
+    "display_code": "Ahom",
+    "language": "aho",
+    "stored_script": "Brah",
+    "source": "NotoSerifAhom-Regular.ttf",
+    "desktop": "fonts/Ahom-Brahmi.ttf",
+    "web": "fonts/Ahom-Brahmi.woff2"
+  },
+  "Chakma-Brahmi": {
+    "script": "Chakma",
+    "display_code": "Cakm",
+    "language": "ccp",
+    "stored_script": "Brah",
+    "source": "NotoSansChakma-Regular.ttf",
+    "desktop": "fonts/Chakma-Brahmi.ttf",
+    "web": "fonts/Chakma-Brahmi.woff2"
+  },
+  "Sylheti-Brahmi": {
+    "script": "Syloti Nagri",
+    "display_code": "Sylo",
+    "language": "syl",
+    "stored_script": "Brah",
+    "source": "NotoSansSylotiNagri-Regular.ttf",
+    "desktop": "fonts/Sylheti-Brahmi.ttf",
+    "web": "fonts/Sylheti-Brahmi.woff2"
+  },
+  "Lepcha-Brahmi": {
+    "script": "Lepcha",
+    "display_code": "Lepc",
+    "language": "lep",
+    "stored_script": "Brah",
+    "source": "NotoSansLepcha-Regular.ttf",
+    "desktop": "fonts/Lepcha-Brahmi.ttf",
+    "web": "fonts/Lepcha-Brahmi.woff2"
+  },
+  "Limbu-Brahmi": {
+    "script": "Limbu",
+    "display_code": "Limb",
+    "language": "lif",
+    "stored_script": "Brah",
+    "source": "NotoSansLimbu-Regular.ttf",
+    "desktop": "fonts/Limbu-Brahmi.ttf",
+    "web": "fonts/Limbu-Brahmi.woff2"
+  },
+  "Tibetan-Brahmi": {
+    "script": "Tibetan",
+    "display_code": "Tibt",
+    "language": "bo",
+    "stored_script": "Brah",
+    "source": "NotoSerifTibetan-Regular.ttf",
+    "desktop": "fonts/Tibetan-Brahmi.ttf",
+    "web": "fonts/Tibetan-Brahmi.woff2"
+  },
+  "Saurashtra-Brahmi": {
+    "script": "Saurashtra",
+    "display_code": "Saur",
+    "language": "saz",
+    "stored_script": "Brah",
+    "source": "NotoSansSaurashtra-Regular.ttf",
+    "desktop": "fonts/Saurashtra-Brahmi.ttf",
+    "web": "fonts/Saurashtra-Brahmi.woff2"
+  },
+  "Tirhuta-Brahmi": {
+    "script": "Tirhuta",
+    "display_code": "Tirh",
+    "language": "mai",
+    "stored_script": "Brah",
+    "source": "NotoSansTirhuta-Regular.ttf",
+    "desktop": "fonts/Tirhuta-Brahmi.ttf",
+    "web": "fonts/Tirhuta-Brahmi.woff2"
+  },
+  "Kannada-Brahmi": {
+    "script": "Kannada",
+    "display_code": "Knda",
+    "language": "kn",
+    "stored_script": "Brah",
+    "source": "NotoSansKannada-Regular.ttf",
+    "desktop": "fonts/Kannada-Brahmi.ttf",
+    "web": "fonts/Kannada-Brahmi.woff2"
+  },
+  "Gujarati-Brahmi": {
+    "script": "Gujarati",
+    "display_code": "Gujr",
+    "language": "gu",
+    "stored_script": "Brah",
+    "source": "NotoSansGujarati-Regular.ttf",
+    "desktop": "fonts/Gujarati-Brahmi.ttf",
+    "web": "fonts/Gujarati-Brahmi.woff2"
+  },
+  "Odia-Brahmi": {
+    "script": "Odia",
+    "display_code": "Orya",
+    "language": "or",
+    "stored_script": "Brah",
+    "source": "NotoSansOriya-Regular.ttf",
+    "desktop": "fonts/Odia-Brahmi.ttf",
+    "web": "fonts/Odia-Brahmi.woff2"
+  },
+  "Masaram-Gondi-Brahmi": {
+    "script": "Masaram Gondi",
+    "display_code": "Gonm",
+    "language": "gon",
+    "stored_script": "Brah",
+    "source": "IBSansMasaramGondi-Regular.ttf",
+    "desktop": "fonts/Masaram-Gondi-Brahmi.ttf",
+    "web": "fonts/Masaram-Gondi-Brahmi.woff2"
+  },
+  "Gunjala-Gondi-Brahmi": {
+    "script": "Gunjala Gondi",
+    "display_code": "Gong",
+    "language": "gon",
+    "stored_script": "Brah",
+    "source": "IBSansGunjalaGondi-Regular.ttf",
+    "desktop": "fonts/Gunjala-Gondi-Brahmi.ttf",
+    "web": "fonts/Gunjala-Gondi-Brahmi.woff2"
+  },
+  "Warang-Citi-Brahmi": {
+    "script": "Warang Citi",
+    "display_code": "Wara",
+    "language": "hoc",
+    "stored_script": "Brah",
+    "source": "NotoSansWarangCiti-Regular.ttf",
+    "desktop": "fonts/Warang-Citi-Brahmi.ttf",
+    "web": "fonts/Warang-Citi-Brahmi.woff2"
+  },
+  "Ol-Chiki-Brahmi": {
+    "script": "Ol Chiki",
+    "display_code": "Olck",
+    "language": "sat",
+    "stored_script": "Brah",
+    "source": "NotoSansOlChiki-Regular.ttf",
+    "desktop": "fonts/Ol-Chiki-Brahmi.ttf",
+    "web": "fonts/Ol-Chiki-Brahmi.woff2"
+  },
+  "Nag-Mundari-Brahmi": {
+    "script": "Nag Mundari",
+    "display_code": "Nagm",
+    "language": "unr",
+    "stored_script": "Brah",
+    "source": "IBSansNagMundari-Regular.ttf",
+    "desktop": "fonts/Nag-Mundari-Brahmi.ttf",
+    "web": "fonts/Nag-Mundari-Brahmi.woff2"
+  },
+  "Ol-Onal-Brahmi": {
+    "script": "Ol Onal",
+    "display_code": "Onao",
+    "language": "unr",
+    "stored_script": "Brah",
+    "source": "NotoSerifOlOnal-Regular.ttf",
+    "desktop": "fonts/Ol-Onal-Brahmi.ttf",
+    "web": "fonts/Ol-Onal-Brahmi.woff2"
+  },
+  "Tolong-Siki-Brahmi": {
+    "script": "Tolong Siki",
+    "display_code": "Tols",
+    "language": "kru",
+    "stored_script": "Brah",
+    "source": "IBTolongSikiDraft.ttf",
+    "desktop": "fonts/Tolong-Siki-Brahmi.ttf",
+    "web": "fonts/Tolong-Siki-Brahmi.woff2"
+  },
+  "Sora-Sompeng-Brahmi": {
+    "script": "Sora Sompeng",
+    "display_code": "Sora",
+    "language": "srb",
+    "stored_script": "Brah",
+    "source": "NotoSansSoraSompeng-Regular.ttf",
+    "desktop": "fonts/Sora-Sompeng-Brahmi.ttf",
+    "web": "fonts/Sora-Sompeng-Brahmi.woff2"
+  },
+  "Kodava-Brahmi": {
+    "script": "Kodava Lipi",
+    "display_code": "Qaaa",
+    "language": "kfa",
+    "stored_script": "Brah",
+    "source": "IBKodavaDraft.ttf",
+    "desktop": "fonts/Kodava-Brahmi.ttf",
+    "web": "fonts/Kodava-Brahmi.woff2"
+  },
+  "Wancho-Brahmi": {
+    "script": "Wancho",
+    "display_code": "Wcho",
+    "language": "nnp",
+    "stored_script": "Brah",
+    "source": "NotoSansWancho-Regular.ttf",
+    "desktop": "fonts/Wancho-Brahmi.ttf",
+    "web": "fonts/Wancho-Brahmi.woff2"
+  },
+  "Tangsa-Brahmi": {
+    "script": "Tangsa",
+    "display_code": "Tnsa",
+    "language": "nst",
+    "stored_script": "Brah",
+    "source": "NotoSansTangsa-Regular.ttf",
+    "desktop": "fonts/Tangsa-Brahmi.ttf",
+    "web": "fonts/Tangsa-Brahmi.woff2"
+  },
+  "Toto-Brahmi": {
+    "script": "Toto",
+    "display_code": "Toto",
+    "language": "txo",
+    "stored_script": "Brah",
+    "source": "NotoSerifToto-Regular.ttf",
+    "desktop": "fonts/Toto-Brahmi.ttf",
+    "web": "fonts/Toto-Brahmi.woff2"
+  }
+}

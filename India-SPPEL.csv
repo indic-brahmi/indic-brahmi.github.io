@@ -1,0 +1,118 @@
+﻿SPPEL no,Name in programme,Zone,Possible related record,Related ISO code or Glottocode,Script leads to verify,Brahmi display candidates
+1,Lamongse,Andaman & Nicobar,,,,
+2,Luro,Andaman & Nicobar,,,,
+3,Mout,Andaman & Nicobar,,,,
+4,Onge,Andaman & Nicobar,Önge,oon,Devanagari,Nagari-Brahmi
+5,Pu,Andaman & Nicobar,Car Nicobarese,caq,Latin,
+6,Sanenyo,Andaman & Nicobar,,,,
+7,Sentilese,Andaman & Nicobar,,,,
+8,Shompen,Andaman & Nicobar,Shom Peng,sii,Latin,
+9,Takahanyilang,Andaman & Nicobar,,,,
+10,Bhunjia,East Central Zone,Bhunjia,bhu,Devanagari,Nagari-Brahmi
+11,Binjhia / Birjia / Brijia,East Central Zone,,,,
+12,Birhor,East Central Zone,Birhor,biy,Devanagari,Nagari-Brahmi
+13,Bodo Gadaba / Gutob,East Central Zone,Bodo Gadaba,gbj,Odia,Odia-Brahmi
+14,Bondo,East Central Zone,Bondo,bfw,Odia,Odia-Brahmi
+15,Dhimal,East Central Zone,Dhimal,dhi,Devanagari,Nagari-Brahmi
+16,Didayi / Gata,East Central Zone,Gata',gaq,Odia,Odia-Brahmi
+17,Gorum,East Central Zone,Gorum-Parenga,pcj,Telugu,Telugu-Brahmi
+18,Holiya,East Central Zone,Holiya,hoy,Devanagari,Nagari-Brahmi
+19,Manda,East Central Zone,Manda (India),mha,,
+20,Mru,East Central Zone,Mru,mro,Latin | Mro,
+21,Parenga,East Central Zone,Gorum-Parenga,pcj,Telugu,Telugu-Brahmi
+22,Tharua,East Central Zone,,,,
+23,Thoti,East Central Zone,,,,
+24,Toto,East Central Zone,Toto,txo,Bengali–Assamese | Devanagari | Toto,Bengali-Brahmi | Nagari-Brahmi | Toto-Brahmi
+25,Aimol,North East Zone,Aimol,aim,Latin,
+26,Atong,North East Zone,Atong (India),aot,Bengali–Assamese | Latin,Bengali-Brahmi
+27,Bagi,North East Zone,,,,
+28,Baite / Biate,North East Zone,Biete,biu,Latin,
+29,Bangro,North East Zone,Bangru,bang1369,,
+30,Bawm,North East Zone,Bawm Chin,bgr,Latin,
+31,Chinz / Zyphe,North East Zone,Zyphe,zyp,Latin,
+32,Chiru,North East Zone,Chiru,cdf,Bengali–Assamese | Latin,Bengali-Brahmi
+33,Chothe,North East Zone,Chothe,nct,Bengali–Assamese | Latin,Bengali-Brahmi
+34,Darlong,North East Zone,Darlong,dln,Latin,
+35,Dirang Monpa,North East Zone,,,,
+36,Gurung,North East Zone,Gurung,gvr,Devanagari | Gurung Khema | Latin,Nagari-Brahmi
+37,Kagate,North East Zone,,,,
+38,Kami / Khami,North East Zone,,,,
+39,Khamba,North East Zone,Khamba,kbg,Tibetan,Tibetan-Brahmi
+40,Khamiyang,North East Zone,Khamyang,ksu,Myanmar,
+41,Khampti,North East Zone,Khamti,kht,Myanmar,
+42,Koireng,North East Zone,Koireng,nkd,Latin,
+43,Komkar,North East Zone,,,,
+44,Kongbo,North East Zone,,,,
+45,Lamgang,North East Zone,Lamkang,lmk,Latin | Myanmar,
+46,Liju,North East Zone,Lisu,lis,Latin | Lisu,
+47,Mara,North East Zone,Mara,mrh,Latin,
+48,Meyor / Zakhring,North East Zone,Zakhring,zkr,,
+49,Moyon,North East Zone,Moyon,nmo,Bengali–Assamese | Latin,Bengali-Brahmi
+50,Mukhiya / Sunuwar,North East Zone,,,,
+51,Naa,North East Zone,,,,
+52,Newar / Pradhan,North East Zone,Kathmandu Valley Newari,new,Devanagari | Newa | Ranjana,Nagari-Brahmi
+53,Newari,North East Zone,Kathmandu Valley Newari,new,Devanagari | Newa | Ranjana,Nagari-Brahmi
+54,Phakial / Tai Phake,North East Zone,Phake,phk,Myanmar,
+55,Puroik / Sulung,North East Zone,Eastern Puroik,suv,Bengali–Assamese | Devanagari | Latin,Bengali-Brahmi | Nagari-Brahmi
+56,Purum,North East Zone,Purum,pub,Latin,
+57,Ralte,North East Zone,Ralte,ral,,
+58,Ranglong,North East Zone,Halam,rnl,Latin,
+59,Sherdukpen,North East Zone,Sherdukpen,sdp,,
+60,Simong,North East Zone,,,,
+61,Singpho,North East Zone,Northern Jinghpaw,sgp,Latin,
+62,Tangam,North East Zone,Tangam,tang1377,,
+63,Tarao,North East Zone,Tarao,tro,Latin,
+64,Thapa,North East Zone,,,,
+65,Uchai,North East Zone,,,,
+66,Yobin / Yobinliju,North East Zone,Lisu,lis,Latin | Lisu,
+67,Zakhring,North East Zone,Zakhring,zkr,,
+68,Chinali,Northern Zone,Chinali,cih,Devanagari,Nagari-Brahmi
+69,Darmiya,Northern Zone,Darma,drd,,
+70,Gahri,Northern Zone,Bunan,bfu,Takri | Tibetan,Tibetan-Brahmi
+71,Jad,Northern Zone,Jad,jda,Tibetan,Tibetan-Brahmi
+72,Jangali,Northern Zone,,,,
+73,Jangshung,Northern Zone,Jangshung,jna,Takri,
+74,Kanashi / Malani,Northern Zone,Kanashi,xns,,
+75,Rongpo,Northern Zone,Rongpo,rnp,,
+76,Spiti,Northern Zone,Spiti Bhoti,spt,Tibetan,Tibetan-Brahmi
+77,Balastin,Northern Zone,,,,
+78,Bateri,Northern Zone,Bateri,btv,Devanagari,Nagari-Brahmi
+79,Beda,Northern Zone,,,,
+80,Bhadraliam,Northern Zone,,,,
+81,Dargari,Northern Zone,,,,
+82,Gojapuri,Northern Zone,,,,
+83,Hassadi,Northern Zone,,,,
+84,Khana,Northern Zone,,,,
+85,Khasha / Khash,Northern Zone,,,,
+86,Kushwahi,Northern Zone,,,,
+87,Masidi,Northern Zone,,,,
+88,Meshabi,Northern Zone,,,,
+89,Paddari,Northern Zone,,,,
+90,Sian,Northern Zone,,,,
+91,Siram,Northern Zone,,,,
+92,Tehgul,Northern Zone,,,,
+93,Arandan,Southern Zone,,,,
+94,Eravallan,Southern Zone,Eravallan,era,Tamil,Tamil-Brahmi
+95,Hakkipikki,Southern Zone,,,,
+96,Jenu Kurumba,Southern Zone,Jennu Kurumba,xuj,Tamil,Tamil-Brahmi
+97,Kadar,Southern Zone,Kadar,kej,,
+98,Kaniker Gotti,Southern Zone,,,,
+99,Kutiya,Southern Zone,,,,
+100,Malaimalasar,Southern Zone,Mala Malasar,ima,,
+101,Malasar,Southern Zone,Malasar,ymr,,
+102,Malayan,Southern Zone,,,,
+103,Mannan,Southern Zone,Mannan,mjv,Malayalam,Malayalam-Brahmi
+104,Moopan,Southern Zone,,,,
+105,Muduga,Southern Zone,Muduga,udg,Malayalam,Malayalam-Brahmi
+106,Muduvan,Southern Zone,Muthuvan,muv,Tamil,Tamil-Brahmi
+107,Paliya,Southern Zone,Paliyan,pcf,Malayalam,Malayalam-Brahmi
+108,Puliya,Southern Zone,,,,
+109,Siddi,Southern Zone,,,,
+110,Soliga,Southern Zone,Sholaga,sle,Kannada | Tamil,Kannada-Brahmi | Tamil-Brahmi
+111,Toda,Southern Zone,Toda,tcx,Tamil,Tamil-Brahmi
+112,Urali,Southern Zone,Urali of Idukki,url,,
+113,Baradi,West Central Zone,,,,
+114,Bhala,West Central Zone,,,,
+115,Bharwad / Bharwadi,West Central Zone,,,,
+116,Diwehi,West Central Zone,Dhivehi,div,Dives Akuru | Thaana,
+117,Nihali,West Central Zone,Nihali,nll,Devanagari,Nagari-Brahmi

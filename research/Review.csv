@@ -1,0 +1,46 @@
+﻿Language record,Key,Script focus,Reader review needed,Glottocode,Related Census and SPPEL labels
+Manipuri,mni,Meetei Mayek,Meitei / Meetei. Review final lonsum letters and modern versus historical spelling.,mani1292,A12 Manipuri
+Ahom,aho,Ahom,Tai Ahom. Heritage and revival use. Native-speaker vitality and script use are separate questions.,ahom1240,
+Chakma,ccp,Chakma,Census mother tongue under Bengali. Check the inherent vowel and final signs with Chakma readers.,chak1266,Chakma under Bengali
+Sylheti,syl,Syloti Nagri,Sylheti / Siloti. Compare Syloti Nagri with current writing practices in the Barak Valley.,sylh1242,
+Lepcha,lep,Lepcha,Róng. Check final signs and medial consonants. The display currently covers a subset of clusters.,lepc1244,B56 Lepcha
+Limbu,lif,Limbu,"Yakthung / Sirijonga. Review long vowels, final signs and medial combinations.",limb1266,B58 Limbu
+Leh Ladakhi,lbj,Tibetan,Ladakhi. Test local spelling and stacking conventions with Ladakhi readers.,lada1244,B51 Ladakhi
+Tibetan,bod,Tibetan,Tibetan. Check native orthography separately from Sanskrit-style transliteration.,tibe1272,B91 Tibetan
+Saurashtra,saz,Saurashtra,Census mother tongue under Gujarati. Check the Saurashtra script with community readers.,saur1248,Saurashtra/Saurashtri under Gujarati
+Maithili,mai,Tirhuta,Maithili. Tirhuta / Mithilakshar merits its own review alongside Devanagari.,mait1250,A10 Maithili
+Kodava,kfa,Kodava Lipi (project code),Kodava Lipi draft. Check vowel signs and the angular letterforms with Kodava readers. Qaaa is a private project label.,koda1255,Kodava under Coorgi/Kodagu | B15 Coorgi/Kodagu
+Santali,sat,Ol Chiki,Santali / Santhali. A scheduled language. Check the Ol Chiki alphabet in its own right.,sant1410,A18 Santali
+Ho,hoc,Warang Citi,"Ho. Review the Warang Citi alphabet, case distinctions and native word breaks.",hooo1248,B26 Ho
+Kurukh,kru,Tolong Siki,Kurukh / Oraon / Kurux. Evaluate Tolong Siki and document local alternatives.,kuru1301,B50 Kurukh/Oraon
+Mundari,unr,Nag Mundari | Ol Onal,Mundari Bani / Nag Mundari for Mundari. Ol Onal for Bhumij. The sources share a code here. Keep separate community reviews.,mund1320,B10 Bhumij | B70 Mundari
+Sora,srb,Sora Sompeng,Sora / Saora / Savara. Review Sora Sompeng. Verify which census returns correspond to Sora.,sora1254,B83 Savara
+Gondi,gon,Masaram Gondi | Gunjala Gondi,Gondi is a macrolanguage. Check Masaram Gondi and Gunjala Gondi separately for each variety.,,B22 Gondi
+Adilabad Gondi,wsg,Gunjala Gondi | Masaram Gondi,Adilabad Gondi. Validate each script with local readers.,utno1237,B22 Gondi
+Aheri Gondi,esg,Masaram Gondi,Aheri Gondi. Check regional script preference.,aher1237,B22 Gondi
+Northern Gondi,gno,,Northern Gondi. The macro record has several scripts. Establish the local choice independently.,nort2702,B22 Gondi
+Pangwa Naga,nst,Tangsa,Tangsa / Tangshang. Review local varieties and the treatment of tone.,tase1235,B89 Tangsa
+Wancho Naga,nnp,Wancho,Wancho. Review tone marks and native punctuation.,wanc1238,B95 Wancho
+Toto,txo,Toto,Toto. Seek contemporary school or community texts and confirm the preferred spelling.,toto1302,SPPEL 24 Toto
+Kudmali,kyw,Chisoi,Kudmali / Kurmali. Investigate Chisoi separately from regional scripts.,kudm1238,Kurmali Thar under Hindi
+Khamti,kht,Myanmar,Tai Khamti. Verify Khamti-specific letters and forms in Myanmar script.,kham1290,SPPEL 41 Khampti
+Aiton,aio,Myanmar,Tai Aiton. Review local Myanmar-script forms independently.,aito1238,
+Phake,phk,Myanmar,"Tai Phake. Verify Phake-specific forms, tones and use in Assam.",phak1238,SPPEL 54 Phakial / Tai Phake
+Khamyang,ksu,Myanmar,Tai Khamyang. Confirm present-day reading and teaching practices.,kham1291,SPPEL 40 Khamiyang
+Kok Borok,trp,,Kokborok / Kok Borok. Census label Kokbarak under Tripuri. Evaluate Bengali and Roman orthographies separately.,kokb1239,Kokbarak under Tripuri | B92 Tripuri
+Kui (India),kxu,,Kui. Check Odia-based spelling and local extensions.,kuii1252,B48 Kui
+Bhili,bhb,,Bhili. Identify the variety and local spelling before choosing between scripts.,bhil1251,B8 Bhili/Bhilodi
+Khasi,kha,,"Khasi. Review the Latin orthography, including its diacritics.",khas1269,B33 Khasi
+Garo,grt,,Garo / A·chik. Check the distinct spelling of the glottal stop.,garo1247,B21 Garo
+Mizo,lus,,Mizo / Lushai. Review diacritics and tone conventions in Latin script.,lush1249,B60 Lushai/Mizo
+Korku,kfq,,Korku. Verify spelling conventions in Devanagari.,kork1243,B45 Korku
+Bhojpuri,bho,,Bhojpuri. Census mother tongue under Hindi. Separate contemporary Devanagari use from the Kaithi tradition.,bhoj1244,Bhojpuri under Hindi
+Awadhi,awa,,Awadhi. Census mother tongue under Hindi. Review present-day use of the listed scripts.,awad1243,Awadhi under Hindi
+Magahi,mag,,Magahi. Census mother tongue under Hindi. Separate current and heritage uses.,maga1260,Magadhi/Magahi under Hindi
+Rajasthani,raj,,Rajasthani. Census mother tongue under Hindi. Check individual varieties before choosing sample texts.,,Rajasthani under Hindi
+Bori-Karko,adi,,Adi. Document Latin orthography and investigate community interest in Tani Lipi.,bori1243,B1 Adi
+Mising-Padam-Miri-Minyong,mrg,,Mising / Mishing. Investigate local spelling and Tani-script work separately.,misi1242,B65 Miri/Mishing
+Bodo-Mech,brx,,Bodo / Boro. A scheduled language. Check language-specific use of Devanagari.,bodo1269,A3 Bodo
+Kashmiri,kas,,Kashmiri. Evaluate Arabic-derived writing and Devanagari separately. Track Sharada as a separate tradition.,kash1277,A8 Kashmiri
+Sindhi,snd,,"Sindhi. Separate Arabic-derived, Devanagari and historical writing.",sind1272,A19 Sindhi
+Konkani (macrolanguage),kok,,Konkani. Cross-check the macrolanguage against regional varieties and community script preferences.,,A9 Konkani

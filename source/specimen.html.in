@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Use ISO 15919, ITRANS or Unicode input and see the same Brahmi text in 34 fonts. Copy Brahmi with its font or plain text in the selected script.">
+<title>Indic Brahmi · Rich text editor and 34 fonts</title>
+<link rel="icon" href="favicon.ico?v=4" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg?v=4" type="image/svg+xml" sizes="any">
+<style>
+@@FACES@@
+:root{--scriptFonts:system-ui,@@SCRIPT_FONTS@@,sans-serif}
+:root{--paper:#fbfaf4;--ink:#123e36;--clay:#9c421c;--muted:#4d5b55;--line:#c7cec3;--pine:#145447;--soft:#e9efe5;--mono:"SFMono-Regular",Menlo,Consolas,monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(18px,3.4vw,44px) clamp(15px,4vw,58px);max-width:1220px;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,p,pre{margin:0}
+h1{font:normal clamp(36px,5vw,58px)/1.05 var(--serif);letter-spacing:-.04em}
+h2{font:normal 25px/1.25 var(--serif)}
+header{padding-bottom:15px;border-bottom:2px solid var(--ink)}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.tag{font:12px/1.4 var(--mono);color:var(--muted)}
+header .tag,.cap{font:12px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.075em}
+header .tag{color:var(--clay);text-align:right}
+.lead{margin:14px 0 20px;color:#324d46}
+button,textarea,select{color:inherit;font:inherit}
+button,select,summary{cursor:pointer}
+button,select{background:var(--paper);border:1px solid #a6b6ae;font-size:14px;padding:7px 13px;border-radius:5px}
+button:hover,select:hover{background:var(--soft)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+#tester{border:1px solid var(--line);border-radius:8px;background:#fffef9;padding:15px clamp(13px,2.4vw,26px)}
+.ctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#copy,.primary{background:var(--pine);border-color:var(--pine);color:white}
+#copy:hover,.primary:hover{background:#0c4236}
+#copy:disabled{opacity:.55;cursor:default}
+textarea{display:block;resize:vertical;width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:5px;background:var(--paper);font-size:inherit;line-height:1.7;text-align:start;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
+#previewHead{gap:6px;margin-top:12px}
+#previewHead .ctl{gap:7px}
+#previewHead button{background:white;color:var(--pine);border-color:#92afa4;min-height:36px}
+#previewHead button:enabled:hover{background:var(--soft)}
+#raw{font-family:"Brahmi",serif;margin:7px 0 8px}
+#raw:focus{outline:2px solid var(--pine);outline-offset:1px}
+#codes{font:13px/1.5 var(--mono);color:var(--muted);overflow-wrap:anywhere;max-height:66px;overflow:auto}
+#grid .cardActions{gap:4px 10px;justify-content:center}
+.nativeCopy{font-size:14px;background:transparent;color:var(--pine);padding:5px 8px;border-color:transparent;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#91a79c}
+.nativeCopy:not(:disabled):hover{border-color:var(--line)}
+#nativeStatus{overflow-wrap:anywhere;white-space:pre-wrap}
+#presets{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;gap:7px}
+#presets .cap{margin-right:5px}
+#presets button{background:transparent;border:1px solid transparent;font:18px/1.35 var(--serif);padding:4px 10px}
+#presets button:hover{border-color:var(--line)}
+#presets button[aria-pressed=true]{background:var(--soft);border-color:var(--pine)}
+#compare{margin:24px 0 0;gap:12px}
+#compare .ctl{gap:8px 15px}
+#fontHelpText{margin:7px 0 13px}
+#fontDownloadStatus{margin:0 0 10px}
+.fontDownload{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:underline;text-decoration-color:#83a59a;text-underline-offset:4px;min-height:28px}
+.fontDownload:hover,.fontDownload:focus-visible{color:var(--clay);text-decoration-color:currentColor}
+.fontDownload svg{width:16px;height:16px;flex:none}
+#allFonts{border:1px solid var(--pine);border-radius:6px;background:var(--pine);color:white;padding:8px 13px;font:550 14px/1.4 system-ui,sans-serif;text-decoration:none;gap:8px}
+#allFonts:hover,#allFonts:focus-visible{background:#0c4236}
+#allFonts small{font:12px/1.4 var(--mono);color:#e5f4ec;padding-left:9px;border-left:1px solid #7da59a}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1.5px solid var(--ink)}
+article{padding:14px 18px 12px;min-width:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+article:nth-child(3n){border-right:0}
+article:last-child{border-bottom:0}
+article:first-child{color:var(--clay)}
+article[data-current]{background:#f1f1e6}
+h3{font:normal 14px/1.5 var(--mono)}
+.print{display:flex;align-items:center;justify-content:center;min-height:102px;padding:8px 2px 2px;font-size:clamp(42px,5.25vw,63px);line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap;text-align:center}
+#grid.word .print{font-size:clamp(25px,3.2vw,39px)}
+#grid.long .print{font-size:clamp(21px,2.45vw,31px)}
+#grid.prose{grid-template-columns:minmax(0,1fr)}
+#grid.prose article{border-right:0;border-bottom:1px solid var(--line)}
+#grid.prose .print{font-size:27px;justify-content:flex-start;text-align:left;max-height:270px;overflow:auto;align-items:flex-start}
+.hint,details p,footer{font-size:14px;color:var(--muted)}
+.hint{margin-top:9px}
+.warn{font-size:14px;margin:8px 0;color:var(--clay)}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
+details p{margin-top:9px;max-width:92ch}
+summary{font-weight:550;color:var(--pine)}
+footer{margin-top:20px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 var(--mono);margin-top:12px}
+@media(max-width:850px){
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #grid article{border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+ #grid article:nth-child(2n),#grid.prose article{border-right:0}
+ #grid article:last-child{border-bottom:0}
+}
+@media(max-width:550px){
+ header .tag{max-width:95px;font-size:10px}
+ .lead{font-size:15px}
+ #grid{grid-template-columns:minmax(0,1fr)}
+ #grid article{border-right:0;padding:12px}
+ #grid .print{min-height:70px}
+ #presets{gap:4px}
+ #presets button{padding:4px 7px}
+ #compare .tag{display:none}
+ .ctl .cap{font-size:11px}
+ .ctl select{max-width:100%}
+}
+@@EDITOR_CSS@@
+@@LATIN_CSS@@
+</style>
+</head>
+<body>
+<header class="row" id="home">
+<h1><a href="#home">Indic Brahmi</a></h1>
+<nav aria-label="Main">
+<a href="#document">Editor</a>
+<a href="#compare">All 34 fonts</a>
+<a href="about.html" target="_blank" rel="noopener" aria-label="About (opens in a new tab)">About</a>
+<a href="https://rahul.gopinath.org" target="_blank" rel="noopener" aria-label="Contact (opens in a new tab)">Contact</a>
+</nav>
+</header>
+<main>
+<p class="lead">Choose a display font and type below the preview. Copy Brahmi keeps the font. Copy Unicode gives you plain text in the displayed script.</p>
+<section id="tester" aria-label="Font switcher">
+<div class="row">
+<div class="ctl"><label for="family" class="cap">Display font</label><select id="family">@@CHOICES@@</select></div>
+<div class="ctl">
+<button type="button" id="insert" class="primary">Insert in editor</button></div>
+</div>
+<div id="previewHead" class="row">
+<label class="cap" for="raw">Brahmi preview</label>
+<div class="ctl">
+<button type="button" id="copy" aria-live="polite" title="Copy Brahmi characters with the selected display font">Copy Brahmi</button>
+<button type="button" id="copyNative" title="Copy the preview as plain Unicode text in the displayed script">Copy Unicode</button>
+<button type="button" id="clearPreview" aria-label="Clear Brahmi preview and input">Clear</button>
+</div>
+</div>
+<textarea id="raw" rows="4" wrap="soft" lang="und-Brah" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" aria-label="Editable Brahmi text" aria-describedby="codes">𑀓𑀺</textarea>
+<p id="codes">U+11013 · U+1103A</p>
+<p class="hint" id="nativeStatus" role="status" hidden></p>
+<p class="warn" id="copyHelp" hidden role="status"></p>
+<p class="hint" id="kept" hidden role="status"></p>
+<p class="warn" id="warning" hidden role="status"></p>
+<p class="warn" id="load" hidden role="status"></p>
+<div class="row latinTop">
+<div class="ctl">
+<label class="cap" for="latin">Input</label>
+<div class="schemes" role="group" aria-label="Input mode">
+<button type="button" id="useISO" aria-pressed="true">ISO 15919</button>
+<button type="button" id="useITRANS" aria-pressed="false">ITRANS</button>
+<button type="button" id="useUnicode" aria-pressed="false">Unicode</button>
+</div>
+</div>
+<div class="ctl">
+<label class="mlMode" id="endingsControl" title="Use anusvara for a word ending in a vowel plus m, and chillu forms for final n, ṇ, r, l and ḷ"><input id="mlEndings" type="checkbox" aria-describedby="endingsHelp"> Malayalam endings</label>
+<button id="toggleKeys" type="button" aria-expanded="false" aria-controls="letterPanel">Special letters</button>
+<button id="clearLatin" type="button" aria-label="Clear input and Brahmi preview">Clear</button>
+</div>
+</div>
+<textarea id="latin" lang="und-Latn" rows="4" wrap="soft" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="Try ki, maḻa or śrī" aria-describedby="latinHint latinNote">ki</textarea>
+<p class="hint" id="unicodeHint" hidden>Paste text in its original script. You can change the display font without changing what you typed.</p>
+<div id="relatedRow" hidden>
+<span class="cap">Try</span>
+<div id="related" role="group" aria-label="Related letters in the display font"></div>
+<span class="cap" id="halfLabel" hidden>Half</span>
+<div id="halfLetters" role="group" aria-label="Half letters with virama" hidden></div>
+<span class="cap" id="chilluLabel" hidden>Chillu</span>
+<div id="chilluLetters" role="group" aria-label="Malayalam chillu letters" hidden></div>
+</div>
+<div id="itransTips" hidden>
+<span>ITRANS is case-sensitive. Use <b>A I U E O</b> for long vowels and <b>.h</b> for a final virama.</span>
+<label class="mlMode"><input type="checkbox" id="longEO"> Read e and o as long vowels</label>
+</div>
+<div id="letterPanel" hidden>
+<div id="latinKeys" role="group" aria-label="Insert a letter in Input"></div>
+<p id="latinHint">Type <b>ka</b> for a consonant with its inherent vowel, <b>k</b> for the bare consonant and <b>ki</b> for the syllable. Use <b>e o</b> for short vowels and <b>ē ō</b> for long ones. Separate letters with a colon in <b>a:i</b> or <b>k:ha</b>.</p>
+<p id="itransHint" hidden>Try <b>shrI</b> for śrī, <b>kShEtra</b> for kṣētra or <b>mazha</b> for maḻa. Type <b>ka</b> or final <b>k</b> for ka, <b>k.h</b> for k, <b>ch</b> for c and <b>Ch</b> for ch. Separate adjacent letters with an underscore, as in <b>a_i</b>.</p>
+<p>Type <b>:aum:</b>, <b>:om:</b> or <b>:swastika:</b> to insert the same sign. Finish with the closing colon or choose a suggestion. Brahmi shows the dotted swastika. Fonts with a local Om form show that form.</p>
+<p>In Malayalam-Brahmi, type <b>:sri:</b> for the handwritten ശ്രീ. For the usual form, type <b>śrī</b> in ISO or <b>shrI</b> in ITRANS.</p>
+<p>Choose <b>Half</b> to remove a consonant’s vowel. With Malayalam-Brahmi, type <b>r</b> and choose <b>ർ</b> from <b>Chillu</b>. The editor uses <b>r::</b> for this letter and accepts <b>r.h</b> for <b>ര്</b> with either transliteration scheme. Try <b>bhar:: gō</b> in ISO or <b>bhar:: gO</b> in ITRANS for ഭർ ഗോ.</p>
+<p id="endingsHelp">Use <b>ṁ</b> in ISO or <b>M</b> in ITRANS for anusvara. With Malayalam endings, <b>malayāḷam</b> or <b>malayALam</b> ends in ം and <b>avan</b> ends in ൻ. Changing the display font preserves the spelling.</p>
+</div>
+<p class="hint" role="status" id="latinNote" hidden></p>
+<div id="presets" class="ctl" role="group" aria-label="Samples"><span class="cap" id="sampleLabel">Try</span>@@EXAMPLES@@</div>
+<noscript>Enable JavaScript for live transliteration, font selection and editing.</noscript>
+</section>
+<section id="document" aria-labelledby="docTitle">
+<div class="row docHead"><h2 id="docTitle">Rich text editor</h2>
+<button type="button" id="example">Insert example</button></div>
+<div class="sheet">
+<div class="row docToolbar" role="group" aria-label="Document controls">
+<div class="ctl">
+<label class="cap" for="docFont">Font</label>
+<select id="docFont" aria-label="Font of the selection or the next text you type"></select>
+<button type="button" id="undo" title="Undo (⌘Z or Ctrl+Z)" disabled>Undo</button>
+<button type="button" id="redo" title="Redo (⌘⇧Z or Ctrl+Shift+Z)" disabled>Redo</button>
+</div>
+<div class="ctl">
+<button type="button" id="copyDoc" title="Copy the whole document with its fonts" disabled>Copy Rich Text</button>
+<button type="button" id="copyDocUnicode" aria-label="Copy document as Unicode" title="Copy the selection or the whole document, converting each font to its script" disabled>Copy Unicode</button>
+<button type="button" class="primary" id="saveDoc" title="Download an editable HTML file with the fonts embedded" disabled>Save HTML</button>
+</div>
+</div>
+<div id="paper" role="textbox" contenteditable="true" aria-multiline="true" aria-labelledby="docTitle" aria-describedby="docHint" spellcheck="false" autocapitalize="off" autocorrect="off" data-placeholder="Paste or type here…"></div>
+<div class="row docFoot"><span id="docHint">Select a word and search for a font. With no selection, the font applies to the next text you type.</span>
+<span class="tag" id="docStats">0 words</span></div>
+</div>
+<p id="docStatus" role="status" class="hint" hidden></p>
+<details id="docHelp"><summary>Copying and saving your document</summary>
+<p>Copy Unicode converts the selection, or the whole document if nothing is selected. Each run uses the script of its font. The document itself stays unchanged.</p>
+<p>Use ⌘C or Ctrl+C to copy a selection, or choose Copy Rich Text for the whole document with its fonts. Paste with ⌘V or Ctrl+V. Text from the samples keeps its font. Ordinary Unicode text in other languages stays in its original script.</p>
+<p>Save HTML downloads a copy of this page with your document and all 34 fonts. Reopen the file to continue editing. Save again to keep further changes. Closing the page discards unsaved edits.</p>
+<p>Copying into another app includes the font names. The app needs access to those fonts to show the same forms. Plain-text paste keeps the underlying characters.</p>
+</details>
+</section>
+<div id="compare" class="row">
+<div class="ctl"><h2>Compare all 34</h2><span class="tag">Stored script · Brah / 300</span></div>
+<a id="allFonts" class="fontDownload" href="Indic-Brahmi-Fonts.zip" download="Indic-Brahmi-Fonts.zip">@@DOWNLOAD_ICON@@ Download all fonts <small>ZIP · @@ZIP_SIZE@@</small></a>
+</div>
+<p id="fontHelpText" class="hint">Click a font name to download its TrueType (.ttf) file. Install it to use that font in other apps.</p>
+<p id="fontDownloadStatus" class="warn" role="status" hidden></p>
+<div id="grid">@@CARDS@@</div>
+<p class="hint">Use Copy Unicode for plain text in a card’s script. Selecting a sample and pressing ⌘C or Ctrl+C keeps the underlying Brahmi text and its font.</p>
+<details>
+<summary>What does the font change?</summary>
+<p>The text in every cell is identical. Copy Brahmi copies the whole field. Select text in a comparison sample and copy it to keep that sample’s font, or use + Insert to put the sample directly in your document. Rich-text editors can keep the font when you paste with source formatting. Plain-text editors get the underlying Brahmi characters. Search, spelling tools and assistive technology still receive Brahmi.</p>
+<p>The four-letter labels describe the display scripts. Grandhi uses Grantha forms, Nagari uses Devanagari, and Gurumukhi uses Gurmukhi. Tamil-Brahmi here displays modern Tamil. These are experimental correspondences. A letter with no counterpart keeps its Brahmi outline. Its dependent vowels and modifiers stay with it. The code list identifies direct matches to the Brahmi font. Tamil uses its conventional stop groups, so ka, kha, ga and gha share க. Some long conjuncts may show an explicit virama.</p>
+<p>Masaram and Gunjala are separate Gondi views. Nag Mundari is for Mundari and Ol Onal is for Bhumij. The Tolong Siki and Kodava Lipi drawings are drafts. Qaaa is a private project label for Kodava. Tone and local spelling still need reader review.</p>
+<p>For the Malayalam view, U+11035 gives ഴ. U+11070 after a supported consonant requests a chillu. This is a convention specific to this project.</p>
+</details>
+</main>
+<footer>
+<details><summary>Font credits and licence</summary><p>The collection uses Mallige Unicode by Prahlad Prasad Tantry, the Noto families listed below and two original draft designs. All 34 web fonts are embedded in this file.</p><pre>@@OFL@@</pre></details>
+</footer>
+<template id="fontPicker">
+<div class="fontPicker">
+<svg class="searchIcon" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.9"/><path d="m13 13 4.6 4.6"/></svg>
+<input type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" placeholder="Search fonts…" aria-describedby="fontHelp">
+<button type="button" class="showFonts" tabindex="-1" aria-label="Show fonts" aria-expanded="false"></button>
+<div class="fontPopup" hidden>
+<div role="listbox" class="fontChoices"></div>
+<div class="noFonts" hidden>No matching fonts</div>
+</div>
+<span class="visuallyHidden" role="status" aria-atomic="true"></span>
+</div>
+</template>
+<span id="fontHelp" hidden>Search by font, script or code. Use the arrow keys to browse, Enter to choose or Escape to cancel.</span>
+<script type="application/json" id="docData">[]</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const input = byId('raw'), family = byId('family'), grid = byId('grid');
+const copyButton = byId('copy');
+let documentSelection = () => null;
+const cells = [...document.querySelectorAll('.print')];
+const buttons = [...document.querySelectorAll('#presets button')];
+const hex = ch => 'U+' + ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
+const mappings = @@ENC@@;
+const chillus = @@CHILLU@@;
+@@ITRANS@@
+@@LATIN@@
+@@UNICODE_CODEC@@
+const scriptCodec=makeUnicodeCodec(@@UNICODE_MAPS@@);
+@@UNICODE_UI@@
+function notice(id, message) {
+  const el = byId(id);
+  el.textContent = message;
+  el.hidden = !message;
+}
+const retained = @@PRESERVED@@;
+function reportKept() {
+  const exact = retained[family.value] || '';
+  const labels = [...new Set(Array.from(input.value).filter(c => exact.includes(c)))].map(hex);
+  const text = labels.length ? 'Brahmi forms retained for ' + labels.slice(0,10).join(' · ') + (labels.length>10?' …':'') : '';
+  notice('kept',text);
+}
+function chooseFont() {
+  resetCopy();
+  reportKept();
+  input.style.fontFamily = '"' + family.value + '", serif';
+  latinInput.fontChanged();
+  unicodeView.update();
+  cells.forEach((cell,i) => cell.parentElement.toggleAttribute('data-current', i === family.selectedIndex));
+}
+function edit(fromInput=false) {
+  if (fromInput!==true) latinInput.readBrahmi(input.value);
+  reportKept();
+  const text = input.value, chars = Array.from(text);
+  const n = chars.length;
+  byId('codes').textContent = n ? chars.map(hex).join(' · ') : 'No characters';
+  grid.className = n > 15 || text.includes('\n') ? 'prose' : n > 6 ? 'long' : n > 3 ? 'word' : '';
+  for (const cell of cells) cell.textContent = text;
+  for (const button of buttons) button.setAttribute('aria-pressed', String(text === button.dataset.value));
+  copyButton.disabled = !n;
+  byId('insert').disabled = !n;
+  resetCopy();
+  unicodeView.update();
+  const other = chars.some(c => /\p{L}|\p{M}/u.test(c) && !/\p{Script=Brahmi}/u.test(c));
+  notice('warning',other && fromInput!==true ? 'Only Brahmi letters switch script. For ordinary script text, choose Unicode under Input and paste it there.' : '');
+}
+family.addEventListener('change',chooseFont);
+input.addEventListener('input',event=>{
+  if (!event?.isComposing) completeSymbols(input);
+  edit();
+});
+input.addEventListener('compositionend',()=>{completeSymbols(input);edit();});
+for (const button of buttons) button.addEventListener('click',() => {
+  input.value = button.dataset.value;
+  edit();
+});
+function resetCopy() {
+  copyButton.textContent = 'Copy Brahmi';
+  notice('copyHelp','');
+}
+// One clipboard item, rich representation first. Keep the stored Unicode
+// string intact, and never put unescaped editor input into HTML.
+function copyFormats(text, name) {
+  if (!text || !/^[A-Za-z][A-Za-z0-9-]*$/.test(name)) return null;
+  const body = text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+                   .replace(/\r\n?|\n/g,'<br>');
+  const html = '<span lang="und-Brah" style="font-family: \'' + name +
+               '\'; white-space: pre-wrap">' + body + '</span>';
+  return {'text/html':html, 'text/plain':text};
+}
+function selectedFormats() {
+  if (document.activeElement === input) {
+    return copyFormats(input.value.slice(input.selectionStart,input.selectionEnd),family.value);
+  }
+  if (document.activeElement === byId('latin') ||
+      document.activeElement?.getAttribute?.('role') === 'combobox') return null;
+  const selection = document.getSelection();
+  if (!selection || selection.isCollapsed || selection.rangeCount !== 1) return null;
+  const range = selection.getRangeAt(0);
+  const formatted = documentSelection(range);
+  if (formatted) return formatted;
+  const index = cells.findIndex(cell => cell.contains(range.commonAncestorContainer));
+  // Other page text and selections crossing different samples keep the
+  // browser's default rich copy, including any labels the reader selected.
+  if (index < 0) return null;
+  return copyFormats(range.toString(),family.options[index].value);
+}
+function fillClipboard(event, formats) {
+  if (!formats || !event.clipboardData || event.defaultPrevented) return false;
+  try {
+    for (const [type, value] of Object.entries(formats)) event.clipboardData.setData(type,value);
+    event.preventDefault();
+    return true;
+  } catch {
+    return false; // Leave the browser's normal copy action available.
+  }
+}
+// A native copy event also covers the context menu and Edit > Copy.
+document.addEventListener('copy',event => {
+  if (!event.defaultPrevented && fillClipboard(event,selectedFormats())) notice('copyHelp','');
+});
+function copyByEvent(formats, wholeField) {
+  // Some browsers restrict asynchronous clipboard writes on local files.
+  // Select the field only for a button click. Keep shortcut selections intact.
+  const previous = document.activeElement;
+  const {selectionStart,selectionEnd,selectionDirection} = input;
+  if (wholeField) {
+    input.focus({preventScroll:true});
+    input.select();
+  }
+  let supplied = false;
+  const provide = event => { supplied = fillClipboard(event,formats); };
+  document.addEventListener('copy',provide,true);
+  try {
+    return document.execCommand('copy') && supplied;
+  } catch {
+    return false;
+  } finally {
+    document.removeEventListener('copy',provide,true);
+    if (wholeField && supplied) {
+      input.setSelectionRange(selectionStart,selectionEnd,selectionDirection);
+      previous?.focus({preventScroll:true});
+    }
+  }
+}
+async function writeFormats(formats, fallback) {
+  try {
+    const data = {};
+    for (const [type,value] of Object.entries(formats)) data[type] = new Blob([value],{type});
+    await navigator.clipboard.write([new ClipboardItem(data)]);
+    return true;
+  } catch {
+    return fallback();
+  }
+}
+async function requestCopy(formats, wholeField) {
+  if (!formats) return;
+  const done = await writeFormats(formats,() => copyByEvent(formats,wholeField));
+  if (wholeField) copyButton.textContent = done ? 'Copied with font' : 'Copy Brahmi';
+  notice('copyHelp',done ? '' : 'Automatic copy was blocked. Use Edit → Copy on the selected text.');
+}
+copyButton.addEventListener('click',() => requestCopy(copyFormats(input.value,family.value),true));
+// macOS uses Command+C for the native copy event. Also accept literal
+// Control+C on a Mac, scoped to selections in the Brahmi editor and samples.
+document.addEventListener('keydown',event => {
+  if (event.defaultPrevented || event.isComposing || !event.ctrlKey || event.metaKey ||
+      event.altKey || event.shiftKey || event.key.toLowerCase() !== 'c' ||
+      !/Mac/i.test(navigator.platform)) return;
+  const formats = selectedFormats();
+  if (!formats) return;
+  event.preventDefault();
+  return requestCopy(formats,false);
+});
+chooseFont();
+edit();
+if (document.fonts) {
+  Promise.all([...family.options].map(async option => {
+    const loaded = await document.fonts.load('48px "'+option.value+'"','𑀓𑀺');
+    if (!loaded.length) throw new Error(option.value);
+  })).catch(() => notice('load','A font could not load. Open this file in a browser with embedded web fonts enabled.'));
+}
+</script>
+<script id="editorScript">
+@@PICKER@@
+@@EDITOR@@
+@@RELATED@@
+latinInput.init();
+unicodeView.installCards();
+@@BOOKMARKS@@
+</script>
+</body>
+</html>

@@ -1,0 +1,1913 @@
+{
+ "sppel": [
+  {
+   "n": 1,
+   "name": "Lamongse",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 2,
+   "name": "Luro",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 3,
+   "name": "Mout",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 4,
+   "name": "Onge",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 5,
+   "name": "Pu",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 6,
+   "name": "Sanenyo",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 7,
+   "name": "Sentilese",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 8,
+   "name": "Shompen",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 9,
+   "name": "Takahanyilang",
+   "area": "Andaman & Nicobar"
+  },
+  {
+   "n": 10,
+   "name": "Bhunjia",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 11,
+   "name": "Binjhia / Birjia / Brijia",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 12,
+   "name": "Birhor",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 13,
+   "name": "Bodo Gadaba / Gutob",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 14,
+   "name": "Bondo",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 15,
+   "name": "Dhimal",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 16,
+   "name": "Didayi / Gata",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 17,
+   "name": "Gorum",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 18,
+   "name": "Holiya",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 19,
+   "name": "Manda",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 20,
+   "name": "Mru",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 21,
+   "name": "Parenga",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 22,
+   "name": "Tharua",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 23,
+   "name": "Thoti",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 24,
+   "name": "Toto",
+   "area": "East Central Zone"
+  },
+  {
+   "n": 25,
+   "name": "Aimol",
+   "area": "North East Zone"
+  },
+  {
+   "n": 26,
+   "name": "Atong",
+   "area": "North East Zone"
+  },
+  {
+   "n": 27,
+   "name": "Bagi",
+   "area": "North East Zone"
+  },
+  {
+   "n": 28,
+   "name": "Baite / Biate",
+   "area": "North East Zone"
+  },
+  {
+   "n": 29,
+   "name": "Bangro",
+   "area": "North East Zone"
+  },
+  {
+   "n": 30,
+   "name": "Bawm",
+   "area": "North East Zone"
+  },
+  {
+   "n": 31,
+   "name": "Chinz / Zyphe",
+   "area": "North East Zone"
+  },
+  {
+   "n": 32,
+   "name": "Chiru",
+   "area": "North East Zone"
+  },
+  {
+   "n": 33,
+   "name": "Chothe",
+   "area": "North East Zone"
+  },
+  {
+   "n": 34,
+   "name": "Darlong",
+   "area": "North East Zone"
+  },
+  {
+   "n": 35,
+   "name": "Dirang Monpa",
+   "area": "North East Zone"
+  },
+  {
+   "n": 36,
+   "name": "Gurung",
+   "area": "North East Zone"
+  },
+  {
+   "n": 37,
+   "name": "Kagate",
+   "area": "North East Zone"
+  },
+  {
+   "n": 38,
+   "name": "Kami / Khami",
+   "area": "North East Zone"
+  },
+  {
+   "n": 39,
+   "name": "Khamba",
+   "area": "North East Zone"
+  },
+  {
+   "n": 40,
+   "name": "Khamiyang",
+   "area": "North East Zone"
+  },
+  {
+   "n": 41,
+   "name": "Khampti",
+   "area": "North East Zone"
+  },
+  {
+   "n": 42,
+   "name": "Koireng",
+   "area": "North East Zone"
+  },
+  {
+   "n": 43,
+   "name": "Komkar",
+   "area": "North East Zone"
+  },
+  {
+   "n": 44,
+   "name": "Kongbo",
+   "area": "North East Zone"
+  },
+  {
+   "n": 45,
+   "name": "Lamgang",
+   "area": "North East Zone"
+  },
+  {
+   "n": 46,
+   "name": "Liju",
+   "area": "North East Zone"
+  },
+  {
+   "n": 47,
+   "name": "Mara",
+   "area": "North East Zone"
+  },
+  {
+   "n": 48,
+   "name": "Meyor / Zakhring",
+   "area": "North East Zone"
+  },
+  {
+   "n": 49,
+   "name": "Moyon",
+   "area": "North East Zone"
+  },
+  {
+   "n": 50,
+   "name": "Mukhiya / Sunuwar",
+   "area": "North East Zone"
+  },
+  {
+   "n": 51,
+   "name": "Naa",
+   "area": "North East Zone"
+  },
+  {
+   "n": 52,
+   "name": "Newar / Pradhan",
+   "area": "North East Zone"
+  },
+  {
+   "n": 53,
+   "name": "Newari",
+   "area": "North East Zone"
+  },
+  {
+   "n": 54,
+   "name": "Phakial / Tai Phake",
+   "area": "North East Zone"
+  },
+  {
+   "n": 55,
+   "name": "Puroik / Sulung",
+   "area": "North East Zone"
+  },
+  {
+   "n": 56,
+   "name": "Purum",
+   "area": "North East Zone"
+  },
+  {
+   "n": 57,
+   "name": "Ralte",
+   "area": "North East Zone"
+  },
+  {
+   "n": 58,
+   "name": "Ranglong",
+   "area": "North East Zone"
+  },
+  {
+   "n": 59,
+   "name": "Sherdukpen",
+   "area": "North East Zone"
+  },
+  {
+   "n": 60,
+   "name": "Simong",
+   "area": "North East Zone"
+  },
+  {
+   "n": 61,
+   "name": "Singpho",
+   "area": "North East Zone"
+  },
+  {
+   "n": 62,
+   "name": "Tangam",
+   "area": "North East Zone"
+  },
+  {
+   "n": 63,
+   "name": "Tarao",
+   "area": "North East Zone"
+  },
+  {
+   "n": 64,
+   "name": "Thapa",
+   "area": "North East Zone"
+  },
+  {
+   "n": 65,
+   "name": "Uchai",
+   "area": "North East Zone"
+  },
+  {
+   "n": 66,
+   "name": "Yobin / Yobinliju",
+   "area": "North East Zone"
+  },
+  {
+   "n": 67,
+   "name": "Zakhring",
+   "area": "North East Zone"
+  },
+  {
+   "n": 68,
+   "name": "Chinali",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 69,
+   "name": "Darmiya",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 70,
+   "name": "Gahri",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 71,
+   "name": "Jad",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 72,
+   "name": "Jangali",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 73,
+   "name": "Jangshung",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 74,
+   "name": "Kanashi / Malani",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 75,
+   "name": "Rongpo",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 76,
+   "name": "Spiti",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 77,
+   "name": "Balastin",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 78,
+   "name": "Bateri",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 79,
+   "name": "Beda",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 80,
+   "name": "Bhadraliam",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 81,
+   "name": "Dargari",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 82,
+   "name": "Gojapuri",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 83,
+   "name": "Hassadi",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 84,
+   "name": "Khana",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 85,
+   "name": "Khasha / Khash",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 86,
+   "name": "Kushwahi",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 87,
+   "name": "Masidi",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 88,
+   "name": "Meshabi",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 89,
+   "name": "Paddari",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 90,
+   "name": "Sian",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 91,
+   "name": "Siram",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 92,
+   "name": "Tehgul",
+   "area": "Northern Zone"
+  },
+  {
+   "n": 93,
+   "name": "Arandan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 94,
+   "name": "Eravallan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 95,
+   "name": "Hakkipikki",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 96,
+   "name": "Jenu Kurumba",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 97,
+   "name": "Kadar",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 98,
+   "name": "Kaniker Gotti",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 99,
+   "name": "Kutiya",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 100,
+   "name": "Malaimalasar",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 101,
+   "name": "Malasar",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 102,
+   "name": "Malayan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 103,
+   "name": "Mannan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 104,
+   "name": "Moopan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 105,
+   "name": "Muduga",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 106,
+   "name": "Muduvan",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 107,
+   "name": "Paliya",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 108,
+   "name": "Puliya",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 109,
+   "name": "Siddi",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 110,
+   "name": "Soliga",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 111,
+   "name": "Toda",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 112,
+   "name": "Urali",
+   "area": "Southern Zone"
+  },
+  {
+   "n": 113,
+   "name": "Baradi",
+   "area": "West Central Zone"
+  },
+  {
+   "n": 114,
+   "name": "Bhala",
+   "area": "West Central Zone"
+  },
+  {
+   "n": 115,
+   "name": "Bharwad / Bharwadi",
+   "area": "West Central Zone"
+  },
+  {
+   "n": 116,
+   "name": "Diwehi",
+   "area": "West Central Zone"
+  },
+  {
+   "n": 117,
+   "name": "Nihali",
+   "area": "West Central Zone"
+  }
+ ],
+ "archive": [
+  {
+   "n": 1,
+   "name": "Aimol"
+  },
+  {
+   "n": 2,
+   "name": "Ao Mongsen"
+  },
+  {
+   "n": 3,
+   "name": "Aranadan"
+  },
+  {
+   "n": 4,
+   "name": "Atong"
+  },
+  {
+   "n": 5,
+   "name": "Beda"
+  },
+  {
+   "n": 6,
+   "name": "Betta Kuruba"
+  },
+  {
+   "n": 7,
+   "name": "Bhadralium"
+  },
+  {
+   "n": 8,
+   "name": "Bharwad"
+  },
+  {
+   "n": 9,
+   "name": "Bhunjia"
+  },
+  {
+   "n": 10,
+   "name": "Biate"
+  },
+  {
+   "n": 11,
+   "name": "Birhor"
+  },
+  {
+   "n": 12,
+   "name": "Birjia"
+  },
+  {
+   "n": 13,
+   "name": "Bondo"
+  },
+  {
+   "n": 14,
+   "name": "Car Nicobarese"
+  },
+  {
+   "n": 15,
+   "name": "Chinali"
+  },
+  {
+   "n": 16,
+   "name": "Chiru"
+  },
+  {
+   "n": 17,
+   "name": "Chothe"
+  },
+  {
+   "n": 18,
+   "name": "Darlong"
+  },
+  {
+   "n": 19,
+   "name": "Darma"
+  },
+  {
+   "n": 20,
+   "name": "Dhimal"
+  },
+  {
+   "n": 21,
+   "name": "Didayi"
+  },
+  {
+   "n": 22,
+   "name": "Dirang Monpa"
+  },
+  {
+   "n": 23,
+   "name": "Eravallan"
+  },
+  {
+   "n": 24,
+   "name": "Gahri"
+  },
+  {
+   "n": 25,
+   "name": "Gojapuri"
+  },
+  {
+   "n": 26,
+   "name": "Gutob Gadaba"
+  },
+  {
+   "n": 27,
+   "name": "Gutob-Gadaba"
+  },
+  {
+   "n": 28,
+   "name": "Hakkipikki"
+  },
+  {
+   "n": 29,
+   "name": "Hassadi"
+  },
+  {
+   "n": 30,
+   "name": "Holiya"
+  },
+  {
+   "n": 31,
+   "name": "Jad"
+  },
+  {
+   "n": 32,
+   "name": "Jenu Kuruba"
+  },
+  {
+   "n": 33,
+   "name": "Juang"
+  },
+  {
+   "n": 34,
+   "name": "Khamba"
+  },
+  {
+   "n": 35,
+   "name": "Khamiyang"
+  },
+  {
+   "n": 36,
+   "name": "Khana"
+  },
+  {
+   "n": 37,
+   "name": "Khash"
+  },
+  {
+   "n": 38,
+   "name": "Kudiya"
+  },
+  {
+   "n": 39,
+   "name": "Kui"
+  },
+  {
+   "n": 40,
+   "name": "Lamkang"
+  },
+  {
+   "n": 41,
+   "name": "Luro"
+  },
+  {
+   "n": 42,
+   "name": "Malasar"
+  },
+  {
+   "n": 43,
+   "name": "Malayan"
+  },
+  {
+   "n": 44,
+   "name": "Manda"
+  },
+  {
+   "n": 45,
+   "name": "Meshabi"
+  },
+  {
+   "n": 46,
+   "name": "Moyon"
+  },
+  {
+   "n": 47,
+   "name": "Muduga"
+  },
+  {
+   "n": 48,
+   "name": "Nancowry"
+  },
+  {
+   "n": 49,
+   "name": "Newari"
+  },
+  {
+   "n": 50,
+   "name": "Paddari"
+  },
+  {
+   "n": 51,
+   "name": "Palliyar"
+  },
+  {
+   "n": 52,
+   "name": "Parenga"
+  },
+  {
+   "n": 53,
+   "name": "Purum"
+  },
+  {
+   "n": 54,
+   "name": "Ranglong"
+  },
+  {
+   "n": 55,
+   "name": "Rongpo"
+  },
+  {
+   "n": 56,
+   "name": "Saihriem"
+  },
+  {
+   "n": 57,
+   "name": "Sanenyo"
+  },
+  {
+   "n": 58,
+   "name": "Sherdukpen"
+  },
+  {
+   "n": 59,
+   "name": "Shina"
+  },
+  {
+   "n": 60,
+   "name": "Siddi"
+  },
+  {
+   "n": 61,
+   "name": "Simong"
+  },
+  {
+   "n": 62,
+   "name": "Singhpo"
+  },
+  {
+   "n": 63,
+   "name": "Siram"
+  },
+  {
+   "n": 64,
+   "name": "Soliga"
+  },
+  {
+   "n": 65,
+   "name": "Sora"
+  },
+  {
+   "n": 66,
+   "name": "Spiti"
+  },
+  {
+   "n": 67,
+   "name": "Tai Phake"
+  },
+  {
+   "n": 68,
+   "name": "Tangkhul"
+  },
+  {
+   "n": 69,
+   "name": "Thachanadan Moopan"
+  },
+  {
+   "n": 70,
+   "name": "Tharua"
+  },
+  {
+   "n": 71,
+   "name": "Thoti"
+  },
+  {
+   "n": 72,
+   "name": "Toda"
+  },
+  {
+   "n": 73,
+   "name": "Toto"
+  },
+  {
+   "n": 74,
+   "name": "Uchoi"
+  },
+  {
+   "n": 75,
+   "name": "Urali"
+  },
+  {
+   "n": 76,
+   "name": "Yimkhiung"
+  }
+ ],
+ "primers": [
+  {
+   "n": 1,
+   "g": 1,
+   "name": "Adi",
+   "isbn": "978-81-19411-41-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 2,
+   "g": 2,
+   "name": "Anal",
+   "isbn": "978-81-970852-4-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 3,
+   "g": 3,
+   "name": "Angami",
+   "isbn": "978-81-19411-37-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 4,
+   "g": 4,
+   "name": "Ao",
+   "isbn": "978-81-19411-22-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 5,
+   "g": 5,
+   "name": "Assamese",
+   "isbn": "978-81-19411-72-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 6,
+   "g": 6,
+   "name": "Balti",
+   "isbn": "978-81-973948-9-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 7,
+   "g": 7,
+   "name": "Bengali",
+   "isbn": "978-81-970852-9-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 8,
+   "g": 8,
+   "name": "Bhili (Vasava)",
+   "isbn": "978-81-970769-4-7",
+   "st": "Listed as released",
+   "variant": "Vasava"
+  },
+  {
+   "n": 9,
+   "g": 8,
+   "name": "Bhili (Wagdi)",
+   "isbn": "978-81-977586-3-8",
+   "st": "Listed as released",
+   "variant": "Wagdi"
+  },
+  {
+   "n": 10,
+   "g": 9,
+   "name": "Bhumij",
+   "isbn": "978-81-977442-6-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 11,
+   "g": 10,
+   "name": "Bhutia",
+   "isbn": "978-81-19411-17-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 12,
+   "g": 11,
+   "name": "Bishnupriya Manipuri",
+   "isbn": "978-81-19411-59-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 13,
+   "g": 12,
+   "name": "Bodo",
+   "isbn": "978-81-19411-97-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 14,
+   "g": 13,
+   "name": "Chang",
+   "isbn": "978-81-972541-9-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 15,
+   "g": 14,
+   "name": "Chokri",
+   "isbn": "978-81-971148-1-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 16,
+   "g": 15,
+   "name": "Deori",
+   "isbn": "978-81-19411-44-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 17,
+   "g": 16,
+   "name": "Dimasa",
+   "isbn": "978-81-19411-77-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 18,
+   "g": 17,
+   "name": "Dogri",
+   "isbn": "978-81-970852-1-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 19,
+   "g": 18,
+   "name": "Gadaba (Gutob)",
+   "isbn": "978-81-19411-47-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 20,
+   "g": 19,
+   "name": "Gangte",
+   "isbn": "978-81-973948-6-7",
+   "st": "Unpublished",
+   "variant": ""
+  },
+  {
+   "n": 21,
+   "g": 20,
+   "name": "Garo",
+   "isbn": "978-81-970769-6-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 22,
+   "g": 21,
+   "name": "Gondi",
+   "isbn": "978-81-977442-7-3",
+   "st": "Listed as released",
+   "variant": "Odia"
+  },
+  {
+   "n": 23,
+   "g": 21,
+   "name": "Gondi",
+   "isbn": "978-81-977442-4-2",
+   "st": "Listed as released",
+   "variant": "Telugu"
+  },
+  {
+   "n": 24,
+   "g": 22,
+   "name": "Gujarati",
+   "isbn": "978-81-970852-5-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 25,
+   "g": 23,
+   "name": "Halabi (Halbi)",
+   "isbn": "978-81-19411-51-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 26,
+   "g": 24,
+   "name": "Halam",
+   "isbn": "978-81-971106-7-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 27,
+   "g": 25,
+   "name": "Hindi",
+   "isbn": "978-81-970852-0-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 28,
+   "g": 26,
+   "name": "Hmar",
+   "isbn": "978-81-19411-25-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 29,
+   "g": 27,
+   "name": "Ho",
+   "isbn": "978-81-977442-0-4",
+   "st": "Listed as released",
+   "variant": "Hindi"
+  },
+  {
+   "n": 30,
+   "g": 27,
+   "name": "Ho",
+   "isbn": "978-81-973948-8-1",
+   "st": "Listed as released",
+   "variant": "Odia"
+  },
+  {
+   "n": 31,
+   "g": 28,
+   "name": "Idu Mishmi",
+   "isbn": "978-81-19411-66-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 32,
+   "g": 29,
+   "name": "Jatapu (Kuvi)",
+   "isbn": "978-81-19411-27-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 33,
+   "g": 30,
+   "name": "Juang",
+   "isbn": "978-81-19411-57-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 34,
+   "g": 31,
+   "name": "Kabui (Rongmei)",
+   "isbn": "978-81-19411-42-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 35,
+   "g": 32,
+   "name": "Kandha (Khond)",
+   "isbn": "978-81-977586-5-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 36,
+   "g": 33,
+   "name": "Kannada",
+   "isbn": "978-81-970852-6-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 37,
+   "g": 34,
+   "name": "Karbi",
+   "isbn": "978-81-19411-67-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 38,
+   "g": 35,
+   "name": "Kashmiri",
+   "isbn": "978-81-970852-3-9",
+   "st": "Listed as released",
+   "variant": "Devanagari"
+  },
+  {
+   "n": 39,
+   "g": 35,
+   "name": "Kashmiri",
+   "isbn": "978-81-977586-0-7",
+   "st": "Listed as released",
+   "variant": "Perso-Arabic"
+  },
+  {
+   "n": 40,
+   "g": 36,
+   "name": "Khandeshi",
+   "isbn": "978-81-19411-86-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 41,
+   "g": 37,
+   "name": "Kharia",
+   "isbn": "978-81-19411-30-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 42,
+   "g": 38,
+   "name": "Khasi",
+   "isbn": "978-81-971148-9-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 43,
+   "g": 39,
+   "name": "Khiamniungan",
+   "isbn": "978-81-972541-4-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 44,
+   "g": 40,
+   "name": "Kinnauri",
+   "isbn": "978-81-19411-75-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 45,
+   "g": 41,
+   "name": "Kisan (Kunhu)",
+   "isbn": "978-81-19411-52-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 46,
+   "g": 42,
+   "name": "Koch",
+   "isbn": "978-81-19411-40-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 47,
+   "g": 43,
+   "name": "Koda (Kora)",
+   "isbn": "978-81-977442-1-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 48,
+   "g": 44,
+   "name": "Kodava",
+   "isbn": "978-81-19411-83-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 49,
+   "g": 45,
+   "name": "Kokborok",
+   "isbn": "978-81-971148-4-7",
+   "st": "Unpublished",
+   "variant": "B"
+  },
+  {
+   "n": 50,
+   "g": 45,
+   "name": "Kokborok",
+   "isbn": "978-81-19411-45-0",
+   "st": "Unpublished",
+   "variant": "R"
+  },
+  {
+   "n": 51,
+   "g": 46,
+   "name": "Kolami",
+   "isbn": "978-81-970769-0-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 52,
+   "g": 46,
+   "name": "Kolami",
+   "isbn": "978-81-977442-5-9",
+   "st": "Listed as released",
+   "variant": "Telugu"
+  },
+  {
+   "n": 53,
+   "g": 47,
+   "name": "Kom",
+   "isbn": "978-81-971148-7-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 54,
+   "g": 48,
+   "name": "Konda",
+   "isbn": "978-81-19411-79-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 55,
+   "g": 49,
+   "name": "Konkani",
+   "isbn": "978-81-970852-2-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 56,
+   "g": 50,
+   "name": "Konyak",
+   "isbn": "978-81-972541-1-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 57,
+   "g": 51,
+   "name": "Korku",
+   "isbn": "978-81-970769-9-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 58,
+   "g": 52,
+   "name": "Korwa",
+   "isbn": "978-81-970769-8-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 59,
+   "g": 53,
+   "name": "Koya",
+   "isbn": "978-81-19411-65-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 60,
+   "g": 54,
+   "name": "Kui",
+   "isbn": "978-81-19411-93-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 61,
+   "g": 55,
+   "name": "Kuki",
+   "isbn": "978-81-970769-3-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 62,
+   "g": 56,
+   "name": "Kurukh",
+   "isbn": "978-81-19411-49-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 63,
+   "g": 57,
+   "name": "Kuzhale (Khezha)",
+   "isbn": "978-81-19411-73-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 64,
+   "g": 58,
+   "name": "Ladakhi",
+   "isbn": "978-81-973948-4-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 65,
+   "g": 59,
+   "name": "Lahauli (Pattani)",
+   "isbn": "978-81-977442-2-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 66,
+   "g": 60,
+   "name": "Lai (Pawi)",
+   "isbn": "978-81-972541-0-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 67,
+   "g": 61,
+   "name": "Lepcha",
+   "isbn": "978-81-19411-60-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 68,
+   "g": 62,
+   "name": "Liangmai",
+   "isbn": "978-81-19411-46-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 69,
+   "g": 63,
+   "name": "Limbu",
+   "isbn": "978-81-19411-94-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 70,
+   "g": 64,
+   "name": "Lotha",
+   "isbn": "978-81-19411-50-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 71,
+   "g": 65,
+   "name": "Maithili",
+   "isbn": "978-81-971106-5-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 72,
+   "g": 66,
+   "name": "Malayalam",
+   "isbn": "978-81-971106-2-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 73,
+   "g": 67,
+   "name": "Malto",
+   "isbn": "978-81-977586-4-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 74,
+   "g": 68,
+   "name": "Manipuri",
+   "isbn": "978-81-19411-24-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 75,
+   "g": 69,
+   "name": "Mao",
+   "isbn": "978-81-19411-18-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 76,
+   "g": 70,
+   "name": "Mara (Lakher)",
+   "isbn": "978-81-972541-6-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 77,
+   "g": 71,
+   "name": "Maram",
+   "isbn": "978-81-971148-0-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 78,
+   "g": 72,
+   "name": "Marathi",
+   "isbn": "978-81-971106-1-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 79,
+   "g": 73,
+   "name": "Maring",
+   "isbn": "978-81-971148-5-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 80,
+   "g": 74,
+   "name": "Mising",
+   "isbn": "978-81-19411-68-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 81,
+   "g": 75,
+   "name": "Mizo",
+   "isbn": "978-81-19411-70-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 82,
+   "g": 76,
+   "name": "Mogh",
+   "isbn": "978-81-19411-71-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 83,
+   "g": 77,
+   "name": "Monpa",
+   "isbn": "978-81-971148-8-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 84,
+   "g": 78,
+   "name": "Munda",
+   "isbn": "978-81-977586-9-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 85,
+   "g": 79,
+   "name": "Mundari",
+   "isbn": "978-81-19411-80-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 86,
+   "g": 80,
+   "name": "Nepali",
+   "isbn": "978-81-19411-82-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 87,
+   "g": 81,
+   "name": "Nicobarese",
+   "isbn": "978-81-977586-1-4",
+   "st": "Listed as released",
+   "variant": "Car Nicobarese (Pū)"
+  },
+  {
+   "n": 88,
+   "g": 81,
+   "name": "Nicobarese",
+   "isbn": "978-81-977586-7-6",
+   "st": "Listed as released",
+   "variant": "Nancowry (Mūöt)"
+  },
+  {
+   "n": 89,
+   "g": 82,
+   "name": "Nocte",
+   "isbn": "978-81-971148-3-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 90,
+   "g": 83,
+   "name": "Nyishi",
+   "isbn": "978-81-19411-85-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 91,
+   "g": 84,
+   "name": "Odia",
+   "isbn": "978-81-971106-6-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 92,
+   "g": 85,
+   "name": "Paite",
+   "isbn": "978-81-973948-0-5",
+   "st": "Unpublished",
+   "variant": ""
+  },
+  {
+   "n": 93,
+   "g": 86,
+   "name": "Parji (Durua)",
+   "isbn": "978-81-977586-8-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 94,
+   "g": 87,
+   "name": "Pashto",
+   "isbn": "978-81-973948-1-2",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 95,
+   "g": 88,
+   "name": "Phom",
+   "isbn": "978-81-971148-2-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 96,
+   "g": 89,
+   "name": "Pochury",
+   "isbn": "978-81-972541-8-5",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 97,
+   "g": 90,
+   "name": "Punjabi",
+   "isbn": "978-81-971106-8-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 98,
+   "g": 91,
+   "name": "Rabha",
+   "isbn": "978-81-19411-23-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 99,
+   "g": 92,
+   "name": "Rai",
+   "isbn": "978-81-19411-29-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 100,
+   "g": 93,
+   "name": "Rengma",
+   "isbn": "978-81-972541-3-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 101,
+   "g": 94,
+   "name": "Sangtam",
+   "isbn": "978-81-972541-2-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 102,
+   "g": 95,
+   "name": "Sanskrit",
+   "isbn": "978-81-970852-7-7",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 103,
+   "g": 96,
+   "name": "Santali",
+   "isbn": "978-81-970769-5-4",
+   "st": "Listed as released",
+   "variant": "Bengali"
+  },
+  {
+   "n": 104,
+   "g": 96,
+   "name": "Santali",
+   "isbn": "978-81-970852-8-4",
+   "st": "Listed as released",
+   "variant": "Hindi"
+  },
+  {
+   "n": 105,
+   "g": 96,
+   "name": "Santali",
+   "isbn": "978-81-970769-1-6",
+   "st": "Listed as released",
+   "variant": "Odia"
+  },
+  {
+   "n": 106,
+   "g": 97,
+   "name": "Savara (Sora)",
+   "isbn": "978-81-19411-81-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 107,
+   "g": 98,
+   "name": "Sherpa",
+   "isbn": "978-81-19411-39-9",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 108,
+   "g": 99,
+   "name": "Shina",
+   "isbn": "978-81-973948-7-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 109,
+   "g": 100,
+   "name": "Sindhi",
+   "isbn": "978-81-971106-9-6",
+   "st": "Listed as released",
+   "variant": "Devanagari"
+  },
+  {
+   "n": 110,
+   "g": 100,
+   "name": "Sindhi",
+   "isbn": "978-81-971106-4-1",
+   "st": "Listed as released",
+   "variant": "Perso-Arabic"
+  },
+  {
+   "n": 111,
+   "g": 101,
+   "name": "Sümi (Sema)",
+   "isbn": "978-81-19411-69-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 112,
+   "g": 102,
+   "name": "Tamang",
+   "isbn": "978-81-19411-36-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 113,
+   "g": 103,
+   "name": "Tamil",
+   "isbn": "978-81-971106-3-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 114,
+   "g": 104,
+   "name": "Tangkhul",
+   "isbn": "978-81-19411-61-0",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 115,
+   "g": 105,
+   "name": "Tangsa",
+   "isbn": "978-81-970769-7-8",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 116,
+   "g": 106,
+   "name": "Telugu",
+   "isbn": "978-81-971106-0-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 117,
+   "g": 107,
+   "name": "Thadou-Kuki",
+   "isbn": "978-81-972541-7-8",
+   "st": "Unpublished",
+   "variant": ""
+  },
+  {
+   "n": 118,
+   "g": 108,
+   "name": "Tibetan",
+   "isbn": "978-81-973948-3-6",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 119,
+   "g": 109,
+   "name": "Tiwa",
+   "isbn": "978-81-19411-63-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 120,
+   "g": 110,
+   "name": "Tulu",
+   "isbn": "978-81-19411-21-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 121,
+   "g": 111,
+   "name": "Urdu",
+   "isbn": "978-81-970769-2-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 122,
+   "g": 112,
+   "name": "Vaiphei",
+   "isbn": "978-81-973948-5-0",
+   "st": "Unpublished",
+   "variant": ""
+  },
+  {
+   "n": 123,
+   "g": 113,
+   "name": "Wancho",
+   "isbn": "978-81-19411-15-3",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 124,
+   "g": 114,
+   "name": "Yimkhiung",
+   "isbn": "978-81-971148-6-1",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 125,
+   "g": 115,
+   "name": "Zeme",
+   "isbn": "978-81-972541-5-4",
+   "st": "Listed as released",
+   "variant": ""
+  },
+  {
+   "n": 126,
+   "g": 115,
+   "name": "Zeme",
+   "isbn": "",
+   "st": "Planned",
+   "variant": "Manipuri"
+  },
+  {
+   "n": 127,
+   "g": 116,
+   "name": "Zou",
+   "isbn": "978-81-973948-2-9",
+   "st": "Unpublished",
+   "variant": ""
+  }
+ ]
+}

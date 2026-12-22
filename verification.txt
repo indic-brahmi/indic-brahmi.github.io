@@ -1,0 +1,128 @@
+Indic Brahmi · release 3
+
+34 desktop fonts and 34 web fonts. All 115 assigned Brahmi characters are covered.
+The desktop and decoded web fonts agreed on the sample strings. Core Text and
+HarfBuzz agreed on glyph IDs and total advances within one design unit.
+The 32 comparison families passed 937,827 reference checks for sequences
+with native mappings. The original Brahmi face and Malayalam have separate tests.
+Preservation checks compare outlines against the unmodified Brahmi source.
+They also exercise syllables containing a retained letter or mark.
+Tamil has an explicit exemption for the conventional stop groups.
+
+Reference agreement only checks implementation of the chosen mapping. The
+Tolong Siki and Kodava references are our own draft faces. The comparisons
+cannot show whether a native reader accepts a spelling, tone or drawing.
+Native comparisons omit combinations outside the defined repertoire. The
+preservation suite covers missing letters and signs independently.
+
+Font verification
+
+Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text.
+Malayalam-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text.
+Grandhi-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 49,269, differences 0.
+Tamil-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 48,074, differences 0.
+Telugu-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 60,703, differences 0.
+Nagari-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 63,623, differences 0.
+Gurumukhi-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 33,637, differences 0.
+Bengali-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 41,495, differences 0.
+Assamese-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 44,518, differences 0.
+Tigalari-Brahmi: 115 code points, 45 TTF/WOFF2 samples and Core Text. Native comparisons 54,347, differences 0.
+Meitei-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 15,359, differences 0.
+Ahom-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 14,350, differences 0.
+Chakma-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 29,964, differences 0.
+Sylheti-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 8,928, differences 0.
+Lepcha-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 486, differences 0.
+Limbu-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 19,100, differences 0.
+Tibetan-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 44,502, differences 0.
+Saurashtra-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 55,070, differences 0.
+Tirhuta-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 44,502, differences 0.
+Kannada-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 60,682, differences 0.
+Gujarati-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 49,250, differences 0.
+Odia-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 49,250, differences 0.
+Masaram-Gondi-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 38,703, differences 0.
+Gunjala-Gondi-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 28,267, differences 0.
+Warang-Citi-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 5,139, differences 0.
+Ol-Chiki-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 6,302, differences 0.
+Nag-Mundari-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 4,207, differences 0.
+Ol-Onal-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 3,605, differences 0.
+Tolong-Siki-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 12,407, differences 0.
+Sora-Sompeng-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 110, differences 0.
+Kodava-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 38,706, differences 0.
+Wancho-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 6,209, differences 0.
+Tangsa-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 4,585, differences 0.
+Toto-Brahmi: 115 code points, 43 TTF/WOFF2 samples and Core Text. Native comparisons 2,478, differences 0.
+
+Preservation
+
+Brahmi: 0 preserved slots, 0 shaping checks.
+Malayalam-Brahmi: 8 preserved slots, 0 shaping checks.
+Grandhi-Brahmi: 15 preserved slots, 288 shaping checks.
+Tamil-Brahmi: 17 preserved slots, 206 shaping checks.
+Telugu-Brahmi: 20 preserved slots, 70 shaping checks.
+Nagari-Brahmi: 19 preserved slots, 0 shaping checks.
+Gurumukhi-Brahmi: 36 preserved slots, 542 shaping checks.
+Bengali-Brahmi: 29 preserved slots, 492 shaping checks.
+Assamese-Brahmi: 28 preserved slots, 424 shaping checks.
+Tigalari-Brahmi: 43 preserved slots, 152 shaping checks.
+Meitei-Brahmi: 50 preserved slots, 1228 shaping checks.
+Ahom-Brahmi: 48 preserved slots, 1258 shaping checks.
+Chakma-Brahmi: 38 preserved slots, 700 shaping checks.
+Sylheti-Brahmi: 75 preserved slots, 1248 shaping checks.
+Lepcha-Brahmi: 51 preserved slots, 1184 shaping checks.
+Limbu-Brahmi: 48 preserved slots, 1008 shaping checks.
+Tibetan-Brahmi: 28 preserved slots, 424 shaping checks.
+Saurashtra-Brahmi: 22 preserved slots, 210 shaping checks.
+Tirhuta-Brahmi: 28 preserved slots, 424 shaping checks.
+Kannada-Brahmi: 20 preserved slots, 70 shaping checks.
+Gujarati-Brahmi: 26 preserved slots, 288 shaping checks.
+Odia-Brahmi: 26 preserved slots, 288 shaping checks.
+Masaram-Gondi-Brahmi: 36 preserved slots, 444 shaping checks.
+Gunjala-Gondi-Brahmi: 41 preserved slots, 731 shaping checks.
+Warang-Citi-Brahmi: 51 preserved slots, 1499 shaping checks.
+Ol-Chiki-Brahmi: 57 preserved slots, 1453 shaping checks.
+Nag-Mundari-Brahmi: 63 preserved slots, 1494 shaping checks.
+Ol-Onal-Brahmi: 65 preserved slots, 1604 shaping checks.
+Tolong-Siki-Brahmi: 66 preserved slots, 863 shaping checks.
+Sora-Sompeng-Brahmi: 68 preserved slots, 1782 shaping checks.
+Kodava-Brahmi: 54 preserved slots, 440 shaping checks.
+Wancho-Brahmi: 58 preserved slots, 1420 shaping checks.
+Tangsa-Brahmi: 62 preserved slots, 1439 shaping checks.
+Toto-Brahmi: 88 preserved slots, 1824 shaping checks.
+1,384 preserved entries in both file formats. 25,497 shaping checks passed.
+
+Malayalam
+
+TTF and WOFF2 parsed. All 115 assigned Brahmi characters covered.
+Fixed examples and numerals passed.
+Only 𑀰𑁆𑀭𑀻 followed by U+200D uses the continuous śrī ligature.
+Ordinary śrī and native Malayalam text retain the reference font's original shaping.
+HarfBuzz 14.2.0, 849 mixed examples passed for TTF and decoded WOFF2.
+Core Text via hb-shape, 849 examples passed.
+1 consonant(s), 19 endings, all 703 TTF comparisons passed.
+2 consonant(s), 19 endings, all 26,011 TTF comparisons passed.
+3 consonant(s), 19 endings, all 962,407 TTF comparisons passed.
+407 joined four-consonant forms, 19 endings, all 7,733 TTF comparisons passed.
+
+Offline pages
+
+Unicode conversion passed for 32 script profiles. All 75456 test spellings matched the compiler and survived a native text round trip. 71049 recovered the original Brahmi sequence directly. The others used canonical alternatives.
+Malayalam Unicode passed for 64 words, all 9 chillus and additional samples, including decomposed input.
+GitHub Pages entry passed. The root index and the standalone editor are identical and have no redirect or root-relative dependencies.
+Latin input passed. Checked 16 independent vowels, 37 bare consonants, 592 syllables and 1,369 consonant pairs, including case, decomposed accents, reverse spelling, separators and Malayalam endings.
+ITRANS passed. Checked case-sensitive letters, aliases, final consonants, separators, markers, optional long e and o, and 21,904 consonant-pair and vowel round trips.
+Demo passed. All 34 embedded fonts match. Node tested 374 font switches with rich and plain copying from the button, editor and samples. Partial selections, Mac shortcuts, HTML escaping, fallback, unrelated content and Malayalam input passed with simulated browser APIs.
+About passed. Verified the separate page, its five embedded fonts, Contact links and links in both directions at the site root, on a project subpath and offline.
+Bookmarks passed. Verified all 102 font and method combinations, URL privacy, history, section links, invalid fragments, direct and offline loads, and both Clear controls in jsdom.
+Multiline tests passed. Preview order, computed body font size, visible rows, line breaks, blank lines, scrolling, both schemes, copy, insertion and Malayalam input passed in jsdom.
+Unicode interface passed. One input with three modes, preview copying in Brahmi and 32 other profiles, mixed Unicode input, IME, script changes, ambiguous Tamil, comparison cards and document selections passed in jsdom.
+Latin field passed. All 11 presets and 34 font changes, partial input, IME composition, special-letter insertion, plain and rich copying, reverse updates and editor insertion passed.
+Related letters passed. Tested full and half forms in all 34 families, Malayalam chillus, vowel signs, ISO and ITRANS aliases, selection, multiline text, composition and focus.
+Font search passed. Both comboboxes matched all 34 families. Aliases, codes, keyboard and mouse selection, empty results, cancellation, mixed fonts and typing passed.
+Editor passed. DOM tests covered copying and pasting all 34 fonts, partial ranges, mixed-font round trips, insert, switching, typing, composition, line breaks, deletion, cut, undo, redo, sanitization, save and reopening. OS clipboard and download were simulated.
+Directory passed. All 46 embedded fonts match. Node checked all seven collections, filters, pagination, search, cross-links and CSV generation with stub elements.
+Website downloads passed. All 34 individual TTF links and the ZIP point to the expected files at the site root and on a project subpath.
+Portable downloads passed. All 34 font blobs and the ZIP matched the original bytes. The ZIP fallback works without individual font extraction.
+ISO and ITRANS to Malayalam passed. All 32 spellings matched the reference font in glyphs and metrics.
+All 1088 Latin sample and font combinations agreed across desktop and decoded web fonts.
+Core Text and HarfBuzz matched glyph IDs and total advances within one design unit for all these samples.
+The editor tests exercised both the GitHub Pages root URL and a project subpath in jsdom. The test suite simulates input events, scrolling, clipboard access and downloads. Live hosting, browser layout and cross-application paste remain unverified.

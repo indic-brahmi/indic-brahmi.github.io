@@ -1,0 +1,49 @@
+/* The same input field supports both transliterations and script Unicode. */
+.latinTop{margin:14px 0 7px;padding-top:11px;border-top:1px solid var(--line);gap:7px}
+.latinTop button,.mlMode{color:var(--pine);font-size:14px}
+.latinTop button{padding:4px 9px;background:transparent;border-color:transparent}
+.latinTop #toggleKeys{border-color:var(--line)}
+.latinTop button:hover,.latinTop button[aria-expanded=true]{background:var(--soft)}
+.schemes{display:inline-flex;background:#f3f5ef;border:1px solid #a9bdb2;border-radius:6px;padding:2px}
+.schemes button{border:0;border-radius:4px;font-size:13px;font-weight:550;letter-spacing:.015em;padding:5px 11px}
+.schemes button[aria-pressed=true]{background:var(--pine);color:white}
+#itransTips:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;margin-top:8px;color:var(--muted);font-size:14px}
+#itransTips b,#itransHint b{font:600 14px/1.4 var(--mono)}
+#latin[data-itrans]{font-family:"Brahmi",var(--mono)}
+#latinKeys[data-itrans] button{font:16px/1.4 var(--mono);padding:4px 9px}
+.mlMode:not([hidden]){display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.mlMode input{accent-color:var(--pine);width:16px;height:16px;margin:0}
+#latin{font-family:"Brahmi",var(--serif);background:white;color:var(--ink);border-color:#92afa4}
+#latin[data-unicode],#presets[data-unicode] button{font-family:var(--scriptFonts)}
+#latin::placeholder{font-style:italic;color:#6b7e76}
+#latin:focus{outline:2px solid var(--pine);outline-offset:1px}
+#relatedRow:not([hidden]){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:7px 12px;margin:12px 0 3px}
+#relatedRow .cap{padding-top:14px}
+#relatedRow [role=group]:not([hidden]){display:flex;flex-wrap:wrap;gap:6px}
+#relatedRow button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:white;border-color:var(--line);padding:3px 11px;min-height:44px;font:19px/1.4 var(--serif)}
+#relatedRow button[aria-pressed=true]{background:var(--soft);border-color:var(--pine)}
+#relatedRow button:hover,#relatedRow button:focus-visible{background:#f9efe6;border-color:var(--clay)}
+#relatedRow button span:first-child{font-size:25px;line-height:1.45;color:var(--pine)}
+#relatedRow[data-itrans] button span:last-child{font:16px/1.4 var(--mono)}
+#letterPanel{border-bottom:1px solid var(--line);padding:10px 0 11px}
+#letterPanel p{font-size:14px;color:var(--muted);margin-top:7px}
+#letterPanel b{font-weight:600;color:var(--ink)}
+#latinKeys,#latinKeys>span{display:flex;flex-wrap:wrap}
+#latinKeys{gap:7px 13px}
+#latinKeys>span{gap:4px}
+#latinKeys button{padding:2px 6px;min-width:34px;min-height:36px;font:21px/1.35 var(--serif);background:white;border-color:var(--line)}
+#latinKeys button:hover,#latinKeys button:focus-visible{background:var(--soft);border-color:var(--pine)}
+#latinNote{color:var(--clay);overflow-wrap:anywhere}
+@media(max-width:650px){
+ #relatedRow:not([hidden]){gap:8px}
+ #relatedRow button{padding-inline:9px;gap:6px}
+ .latinTop{margin-top:10px}
+ .latinTop .ctl{gap:5px}
+ .latinTop button,.mlMode{font-size:13px}
+ .latinTop button{padding:5px 7px}
+ #latinKeys button{min-height:40px;min-width:38px}
+}
+@media(max-width:420px){
+ .schemes button{padding-inline:7px}
+ #previewHead button{padding-inline:10px;font-size:13px}
+}

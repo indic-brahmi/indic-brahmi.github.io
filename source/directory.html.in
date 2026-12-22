@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India’s languages and scripts · Indic Brahmi</title>
+<link rel="icon" href="favicon.ico?v=4" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg?v=4" type="image/svg+xml" sizes="any">
+<style>
+@@CSS@@
+:root{--ink:#163f38;--sub:#46615c;--clay:#943e1a;--bg:#fbfaf5;--soft:#ecf3eb;--rule:#cad5cc;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0 auto;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;max-width:1250px;padding:26px clamp(15px,4vw,55px) 42px}header,.row,nav,.tools,.filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}header{font:14px/1.35 var(--mono);letter-spacing:.05em;padding-bottom:15px;border-bottom:2px solid var(--ink)}
+a{color:var(--ink);text-underline-offset:3px}header a{font:14px system-ui;letter-spacing:0}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(32px,5vw,56px)/1.05 var(--serif);letter-spacing:-.035em}h2{font:normal 25px/1.2 var(--serif)}h3{font:normal 21px/1.2 var(--serif)}.lead{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;padding:28px 0}.lead p{max-width:65ch;color:var(--sub);margin-top:12px}.spec{color:var(--clay);text-align:center;border-left:1px solid var(--rule);padding:8px 28px}.spec div{font:54px/1.35 index-Brah}.spec small,.mark,.label,th{font:12px/1.4 var(--mono);letter-spacing:.025em}.mark,.label{color:var(--sub)}.label,th{text-transform:uppercase}
+button,input,select{color:inherit;font:inherit;cursor:pointer;border:1px solid #acbeb4;border-radius:5px;padding:9px 13px;background:#fffefb}input{cursor:text;width:100%;min-width:0}button:hover{background:var(--soft)}button[aria-pressed=true],#export{background:var(--ink);color:white;border-color:var(--ink)}:focus-visible{outline:3px solid #b75e36;outline-offset:3px}button:disabled{opacity:.55;cursor:default}
+nav{justify-content:flex-start;border-block:1px solid var(--rule);padding:13px 0;gap:7px}nav button{font-size:14px;padding:8px 10px;border:1px solid transparent;background:transparent}nav span{font:12px var(--mono);opacity:.87;padding-left:4px}.tools{margin:18px 0 10px;align-items:flex-end;justify-content:flex-start}.tools label{display:grid;gap:5px}.tools label:first-child{flex:1 1 260px}.tools select{max-width:100%;height:44px}.tools button{height:44px;font-size:14px}.tools #reset{border-color:transparent;background:transparent;text-decoration:underline;text-underline-offset:3px}
+#explain{font-size:14px;color:var(--sub);max-width:100ch;margin:13px 0 19px}.row{margin:14px 0 8px}#total{font:13px var(--mono);color:var(--clay)}
+table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:15px 13px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}th{padding:10px 13px;background:var(--soft);border-top:1px solid var(--ink);position:sticky;top:0}td{font-size:15px}td:first-child{padding-left:10px}tbody tr:hover{background:#f3f4ec}td p{margin-top:5px}td .muted,.hint,.muted{color:var(--sub);font-size:13px;line-height:1.55}td strong{font:normal 21px/1.2 var(--serif)}.chip{font:12px/1.3 var(--mono);padding:3px 6px;border:1px solid var(--rule);display:inline-block;margin:2px 5px 2px 0;border-radius:4px;color:var(--ink);background:#f5f7f0}.focus{color:var(--clay);font-weight:550}.glyph{font-size:32px;line-height:1.55;display:inline-block;padding:1px 6px 0 0;overflow-wrap:normal}.link{color:var(--ink);padding:0;border:0;border-radius:0;background:transparent;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#92aba4;text-align:left;font-size:inherit}.link:hover{color:var(--clay)}
+#pager{display:flex;align-items:center;justify-content:center;gap:14px;padding-top:15px}#pager button{font-size:14px}#pager[hidden]{display:none}#empty{color:var(--clay);padding:20px 10px}details{margin-top:18px;border-top:1px solid var(--rule);padding:12px 0 0}summary{cursor:pointer;font-weight:580}details p{margin-top:10px;max-width:96ch;font-size:14px;color:var(--sub)}footer{margin-top:28px}pre{white-space:pre-wrap;max-width:92ch;overflow-wrap:anywhere;font:12px/1.5 var(--mono)}
+@media(max-width:740px){.lead{grid-template-columns:1fr;gap:12px;padding:18px 0}.spec{border:0;padding:0;display:flex;align-items:center;gap:15px}.spec div{font-size:35px}.lead p{font-size:15px}.tools label{width:100%}.tools #reset{order:2}.tools #export{order:1}nav{gap:5px}nav button{padding:6px;font-size:13px}header{font-size:12px}thead{display:none}table,tbody,tr,td{display:block;width:100%}tr{border-top:1.5px solid var(--ink);padding-bottom:11px}td,td:first-child{padding:7px 2px;border-bottom:0}td+td:before{content:attr(data-label);display:block;letter-spacing:.04em;font:11px/1.5 var(--mono);text-transform:uppercase;color:var(--sub);margin-bottom:3px}td strong{font-size:24px}.row h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header><span>INDIC BRAHMI &nbsp; / &nbsp; INDIA</span><a href="#sources">Scope and sources</a></header>
+<main>
+<div class="lead"><section><h1>India’s languages and scripts</h1><p>Explore communities, writing systems and gaps in the fonts. Smaller languages can appear under larger Census groups. A single language can also use several scripts.</p></section>
+<aside class="spec" aria-label="Brahmi input sample"><div lang="und-Brah">𑀓𑀺</div><small>ki · Brahmi</small></aside></div>
+<nav aria-label="Collection" id="tabs">
+<button data-tab="review" aria-pressed="true">Community review <span>45</span></button>
+<button data-tab="sppel" aria-pressed="false">SPPEL <span>117</span></button>
+<button data-tab="census" aria-pressed="false">Census groups <span>121</span></button>
+<button data-tab="mother" aria-pressed="false">Mother tongues <span>270</span></button>
+<button data-tab="language" aria-pressed="false">Language records <span>557</span></button>
+<button data-tab="sources" aria-pressed="false">CIIL resources</button>
+<button data-tab="script" aria-pressed="false">Scripts <span>76</span></button>
+</nav>
+<div class="tools">
+<label><span class="label">Search this collection</span><input id="query" type="search" placeholder="Kodava, Bhumij, Gondi, Meitei, Ol Chiki…" autocomplete="off"></label>
+<label><span class="label">Show</span><select id="filter"></select></label>
+<button id="reset">Reset</button><button id="export">Export CSV</button>
+</div>
+<p id="explain"></p>
+<div class="row" id="start"><h2 id="heading"></h2><span role="status" id="total"></span></div>
+<noscript>Enable JavaScript for the searchable tables. CSV copies are included in the project archive.</noscript>
+<table><thead id="head"></thead><tbody id="rows"></tbody></table>
+<p id="empty" hidden>No results in this selection. Try another collection or choose Reset.</p>
+<div id="pager" hidden><button id="prev">Previous</button><span id="page" class="mark"></span><button id="next">Next</button></div>
+</main>
+<footer>
+<details id="sources" open><summary>Scope and sources</summary>
+<p><b>Community review</b> is a starting list. It includes distinct writing traditions, languages grouped under a different Census heading, shared scripts and cases where a language-specific spelling needs review. State boundaries and official status do not determine inclusion. No community endorsement is implied.</p>
+<p>The <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198869">Ministry of Tribal Affairs statement of 4 December 2025</a> identifies 117 first-phase entries under the Scheme for Protection and Preservation of Endangered Languages (SPPEL). The programme focuses on communities below 10,000 speakers. A programme name may correspond to a local variety or overlap another name. Keep its own entry even if a catalogue assigns the same identifier. The CIIL resources tab adds 76 Bhasha Sanchika archive names and 127 primer entries across 116 numbered language groups in Annexure III. The listed editions and ISBNs are leads to teaching materials. Actual script use needs inspection of the text.</p>
+<p><a href="https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf">Census of India 2011, Paper 1 of 2018, Statement 1</a> lists 22 scheduled and 99 non-scheduled groups. It names 270 mother tongues meeting the national reporting threshold of 10,000. The 121 group totals cover 1,208,979,435 people. Their named returns plus their “Others” entries reconcile to those totals. Never add mother tongues to the group totals. No count here measures script users.</p>
+<p><a href="https://github.com/glottolog/glottolog-cldf">Glottolog 5.4</a> provides 519 language-level records with India among their countries. The spoken filter retains 452 records labelled Spoken L1 Language with a global vitality status other than extinct. The 259 in the higher-risk filter have an AES classification of threatened, shifting, moribund or nearly extinct. These measures concern transmission of the language. A script can still be taught or revived when a language has few first-language speakers.</p>
+<p><a href="https://github.com/silnrsi/langtags/blob/master/doc/langtags.md">SIL LangTags</a> supplies India-linked writing-system leads from the 9 June 2026 data. Joining by ISO 639-3 adds 38 records without a matching Glottolog India identifier, including broader groupings and historical forms. The combined 557 entries are research records. They overlap. A script tag may be historical or have its primary use elsewhere. The <a href="https://unicode.org/iso15924/iso15924-codes.html">script codes</a> include 75 specific codes after excluding Common, Unknown and Unwritten. The additional Kodava Lipi entry uses Qaaa as a project-private label.</p>
+<p>Language matches and Census and SPPEL links are leads for investigation. The absence of a script tag can reflect missing data or a code mismatch. A matching font describes a script-level experiment. Confirm actual words, diacritics, vowel length, final consonants and reader preference before claiming language support. The native samples show five individual letters drawn from each source font.</p>
+<p>See the Unicode Standard for <a href="https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-13/">Ol Chiki, Gondi, Warang Citi, Ol Onal and other scripts</a>, <a href="https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-15/">Tulu-Tigalari, Syloti Nagri, Ahom and other regional scripts</a>, and <a href="https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-16/">Myanmar script and its extensions</a>. <a href="https://wals.info/languoid/lect/wals_code_bhu">WALS</a> relates Bhumij to the same identifier as Mundari. The Census and this register retain both names. <a href="https://www.omniglot.com/writing/kodavalipi.htm">Kodava Lipi</a> and <a href="https://www.unicode.org/L2/L2025/25248-tani-script.pdf">Tani Lipi</a> illustrate traditions to investigate beyond the tags.</p>
+</details>
+<details><summary>Data attribution and font licences</summary>
+<p>Glottolog 5.4 by Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, 2026. Leipzig, Max Planck Institute for Evolutionary Anthropology. The India subset was selected, joined and annotated for this directory. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Census figures are credited to the Office of the Registrar General &amp; Census Commissioner, India. The SIL data were filtered and grouped by language identifier. The fonts use Noto, Prahlad Prasad Tantry’s Mallige Unicode and two original draft designs for Tolong Siki and Kodava Lipi.</p>
+<pre>@@MIT@@</pre><pre>@@OFL@@</pre></details>
+</footer>
+<script type="application/json" id="content">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const db=JSON.parse($('content').textContent);
+const languages=Object.fromEntries(db.records.map(x=>[x.key,x]));
+const scripts=Object.fromEntries(db.scripts.map(x=>[x.sc,x]));
+const escapeText=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=x=>String(x).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const small=x=>x?'<p class="muted">'+escapeText(x)+'</p>':'';
+const tag=x=>'<span class="chip">'+escapeText(x)+'</span>';
+const number=n=>Number(n).toLocaleString('en-IN');
+const join=a=>a.filter(Boolean).join(' · ');
+const list=a=>a.map(x=>db.names[x]).join(', ');
+const icon=s=>s&&s.sample?'<div><span class="glyph" style="font-family:index-'+s.sc+'" lang="'+(s.fonts.length?'und-Brah':'und-'+s.sc)+'">'+s.sample+'</span></div>':'';
+const to=(t,k,title)=>'<button class="link" data-to="'+t+'" data-key="'+escapeText(k)+'">'+escapeText(title)+'</button>';
+const linkScripts=c=>c.map(s=>to('script',s,db.names[s])).join(' · ')||'Unconfirmed';
+const sortName=(a,b)=>a.name.localeCompare(b.name,'en');
+const sign=x=>x.part==='A'?'Scheduled':'Non-scheduled';
+const label=r=>'<strong>'+escapeText(r.name)+'</strong>'+small(join([r.iso,r.family]))+small(r.aliases);
+const view=r=>'<span class="focus">'+escapeText(r.fonts.length?r.fonts.join(' · '):r.codes.length?'No matching font':'No script identified')+'</span>'+small(r.gaps.length?'Other scripts to check — '+list(r.gaps):'');
+const samples=r=>r.priority.map(x=>icon(scripts[x])).join('');
+const recSearch=r=>[r.name,r.key,r.aliases,r.iso,r.glotto,r.family,r.note,...r.codes,list(r.codes),...r.related,...r.fonts].join(' ');
+const dataSets={
+sppel:{title:'Preservation programme',desc:'All 117 entries in the first phase of India’s Scheme for Protection and Preservation of Endangered Languages (SPPEL). The names and zones are from the programme. Related identifiers and scripts are provisional. Some entries share an identifier.',
+options:[['all','All 117 entries'],['unconfirmed','No script lead'],['matched','Script lead available'],...[...new Set(db.ciil.sppel.map(x=>x.area))].map(a=>[a,a])],
+test:(r,v)=>v==='all'||r.area===v||(v==='unconfirmed'&&!r.codes.length)||(v==='matched'&&!!r.codes.length),data:db.ciil.sppel,
+headers:['Programme name','Zone','Record to check','Possible scripts'],width:[28,21,25,26],
+find:r=>join([r.name,r.area,r.key,r.record,list(r.codes),...r.codes]),
+show:r=>['<strong>'+escapeText(r.name)+'</strong>'+small('SPPEL '+r.n),escapeText(r.area),r.key?to('language',r.key,r.record)+small(r.key):'Needs identification',linkScripts(r.codes)+small(join(r.fonts))],
+cols:['Entry','Programme name','Zone','Related record','Candidate identifier','Script leads','Candidate fonts'],csv:r=>[r.n,r.name,r.area,r.record,r.key,list(r.codes),join(r.fonts)]},
+sources:{title:'CIIL resources',desc:'The 2025 government annexes index 127 CIIL–NCERT primers and 76 archive entries. Find a source by name or ISBN. Edition labels may denote a second language. They do not certify the script used in a book. Publication status is as of November 2025.',
+options:[['all','Both resource lists'],['primers','All 127 primer entries'],['released','119 released primers'],['other','Planned or unpublished'],['archive','76 archive entries']],
+test:(r,v)=>v==='all'||(v==='primers'&&r.g)||(v==='released'&&r.st==='Listed as released')||(v==='other'&&r.g&&r.st!=='Listed as released')||(v==='archive'&&!r.g),
+data:[...db.ciil.primers,...db.ciil.archive],headers:['Language label','Resource','Edition or secondary label','Reference'],width:[26,23,21,30],
+find:r=>join([r.name,r.variant,r.isbn,r.isbn?.replaceAll('-',''),r.st]),
+show:r=>['<strong>'+escapeText(r.name)+'</strong>'+small('Entry '+r.n),r.g?'CIIL–NCERT primer'+small('Language group '+r.g):'Bhasha Sanchika',escapeText(r.variant||'—'),r.g?(escapeText(r.isbn||'No ISBN listed')+small(r.st)):'<a href="https://sanchika.ciil.org/home">CIIL repository</a>'],
+cols:['Entry','Programme','Language','Group','Edition','ISBN','Status in 2025'],csv:r=>[r.n,r.g?'CIIL–NCERT':'Bhasha Sanchika',r.name,r.g,r.variant,r.isbn,r.st]},
+
+review:{title:'Communities to review',desc:'A working selection of 45 records. The samples show either a Brahmi display or individual native letters. Open a script name for its other language links. The wider register is under Language records.',
+options:[['all','All review records'],['specific','Distinct script to check'],['gap','Focus script lacks a Brahmi view'],['shared','Shared scripts or local variants']],
+test:(r,v)=>v==='all'||(v==='specific'&&r.priority.length)||(v==='gap'&&r.priority.some(c=>!scripts[c].fonts.length))||(v==='shared'&&!r.priority.length),
+data:db.focus.map(i=>languages[i]),headers:['Community or record','Scripts to check','What to review'],width:[25,30,45],find:recSearch,
+show:r=>[label(r)+small(join(r.related)),linkScripts(r.priority.length?r.priority:r.codes)+samples(r)+small(r.priority.length&&r.codes.some(x=>!r.priority.includes(x))?'Other leads · '+list(r.codes.filter(x=>!r.priority.includes(x))):''),escapeText(r.note)+'<p>'+view(r)+'</p>'],
+csv:r=>[r.name,r.iso,r.glotto,list(r.priority),list(r.codes),r.note,join(r.fonts)],cols:['Name','ISO 639-3','Glottocode','Project focus','All script leads','Review','Brahmi views']},
+census:{title:'Census language groups',desc:'The default shows all 99 non-scheduled groups in 2011, including English. Schedule status alone cannot establish underrepresentation. Each group total already includes its mother tongues. Script associations are candidate links to investigate.',
+options:[['B','99 non-scheduled groups'],['all','All 121 groups'],['A','22 scheduled groups'],['none','No script leads yet']],test:(r,v)=>v==='all'||v===r.part||(v==='none'&&!r.scripts.length),
+data:db.groups,headers:['Census group','Persons in 2011','Named returns','Candidate scripts'],width:[22,17,32,29],
+find:r=>[r.name,r.id,...r.ids,...r.mt.map(x=>x[0]),list(r.scripts),...r.scripts].join(' '),
+show:r=>['<strong>'+escapeText(r.name)+'</strong>'+small(r.id+' · '+sign(r)),number(r.count)+small(r.other?'Including '+number(r.other)+' other returns':''),r.mt.map(x=>to('mother',x[0],x[0])).join(' · '),linkScripts(r.scripts)+small(r.ids.length?'Related codes · '+join(r.ids):'Needs review')],
+cols:['Group ID','Group','Schedule','Persons','Other returns','Named mother tongues','Script leads','Related ISO codes'],csv:r=>[r.id,r.name,sign(r),r.count,r.other,join(r.mt.map(t=>t[0])),list(r.scripts),join(r.ids)]},
+mother:{title:'Named mother tongues',desc:'All 270 published names, including smaller communities grouped under a larger label. An ISO link is a starting point. A blank link means identification still needs review.',
+options:[['all','All named returns'],['different','Name differs from group'],['A','Under a scheduled group'],['B','Under a non-scheduled group']],test:(r,v)=>v==='all'||v===r.part||(v==='different'&&norm(r.name)!==norm(r.parent)),
+data:db.returns.slice().sort(sortName),headers:['Reported name','Persons in 2011','Census group','Identifier lead'],width:[31,19,29,21],
+find:r=>join([r.name,r.parent,r.id,r.link]),show:r=>['<strong>'+escapeText(r.name)+'</strong>',number(r.count),to('census',r.id,r.parent)+small(r.id+' · '+sign(r)),r.link?to('language',r.link,r.link):'Unconfirmed'],
+cols:['Reported name','Persons','Group','Group ID','Related ISO code'],csv:r=>[r.name,r.count,r.parent,r.id,r.link]},
+language:{title:'Language records',desc:'The 557 records include overlapping, historical and administrative entries. Use the spoken first-language filter for 452 candidates. Treat script tags for unattested records as unverified metadata. Global vitality comes from Glottolog. The script and font columns show leads, pending a language-specific check.',
+options:[['all','All 557 records'],['living','452 spoken first-language records'],['risk','259 with global vitality concerns'],['missing','95 with no specific script tag'],['gap','Spoken, no matching view'],['partial','Spoken, partial script match'],['tag','Tag-only records'],['historical','Historical or dormant'],['sign','Glottolog sign languages'],['other','Other records']],
+test:(r,v)=>v==='all'||(r.scope==='Spoken L1'&&(v==='living'||(v==='risk'&&r.aes!=='not endangered')||(v==='missing'&&!r.codes.length)||(v==='gap'&&r.codes.length&&!r.fonts.length)||(v==='partial'&&r.fonts.length&&r.gaps.length)))||({tag:'Tag only',historical:'Historical or dormant',sign:'Signed',other:'Other records'}[v]===r.scope),
+data:db.records,headers:['Name and identifiers','Record and global vitality','Script leads','Candidate fonts'],width:[27,21,23,29],find:recSearch,
+show:r=>[label(r)+(r.glotto?'<p class="muted"><a href="https://glottolog.org/resource/languoid/id/'+r.glotto+'">'+r.glotto+'</a></p>':'')+small(join(r.related)),escapeText(r.category)+small(r.aes?'AES · '+r.aes:'Vitality unassessed')+small(r.region),linkScripts(r.codes)+small(list(r.flags)),view(r)+small(r.note)],
+cols:['Name','Other names','ISO','Glottocode','Family','Record type','Category','Global AES','Scripts','Codes','Tags','Fonts','Review','Census and SPPEL links'],csv:r=>[r.name,r.aliases,r.iso,r.glotto,r.family,r.scope,r.category,r.aes,list(r.codes),join(r.codes),r.tag,join(r.fonts),r.note,join(r.related)]},
+script:{title:'Script register',desc:'India-linked tags include historical, cross-border and experimental uses. 33 entries have a Brahmi display, including the Kodava Lipi draft. Another 13 show five native letters. The remaining 30 have catalogue entries. Select a language to inspect its record.',
+options:[['all','All 76 entries'],['Brahmi view','Brahmi display available'],['Native sample','Native letters only'],['Catalogue only','No sample yet']],test:(r,v)=>v==='all'||v===r.status,
+data:db.scripts,headers:['Script','Sample and availability','Linked records'],width:[23,30,47],find:r=>[r.sc,r.name,...r.langs,...r.ids,...r.fonts].join(' '),
+show:r=>['<strong>'+escapeText(r.name)+'</strong><p>'+tag(r.sc)+'</p>',icon(r)+escapeText(r.status)+small(join(r.fonts)),r.ids.map((k,i)=>to('language',k,r.langs[i])).join(' · ')],
+cols:['Script','Code','Status','Brahmi views','Related records','Record IDs'],csv:r=>[r.name,r.sc,r.status,join(r.fonts),join(r.langs),join(r.ids)]}
+};
+let mode='review',hits=[],page=0,exact='';
+const size=24;
+function draw(){
+ const d=dataSets[mode],key=norm($('query').value),f=$('filter').value;
+ hits=d.data.filter(r=>d.test(r,f)&&(exact?(mode==='script'?r.sc:mode==='census'?r.id:mode==='language'?r.key:r.name)===exact:norm(d.find(r)).includes(key)));
+ const pages=Math.ceil(hits.length/size);page=Math.max(0,Math.min(page,pages-1));
+ $('total').textContent=hits.length+' of '+d.data.length;
+ $('empty').hidden=hits.length>0;$('export').disabled=!hits.length;
+ $('rows').innerHTML=hits.slice(page*size,page*size+size).map(r=>'<tr>'+d.show(r).map((cell,i)=>'<td data-label="'+d.headers[i]+'">'+cell+'</td>').join('')+'</tr>').join('');
+ $('pager').hidden=pages<=1;$('prev').disabled=page===0;$('next').disabled=page+1>=pages;$('page').textContent=(page+1)+' / '+pages;
+}
+function select(tab,key=''){
+ mode=tab;page=0;exact=key;const d=dataSets[mode];
+ for(const b of document.querySelectorAll('[data-tab]'))b.setAttribute('aria-pressed',String(b.dataset.tab===tab));
+ $('filter').innerHTML=d.options.map(([k,s])=>'<option value="'+k+'">'+s+'</option>').join('');
+ $('filter').value=key?'all':d.options[0][0];
+ $('query').value=key;$('heading').textContent=d.title;$('explain').textContent=d.desc;
+ $('head').innerHTML='<tr>'+d.headers.map((h,i)=>'<th style="width:'+d.width[i]+'%" scope="col">'+h+'</th>').join('')+'</tr>';
+ draw();
+}
+$('query').addEventListener('input',()=>{exact='';page=0;draw()});
+$('filter').addEventListener('change',()=>{if(exact)$('query').value='';exact='';page=0;draw()});
+$('tabs').addEventListener('click',ev=>{const b=ev.target.closest('[data-tab]');if(b)select(b.dataset.tab)});
+$('rows').addEventListener('click',ev=>{const b=ev.target.closest('button[data-to]');if(b){select(b.dataset.to,b.dataset.key);$('tabs').scrollIntoView()}});
+$('reset').addEventListener('click',()=>select(mode));
+for(const [k,delta] of [['prev',-1],['next',1]])$(k).addEventListener('click',()=>{page+=delta;draw();$('start').scrollIntoView()});
+function csvText(){
+ const d=dataSets[mode],quote=s=>'"'+String(s??'').replace(/"/g,'""')+'"';
+ return '\ufeff'+[d.cols,...hits.map(d.csv)].map(x=>x.map(quote).join(',')).join('\r\n')+'\r\n';
+}
+$('export').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csvText()],{type:'text/csv;charset=utf-8'}));a.download='India-'+mode+'.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1500)});
+select('review');
+</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+Code point	Unicode name	Brahmi	Malayalam-Brahmi	Grandhi-Brahmi	Tamil-Brahmi	Telugu-Brahmi	Nagari-Brahmi	Gurumukhi-Brahmi	Bengali-Brahmi	Assamese-Brahmi	Tigalari-Brahmi	Meitei-Brahmi	Ahom-Brahmi	Chakma-Brahmi	Sylheti-Brahmi	Lepcha-Brahmi	Limbu-Brahmi	Tibetan-Brahmi	Saurashtra-Brahmi	Tirhuta-Brahmi	Kannada-Brahmi	Gujarati-Brahmi	Odia-Brahmi	Masaram-Gondi-Brahmi	Gunjala-Gondi-Brahmi	Warang-Citi-Brahmi	Ol-Chiki-Brahmi	Nag-Mundari-Brahmi	Ol-Onal-Brahmi	Tolong-Siki-Brahmi	Sora-Sompeng-Brahmi	Kodava-Brahmi	Wancho-Brahmi	Tangsa-Brahmi	Toto-Brahmi
+U+11000	BRAHMI SIGN CANDRABINDU	𑀀	ഁ	𑌁	𑀀	ఁ	ँ	𑀀	ঁ	ঁ	𑏊	𑀀	𑀀	𑄀	𑀀	𑀀	𑀀	ྂ	ꣅ	𑒿	ಁ	ઁ	ଁ	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀	𑀀
+U+11001	BRAHMI SIGN ANUSVARA	𑀁	ം	𑌂	ஂ	ం	ं	ਂ	ং	ং	𑏌	ꯪ	𑜪	𑄁	ꠋ	ᰵ	ᤲ	ཾ	ꢀ	𑓀	ಂ	ં	ଂ	𑵀	𑶕	𑀁	𑀁	𑀁	𑀁	𑀁	𑀁	Kodava SIGN ANUSVARA	𑀁	𑀁	𑀁
+U+11002	BRAHMI SIGN VISARGA	𑀂	ഃ	𑌃	ஃ	ః	ः	ਃ	ঃ	ঃ	𑏍	ꫵ	𑀂	𑄂	𑀂	𑀂	𑀂	ཿ	ꢁ	𑓁	ಃ	ઃ	ଃ	𑵁	𑶖	𑀂	𑀂	𑀂	𑀂	𑀂	𑀂	Kodava SIGN VISARGA	𑀂	𑀂	𑀂
+U+11003	BRAHMI SIGN JIHVAMULIYA	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃	𑀃
+U+11004	BRAHMI SIGN UPADHMANIYA	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄	𑀄
+U+11005	BRAHMI LETTER A	𑀅	അ	𑌅	அ	అ	अ	ਅ	অ	অ	𑎀	ꯑ	𑜒	𑄃𑄧	ꠀ	ᰣ	ᤀ	ཨ	ꢂ	𑒁	ಅ	અ	ଅ	𑴀	𑵠	𑣁	ᱚ	𞓕	𞗖	𑶴	𑃢	Kodava LETTER A	𞋁	𖩴	𞊭
+U+11006	BRAHMI LETTER AA	𑀆	ആ	𑌆	ஆ	ఆ	आ	ਆ	আ	আ	𑎁	ꯑꯥ	𑜒𑜡	𑄃	𑀆	ᰣᰦ	𑀆	ཨཱ	ꢃ	𑒂	ಆ	આ	ଆ	𑴁	𑵡	𑀆	ᱟ	𑀆	𑀆	𑶵	𑀆	Kodava LETTER AA	𞋀	𑀆	𑀆
+U+11007	BRAHMI LETTER I	𑀇	ഇ	𑌇	இ	ఇ	इ	ਇ	ই	ই	𑎂	ꯏ	𑜒𑜢	𑄄	ꠁ	ᰣᰧ	ᤀᤡ	ཨི	ꢄ	𑒃	ಇ	ઇ	ଇ	𑴂	𑵢	𑣂	ᱤ	𞓚	𞗜	𑶰	𑃤	Kodava LETTER I	𞋜	𖪀	𞊡
+U+11008	BRAHMI LETTER II	𑀈	ഈ	𑌈	ஈ	ఈ	ई	ਈ	ঈ	ঈ	𑎃	𑀈	𑜒𑜣	𑄄𑄩	𑀈	𑀈	𑀈	ཨཱི	ꢅ	𑒄	ಈ	ઈ	ଈ	𑴃	𑵣	𑣆	ᱤᱻ	𑀈	𑀈	𑶰𑷙	𑀈	Kodava LETTER II	𑀈	𑀈	𑀈
+U+11009	BRAHMI LETTER U	𑀉	ഉ	𑌉	உ	ఉ	उ	ਉ	উ	উ	𑎄	ꯎ	𑜒𑜤	𑄅	ꠃ	ᰣᰪ	ᤀᤢ	ཨུ	ꢆ	𑒅	ಉ	ઉ	ଉ	𑴄	𑵤	𑣃	ᱩ	𞓟	𞗢	𑶲	𑃥	Kodava LETTER U	𞋞	𖪄	𞊥
+U+1100A	BRAHMI LETTER UU	𑀊	ഊ	𑌊	ஊ	ఊ	ऊ	ਊ	ঊ	ঊ	𑎅	𑀊	𑜒𑜥	𑄅𑄫	𑀊	ᰣᰫ	𑀊	ཨཱུ	ꢇ	𑒆	ಊ	ઊ	ଊ	𑴅	𑵥	𑣇	ᱩᱻ	𑀊	𑀊	𑶲𑷙	𑀊	Kodava LETTER UU	𑀊	𑀊	𑀊
+U+1100B	BRAHMI LETTER VOCALIC R	𑀋	ഋ	𑌋	𑀋	ఋ	ऋ	𑀋	ঋ	ঋ	𑎆	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	ཨྲྀ	ꢈ	𑒇	ಋ	ઋ	ଋ	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋	𑀋
+U+1100C	BRAHMI LETTER VOCALIC RR	𑀌	ൠ	𑍠	𑀌	ౠ	ॠ	𑀌	ৠ	ৠ	𑎇	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	ཨཷ	ꢉ	𑒈	ೠ	ૠ	ୠ	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌	𑀌
+U+1100D	BRAHMI LETTER VOCALIC L	𑀍	ഌ	𑌌	𑀍	ఌ	ऌ	𑀍	ঌ	ঌ	𑎈	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	ཨླྀ	ꢊ	𑒉	ಌ	ઌ	ଌ	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍	𑀍
+U+1100E	BRAHMI LETTER VOCALIC LL	𑀎	ൡ	𑍡	𑀎	ౡ	ॡ	𑀎	ৡ	ৡ	𑎉	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	ཨཹ	ꢋ	𑒊	ೡ	ૡ	ୡ	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎	𑀎
+U+1100F	BRAHMI LETTER E	𑀏	ഏ	𑌏	ஏ	ఏ	ए	ਏ	এ	এ	𑎋	ꯑꯦ	𑜒𑜦	𑄆	ꠄ	ᰣᰬ	ᤀᤣ	ཨེ	ꢍ	𑒋	ಏ	એ	ଏ	𑴆	𑵧	𑣈	ᱮ	𞓤	𞗨	𑶱	𑃣	Kodava LETTER E	𞋛	𖩼	𞊦
+U+11010	BRAHMI LETTER AI	𑀐	ഐ	𑌐	ஐ	ఐ	ऐ	ਐ	ঐ	ঐ	𑎎	ꯑꯩ	𑜒𑜩	𑄃𑄭	𑀐	𑀐	ᤀᤤ	ཨཻ	ꢎ	𑒌	ಐ	ઐ	ଐ	𑴈	𑵨	𑀐	𑀐	𑀐	𑀐	𑀐	𑀐	Kodava LETTER AI	𑀐	𑀐	𑀐
+U+11011	BRAHMI LETTER O	𑀑	ഓ	𑌓	ஓ	ఓ	ओ	ਓ	ও	ও	𑎐	ꯑꯣ	𑜒𑜨	𑄃𑄮	ꠅ	ᰣᰩ	ᤀᤥ	ཨོ	ꢐ	𑒍	ಓ	ઓ	ଓ	𑴉	𑵪	𑣉	ᱳ	𞓐	𞗐	𑶳	𑃦	Kodava LETTER O	𞋕	𖩰	𞊪
+U+11012	BRAHMI LETTER AU	𑀒	ഔ	𑌔	ஔ	ఔ	औ	ਔ	ঔ	ঔ	𑎑	ꯑꯧ	𑜒𑜧	𑄃𑄯	𑀒	𑀒	ᤀᤦ	ཨཽ	ꢑ	𑒎	ಔ	ઔ	ଔ	𑴋	𑵫	𑀒	𑀒	𑀒	𑀒	𑀒	𑀒	𑀒	𞋖	𑀒	𑀒
+U+11013	BRAHMI LETTER KA	𑀓	ക	𑌕	க	క	क	ਕ	ক	ক	𑎒	ꯀ	𑜀	𑄇	ꠇ	ᰀ	ᤁ	ཀ	ꢒ	𑒏	ಕ	ક	କ	𑴌	𑵱	𑣌	ᱠ	𞓢	𞗣	𑷊	𑃟	Kodava LETTER KA	𞋔	𖪠	𞊔
+U+11014	BRAHMI LETTER KHA	𑀔	ഖ	𑌖	க	ఖ	ख	ਖ	খ	খ	𑎓	ꯈ	𑜁	𑄈	ꠈ	ᰂ	ᤂ	ཁ	ꢓ	𑒐	ಖ	ખ	ଖ	𑴍	𑵲	𑀔	𑀔	𑀔	𑀔	𑷋	𑀔	Kodava LETTER KHA	𞋙	𖪡	𑀔
+U+11015	BRAHMI LETTER GA	𑀕	ഗ	𑌗	க	గ	ग	ਗ	গ	গ	𑎔	ꯒ	𑜕	𑄉	ꠉ	ᰃ	ᤃ	ག	ꢔ	𑒑	ಗ	ગ	ଗ	𑴎	𑵶	𑣋	ᱜ	𞓦	𞗭	𑷌	𑃕	Kodava LETTER GA	𞋅	𖪢	𞊕
+U+11016	BRAHMI LETTER GHA	𑀖	ഘ	𑌘	க	ఘ	घ	ਘ	ঘ	ঘ	𑎕	ꯘ	𑜗	𑄊	ꠊ	𑀖	ᤄ	གྷ	ꢕ	𑒒	ಘ	ઘ	ଘ	𑴏	𑵷	𑀖	𑀖	𑀖	𑀖	𑷍	𑀖	Kodava LETTER GHA	𑀖	𖪷	𑀖
+U+11017	BRAHMI LETTER NGA	𑀗	ങ	𑌙	ங	ఙ	ङ	ਙ	ঙ	ঙ	𑎖	ꯉ	𑜂	𑄋	𑀗	ᰅ	ᤅ	ང	ꢖ	𑒓	ಙ	ઙ	ଙ	𑴐	𑶄	𑣊	ᱝ	𞓔	𞗒	𑷎	𑃗	Kodava LETTER NGA	𞋝	𖪣	𞊘
+U+11018	BRAHMI LETTER CA	𑀘	ച	𑌚	ச	చ	च	ਚ	চ	চ	𑎗	ꯆ	𑀘	𑄌	ꠌ	ᰆ	ᤆ	ཙ	ꢗ	𑒔	ಚ	ચ	ଚ	𑴑	𑵻	𑣏	ᱪ	𞓠	𞗫	𑷅	𑃓	Kodava LETTER CA	𞋃	𖪵	𑀘
+U+11019	BRAHMI LETTER CHA	𑀙	ഛ	𑌛	ச	ఛ	छ	ਛ	ছ	ছ	𑎘	𑀙	𑜋	𑄍	ꠍ	ᰇ	ᤇ	ཚ	ꢘ	𑒕	ಛ	છ	ଛ	𑴒	𑵼	𑀙	𑀙	𑀙	𑀙	𑷆	𑀙	Kodava LETTER CHA	𑀙	𖪽	𞊚
+U+1101A	BRAHMI LETTER JA	𑀚	ജ	𑌜	ஜ	జ	ज	ਜ	জ	জ	𑎙	ꯖ	𑜊	𑄎	ꠎ	ᰈ	ᤈ	ཛ	ꢙ	𑒖	ಜ	જ	ଜ	𑴓	𑶀	𑣎	ᱡ	𞓖	𞗥	𑷇	𑃠	Kodava LETTER JA	𞋐	𑀚	𞊝
+U+1101B	BRAHMI LETTER JHA	𑀛	ഝ	𑌝	ஜ	ఝ	झ	ਝ	ঝ	ঝ	𑎚	ꯓ	𑜙	𑄏	ꠏ	𑀛	ᤉ	ཛྷ	ꢚ	𑒗	ಝ	ઝ	ଝ	𑴔	𑶁	𑀛	𑀛	𑀛	𑀛	𑷈	𑀛	Kodava LETTER JHA	𑀛	𑀛	𑀛
+U+1101C	BRAHMI LETTER NYA	𑀜	ഞ	𑌞	ஞ	ఞ	ञ	ਞ	ঞ	ঞ	𑎛	𑀜	𑜐	𑄐	𑀜	ᰉ	ᤊ	ཉ	ꢛ	𑒘	ಞ	ઞ	ଞ	𑴕	𑀜	𑣍	ᱧ	𞓘	𞗦	𑷉	𑃡	Kodava LETTER NYA	𞋩	𖪨	𑀜
+U+1101D	BRAHMI LETTER TTA	𑀝	ട	𑌟	ட	ట	ट	ਟ	ট	ট	𑎜	𑀝	𑀝	𑄑	ꠐ	ᱍ	𑀝	ཊ	ꢜ	𑒙	ಟ	ટ	ଟ	𑴖	𑵽	𑣒	ᱴ	𞓩	𞗟	𑷀	𑀝	Kodava LETTER TTA	𑀝	𑀝	𑀝
+U+1101E	BRAHMI LETTER TTHA	𑀞	ഠ	𑌠	ட	ఠ	ठ	ਠ	ঠ	ঠ	𑎝	𑀞	𑀞	𑄒	ꠑ	ᱎ	𑀞	ཋ	ꢝ	𑒚	ಠ	ઠ	ଠ	𑴗	𑵾	𑀞	𑀞	𑀞	𑀞	𑷁	𑀞	Kodava LETTER TTHA	𑀞	𑀞	𑀞
+U+1101F	BRAHMI LETTER DDA	𑀟	ഡ	𑌡	ட	డ	ड	ਡ	ড	ড	𑎞	𑀟	𑀟	𑄓	ꠒ	ᱏ	𑀟	ཌ	ꢞ	𑒛	ಡ	ડ	ଡ	𑴘	𑶂	𑣑	ᱰ	𞓜	𞗤	𑷂	𑀟	Kodava LETTER DDA	𑀟	𑀟	𑀟
+U+11020	BRAHMI LETTER DDHA	𑀠	ഢ	𑌢	ட	ఢ	ढ	ਢ	ঢ	ঢ	𑎟	𑀠	𑀠	𑄔	ꠓ	𑀠	𑀠	ཌྷ	ꢟ	𑒜	ಢ	ઢ	ଢ	𑴙	𑶃	𑀠	𑀠	𑀠	𑀠	𑷃	𑀠	Kodava LETTER DDHA	𑀠	𑀠	𑀠
+U+11021	BRAHMI LETTER NNA	𑀡	ണ	𑌣	ண	ణ	ण	ਣ	ণ	ণ	𑎠	𑀡	𑀡	𑄕	𑀡	𑀡	𑀡	ཎ	ꢠ	𑒝	ಣ	ણ	ଣ	𑴚	𑀡	𑣐	ᱬ	𞓥	𞗬	𑷄	𑀡	Kodava LETTER NNA	𑀡	𑀡	𑀡
+U+11022	BRAHMI LETTER TA	𑀢	ത	𑌤	த	త	त	ਤ	ত	ত	𑎡	ꯇ	𑜄	𑄖	ꠔ	ᰊ	ᤋ	ཏ	ꢡ	𑒞	ತ	ત	ତ	𑴛	𑵳	𑣕	ᱛ	𞓝	𞗝	𑶻	𑃑	Kodava LETTER TA	𞋋	𖪰	𞊒
+U+11023	BRAHMI LETTER THA	𑀣	ഥ	𑌥	த	థ	थ	ਥ	থ	থ	𑎢	ꯊ	𑜌	𑄗	ꠕ	ᰋ	ᤌ	ཐ	ꢢ	𑒟	ಥ	થ	ଥ	𑴜	𑵴	𑀣	𑀣	𑀣	𑀣	𑶼	𑀣	Kodava LETTER THA	𞋌	𖪹	𑀣
+U+11024	BRAHMI LETTER DA	𑀤	ദ	𑌦	த	ద	द	ਦ	দ	দ	𑎣	ꯗ	𑜓	𑄘	ꠖ	ᰌ	ᤍ	ད	ꢣ	𑒠	ದ	દ	ଦ	𑴝	𑵸	𑣔	ᱫ	𞓡	𞗠	𑶽	𑃔	Kodava LETTER DA	𞋄	𖪱	𞊓
+U+11025	BRAHMI LETTER DHA	𑀥	ധ	𑌧	த	ధ	ध	ਧ	ধ	ধ	𑎤	ꯙ	𑜔	𑄙	ꠗ	𑀥	ᤎ	དྷ	ꢤ	𑒡	ಧ	ધ	ଧ	𑴞	𑵹	𑀥	𑀥	𑀥	𑀥	𑶾	𑀥	Kodava LETTER DHA	𑀥	𖪼	𑀥
+U+11026	BRAHMI LETTER NA	𑀦	ന	𑌨	ந	న	न	ਨ	ন	ন	𑎥	ꯅ	𑜃	𑄚	ꠘ	ᰍ	ᤏ	ན	ꢥ	𑒢	ನ	ન	ନ	𑴟	𑵺	𑣓	ᱱ	𞓨	𞗡	𑶿	𑃙	Kodava LETTER NA	𞋉	𖪬	𞊗
+U+11027	BRAHMI LETTER PA	𑀧	പ	𑌪	ப	ప	प	ਪ	প	প	𑎦	ꯄ	𑜆	𑄛	ꠙ	ᰎ	ᤐ	པ	ꢦ	𑒣	ಪ	પ	ପ	𑴠	𑶅	𑣘	ᱯ	𞓑	𞗞	𑶶	𑃛	Kodava LETTER PA	𞋊	𖪧	𞊐
+U+11028	BRAHMI LETTER PHA	𑀨	ഫ	𑌫	ப	ఫ	फ	ਫ	ফ	ফ	𑎧	ꯐ	𑜇	𑄜	ꠚ	ᰐ	ᤑ	ཕ	ꢧ	𑒤	ಫ	ફ	ଫ	𑴡	𑶆	𑀨	𑀨	𑀨	𑀨	𑶷	𑀨	Kodava LETTER PHA	𞋇	𖪩	𑀨
+U+11029	BRAHMI LETTER BA	𑀩	ബ	𑌬	ப	బ	ब	ਬ	ব	ব	𑎨	ꯕ	𑜈	𑄝	ꠛ	ᰓ	ᤒ	བ	ꢨ	𑒥	ಬ	બ	ବ	𑴢	𑵮	𑣗	ᱵ	𞓗	𞗘	𑶸	𑃒	Kodava LETTER BA	𞋂	𖪪	𞊑
+U+1102A	BRAHMI LETTER BHA	𑀪	ഭ	𑌭	ப	భ	भ	ਭ	ভ	ভ	𑎩	ꯚ	𑜘	𑄞	ꠜ	𑀪	ᤓ	བྷ	ꢩ	𑒦	ಭ	ભ	ଭ	𑴣	𑵯	𑀪	𑀪	𑀪	𑀪	𑶹	𑀪	Kodava LETTER BHA	𑀪	𑀪	𑀪
+U+1102B	BRAHMI LETTER MA	𑀫	മ	𑌮	ம	మ	म	ਮ	ম	ম	𑎪	ꯃ	𑜉	𑄟	ꠝ	ᰕ	ᤔ	མ	ꢪ	𑒧	ಮ	મ	ମ	𑴤	𑵰	𑣖	ᱢ	𞓧	𞗑	𑶺	𑃖	Kodava LETTER MA	𞋘	𖪫	𞊖
+U+1102C	BRAHMI LETTER YA	𑀬	യ	𑌯	ய	య	य	ਯ	য	য	𑎫	ꯌ	𑀬	𑄡	𑀬	ᰚ	ᤕ	ཡ	ꢫ	𑒨	ಯ	ય	ଯ	𑴥	𑵬	𑣅	ᱭ	𞓓	𞗕	𑷏	𑃜	Kodava LETTER YA	𞋆	𖪥	𞊛
+U+1102D	BRAHMI LETTER RA	𑀭	ര	𑌰	ர	ర	र	ਰ	র	ৰ	𑎬	ꯔ	𑜍	𑄢	ꠞ	ᰛ	ᤖ	ར	ꢬ	𑒩	ರ	ર	ର	𑴦	𑶈	𑣜	ᱨ	𞓣	𞗧	𑷐	𑃝	Kodava LETTER RA	𞋗	𖪲	𞊟
+U+1102E	BRAHMI LETTER LA	𑀮	ല	𑌲	ல	ల	ल	ਲ	ল	ল	𑎭	ꯂ	𑜎	𑄣	ꠟ	ᰜ	ᤗ	ལ	ꢭ	𑒪	ಲ	લ	ଲ	𑴧	𑵵	𑣚	ᱞ	𞓒	𞗚	𑷑	𑃘	Kodava LETTER LA	𞋈	𖪮	𞊠
+U+1102F	BRAHMI LETTER VA	𑀯	വ	𑌵	வ	వ	व	ਵ	𑀯	ৱ	𑎮	ꯋ	𑀯	𑄤	𑀯	ᰟ	ᤘ	ཝ	ꢮ	𑒫	ವ	વ	ଵ	𑴨	𑵭	𑀯	ᱶ	𑀯	𑀯	𑷒	𑃚	Kodava LETTER VA	𞋓	𑀯	𑀯
+U+11030	BRAHMI LETTER SHA	𑀰	ശ	𑌶	ஶ	శ	श	ਸ਼	শ	শ	𑎯	𑀰	𑀰	𑀰	𑀰	ᰡ	ᤙ	ཤ	ꢯ	𑒬	ಶ	શ	ଶ	𑴩	𑀰	𑀰	𑀰	𑀰	𑀰	𑀰	𑀰	Kodava LETTER SHA	𞋏	𖪴	𑀰
+U+11031	BRAHMI LETTER SSA	𑀱	ഷ	𑌷	ஷ	ష	ष	𑀱	ষ	ষ	𑎰	𑀱	𑀱	𑀱	𑀱	𑀱	ᤚ	ཥ	ꢰ	𑒭	ಷ	ષ	ଷ	𑴪	𑀱	𑣝	𑀱	𑀱	𑀱	𑀱	𑀱	Kodava LETTER SSA	𑀱	𑀱	𑀱
+U+11032	BRAHMI LETTER SA	𑀲	സ	𑌸	ஸ	స	स	ਸ	স	স	𑎱	ꯁ	𑜏	𑄥	ꠡ	ᰠ	ᤛ	ས	ꢱ	𑒮	ಸ	સ	ସ	𑴫	𑶉	𑣞	ᱥ	𞓛	𞗩	𑷔	𑃐	Kodava LETTER SA	𞋎	𖪤	𞊙
+U+11033	BRAHMI LETTER HA	𑀳	ഹ	𑌹	ஹ	హ	ह	ਹ	হ	হ	𑎲	ꯍ	𑜑	𑄦	ꠢ	ᰝ	ᤜ	ཧ	ꢲ	𑒯	ಹ	હ	ହ	𑴬	𑶇	𑣙	ᱦ	𞓞	𞗪	𑷕	𑀳	Kodava LETTER HA	𞋚	𖪭	𞊞
+U+11034	BRAHMI LETTER LLA	𑀴	ള	𑌳	ள	ళ	ळ	ਲ਼	𑀴	𑀴	𑎳	𑀴	𑀴	𑀴	𑀴	𑀴	𑀴	𑀴	ꢳ	𑀴	ಳ	ળ	ଳ	𑴭	𑵿	𑀴	𑀴	𞓪	𑀴	𑀴	𑀴	Kodava LETTER LLA	𑀴	𑀴	𑀴
+U+11035	BRAHMI LETTER OLD TAMIL LLLA	𑀵	ഴ	𑀵	ழ	ఴ	ऴ	𑀵	𑀵	𑀵	𑎵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	ೞ	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵	𑀵
+U+11036	BRAHMI LETTER OLD TAMIL RRA	𑀶	റ	𑀶	ற	ఱ	ऱ	𑀶	𑀶	𑀶	𑎴	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	ಱ	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶	𑀶
+U+11037	BRAHMI LETTER OLD TAMIL NNNA	𑀷	ഩ	𑀷	ன	𑀷	ऩ	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷	𑀷
+U+11038	BRAHMI VOWEL SIGN AA	𑀸	ാ	𑌾	ா	ా	ा	ਾ	া	া	𑎸	ꯥ	𑜡	𑅅	𑀸	ᰦ	𑀸	ཱ	ꢵ	𑒰	ಾ	ા	ା	𑴱	𑶊	𑀸	ᱟ	𑀸	𑀸	𑶵	𑀸	Kodava VOWEL SIGN AA	𞋀	𑀸	𑀸
+U+11039	BRAHMI VOWEL SIGN BHATTIPROLU AA	𑀹	ാ	𑌾	ா	ా	ा	ਾ	া	া	𑎸	ꯥ	𑜡	𑅅	𑀹	ᰦ	𑀹	ཱ	ꢵ	𑒰	ಾ	ા	ା	𑴱	𑶊	𑀹	ᱟ	𑀹	𑀹	𑶵	𑀹	Kodava VOWEL SIGN BHATTIPROLU AA	𞋀	𑀹	𑀹
+U+1103A	BRAHMI VOWEL SIGN I	𑀺	ി	𑌿	ி	ి	ि	ਿ	ি	ি	𑎹	ꯤ	𑜢	𑄨	ꠤ	ᰧ	ᤡ	ི	ꢶ	𑒱	ಿ	િ	ି	𑴲	𑶋	𑣂	ᱤ	𞓚	𞗜	𑶰	𑃤	Kodava VOWEL SIGN I	𞋜	𖪀	𞊡
+U+1103B	BRAHMI VOWEL SIGN II	𑀻	ീ	𑍀	ீ	ీ	ी	ੀ	ী	ী	𑎺	𑀻	𑜣	𑄩	𑀻	𑀻	𑀻	ཱི	ꢷ	𑒲	ೀ	ી	ୀ	𑴳	𑶌	𑣆	ᱤᱻ	𑀻	𑀻	𑶰𑷙	𑀻	Kodava VOWEL SIGN II	𑀻	𑀻	𑀻
+U+1103C	BRAHMI VOWEL SIGN U	𑀼	ു	𑍁	ு	ు	ु	ੁ	ু	ু	𑎻	ꯨ	𑜤	𑄪	ꠥ	ᰪ	ᤢ	ུ	ꢸ	𑒳	ು	ુ	ୁ	𑴴	𑶍	𑣃	ᱩ	𞓟	𞗢	𑶲	𑃥	Kodava VOWEL SIGN U	𞋞	𖪄	𞊥
+U+1103D	BRAHMI VOWEL SIGN UU	𑀽	ൂ	𑍂	ூ	ూ	ू	ੂ	ূ	ূ	𑎼	𑀽	𑜥	𑄫	𑀽	ᰫ	𑀽	ཱུ	ꢹ	𑒴	ೂ	ૂ	ୂ	𑴵	𑶎	𑣇	ᱩᱻ	𑀽	𑀽	𑶲𑷙	𑀽	Kodava VOWEL SIGN UU	𑀽	𑀽	𑀽
+U+1103E	BRAHMI VOWEL SIGN VOCALIC R	𑀾	ൃ	𑍃	𑀾	ృ	ृ	𑀾	ৃ	ৃ	𑎽	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	ྲྀ	ꢺ	𑒵	ೃ	ૃ	ୃ	𑴶	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾	𑀾
+U+1103F	BRAHMI VOWEL SIGN VOCALIC RR	𑀿	ൄ	𑍄	𑀿	ౄ	ॄ	𑀿	ৄ	ৄ	𑎾	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	ཷ	ꢻ	𑒶	ೄ	ૄ	ୄ	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿	𑀿
+U+11040	BRAHMI VOWEL SIGN VOCALIC L	𑁀	ൢ	𑍢	𑁀	ౢ	ॢ	𑁀	ৢ	ৢ	𑎿	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	ླྀ	ꢼ	𑒷	ೢ	ૢ	ୢ	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀	𑁀
+U+11041	BRAHMI VOWEL SIGN VOCALIC LL	𑁁	ൣ	𑍣	𑁁	ౣ	ॣ	𑁁	ৣ	ৣ	𑏀	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	ཹ	ꢽ	𑒸	ೣ	ૣ	ୣ	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁	𑁁
+U+11042	BRAHMI VOWEL SIGN E	𑁂	േ	𑍇	ே	ే	े	ੇ	ে	ে	𑏂	ꯦ	𑜦	𑄬	ꠦ	ᰬ	ᤣ	ེ	ꢿ	𑒹	ೇ	ે	େ	𑴺	𑶐	𑣈	ᱮ	𞓤	𞗨	𑶱	𑃣	Kodava VOWEL SIGN E	𞋛	𖩼	𞊦
+U+11043	BRAHMI VOWEL SIGN AI	𑁃	ൈ	𑍈	ை	ై	ै	ੈ	ৈ	ৈ	𑏅	ꯩ	𑜩	𑄭	𑁃	𑁃	ᤤ	ཻ	ꣀ	𑒻	ೈ	ૈ	ୈ	𑴼	𑶑	𑁃	𑁃	𑁃	𑁃	𑁃	𑁃	Kodava VOWEL SIGN AI	𑁃	𑁃	𑁃
+U+11044	BRAHMI VOWEL SIGN O	𑁄	ോ	𑍋	ோ	ో	ो	ੋ	ো	ো	𑏇	ꯣ	𑜨	𑄮	ꠧ	ᰩ	ᤥ	ོ	ꣂ	𑒽	ೋ	ો	ୋ	𑴽	𑶓	𑣉	ᱳ	𞓐	𞗐	𑶳	𑃦	Kodava VOWEL SIGN O	𞋕	𖩰	𞊪
+U+11045	BRAHMI VOWEL SIGN AU	𑁅	ൗ	𑍌	ௌ	ౌ	ौ	ੌ	ৌ	ৌ	𑏈	ꯧ	𑜧	𑄯	𑁅	𑁅	ᤦ	ཽ	ꣃ	𑒾	ೌ	ૌ	ୌ	𑴿	𑶔	𑁅	𑁅	𑁅	𑁅	𑁅	𑁅	𑁅	𞋖	𑁅	𑁅
+U+11046	BRAHMI VIRAMA	𑁆	്	𑍍	்	్	्	੍	্	্	𑏎	꯭	𑜫	𑄴	꠆	𑁆	᤻	྄	꣄	𑓂	್	્	୍	𑵄	𑶗	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	𑁆	Kodava VIRAMA	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]
+U+11047	BRAHMI DANDA	𑁇	।	।	।	।	।	।	।	।	𑏔	꯫	𑜼	𑅁	।	᰻	𑁇	།	꣎	।	।	।	।	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇	𑁇
+U+11048	BRAHMI DOUBLE DANDA	𑁈	॥	॥	॥	॥	॥	॥	॥	॥	𑏕	꯫	𑜽	𑅂	॥	᰼	𑁈	༎	꣏	॥	॥	॥	॥	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈	𑁈
+U+11049	BRAHMI PUNCTUATION DOT	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉	𑁉
+U+1104A	BRAHMI PUNCTUATION DOUBLE DOT	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊	𑁊
+U+1104B	BRAHMI PUNCTUATION LINE	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋	𑁋
+U+1104C	BRAHMI PUNCTUATION CRESCENT BAR	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌	𑁌
+U+1104D	BRAHMI PUNCTUATION LOTUS	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍	𑁍
+U+11052	BRAHMI NUMBER ONE	𑁒	൧	௧	௧	౧	१	੧	১	১	𑁒	꯱	𑜱	𑄷	𑁒	᱁	᥇	༡	꣑	𑓑	೧	૧	୧	𑵑	𑶡	𑣡	᱑	𞓱	𞗲	𑁒	𑃱	𑁒	𞋱	𖫁	𑁒
+U+11053	BRAHMI NUMBER TWO	𑁓	൨	௨	௨	౨	२	੨	২	২	𑁓	꯲	𑜲	𑄸	𑁓	᱂	᥈	༢	꣒	𑓒	೨	૨	୨	𑵒	𑶢	𑣢	᱒	𞓲	𞗳	𑁓	𑃲	𑁓	𞋲	𖫂	𑁓
+U+11054	BRAHMI NUMBER THREE	𑁔	൩	௩	௩	౩	३	੩	৩	৩	𑁔	꯳	𑜳	𑄹	𑁔	᱃	᥉	༣	꣓	𑓓	೩	૩	୩	𑵓	𑶣	𑣣	᱓	𞓳	𞗴	𑁔	𑃳	𑁔	𞋳	𖫃	𑁔
+U+11055	BRAHMI NUMBER FOUR	𑁕	൪	௪	௪	౪	४	੪	৪	৪	𑁕	꯴	𑜴	𑄺	𑁕	᱄	᥊	༤	꣔	𑓔	೪	૪	୪	𑵔	𑶤	𑣤	᱔	𞓴	𞗵	𑁕	𑃴	𑁕	𞋴	𖫄	𑁕
+U+11056	BRAHMI NUMBER FIVE	𑁖	൫	௫	௫	౫	५	੫	৫	৫	𑁖	꯵	𑜵	𑄻	𑁖	᱅	᥋	༥	꣕	𑓕	೫	૫	୫	𑵕	𑶥	𑣥	᱕	𞓵	𞗶	𑁖	𑃵	𑁖	𞋵	𖫅	𑁖
+U+11057	BRAHMI NUMBER SIX	𑁗	൬	௬	௬	౬	६	੬	৬	৬	𑁗	꯶	𑜶	𑄼	𑁗	᱆	᥌	༦	꣖	𑓖	೬	૬	୬	𑵖	𑶦	𑣦	᱖	𞓶	𞗷	𑁗	𑃶	𑁗	𞋶	𖫆	𑁗
+U+11058	BRAHMI NUMBER SEVEN	𑁘	൭	௭	௭	౭	७	੭	৭	৭	𑁘	꯷	𑜷	𑄽	𑁘	᱇	᥍	༧	꣗	𑓗	೭	૭	୭	𑵗	𑶧	𑣧	᱗	𞓷	𞗸	𑁘	𑃷	𑁘	𞋷	𖫇	𑁘
+U+11059	BRAHMI NUMBER EIGHT	𑁙	൮	௮	௮	౮	८	੮	৮	৮	𑁙	꯸	𑜸	𑄾	𑁙	᱈	᥎	༨	꣘	𑓘	೮	૮	୮	𑵘	𑶨	𑣨	᱘	𞓸	𞗹	𑁙	𑃸	𑁙	𞋸	𖫈	𑁙
+U+1105A	BRAHMI NUMBER NINE	𑁚	൯	௯	௯	౯	९	੯	৯	৯	𑁚	꯹	𑜹	𑄿	𑁚	᱉	᥏	༩	꣙	𑓙	೯	૯	୯	𑵙	𑶩	𑣩	᱙	𞓹	𞗺	𑁚	𑃹	𑁚	𞋹	𖫉	𑁚
+U+1105B	BRAHMI NUMBER TEN	𑁛	൰	௰	௰	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑣪	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛	𑁛
+U+1105C	BRAHMI NUMBER TWENTY	𑁜	൨൰	௨௰	௨௰	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑣫	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜	𑁜
+U+1105D	BRAHMI NUMBER THIRTY	𑁝	൩൰	௩௰	௩௰	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑣬	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝	𑁝
+U+1105E	BRAHMI NUMBER FORTY	𑁞	൪൰	௪௰	௪௰	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑣭	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞	𑁞
+U+1105F	BRAHMI NUMBER FIFTY	𑁟	൫൰	௫௰	௫௰	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑣮	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟	𑁟
+U+11060	BRAHMI NUMBER SIXTY	𑁠	൬൰	௬௰	௬௰	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑣯	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠	𑁠
+U+11061	BRAHMI NUMBER SEVENTY	𑁡	൭൰	௭௰	௭௰	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑣰	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡	𑁡
+U+11062	BRAHMI NUMBER EIGHTY	𑁢	൮൰	௮௰	௮௰	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑣱	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢	𑁢
+U+11063	BRAHMI NUMBER NINETY	𑁣	൯൰	௯௰	௯௰	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑣲	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣	𑁣
+U+11064	BRAHMI NUMBER ONE HUNDRED	𑁤	൱	௱	௱	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤	𑁤
+U+11065	BRAHMI NUMBER ONE THOUSAND	𑁥	൲	௲	௲	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥	𑁥
+U+11066	BRAHMI DIGIT ZERO	𑁦	൦	௦	௦	౦	०	੦	০	০	𑁦	꯰	𑜰	𑄶	𑁦	᱀	᥆	༠	꣐	𑓐	೦	૦	୦	𑵐	𑶠	𑣠	᱐	𞓰	𞗱	𑁦	𑃰	𑁦	𞋰	𖫀	𑁦
+U+11067	BRAHMI DIGIT ONE	𑁧	൧	௧	௧	౧	१	੧	১	১	𑁧	꯱	𑜱	𑄷	𑁧	᱁	᥇	༡	꣑	𑓑	೧	૧	୧	𑵑	𑶡	𑣡	᱑	𞓱	𞗲	𑁧	𑃱	𑁧	𞋱	𖫁	𑁧
+U+11068	BRAHMI DIGIT TWO	𑁨	൨	௨	௨	౨	२	੨	২	২	𑁨	꯲	𑜲	𑄸	𑁨	᱂	᥈	༢	꣒	𑓒	೨	૨	୨	𑵒	𑶢	𑣢	᱒	𞓲	𞗳	𑁨	𑃲	𑁨	𞋲	𖫂	𑁨
+U+11069	BRAHMI DIGIT THREE	𑁩	൩	௩	௩	౩	३	੩	৩	৩	𑁩	꯳	𑜳	𑄹	𑁩	᱃	᥉	༣	꣓	𑓓	೩	૩	୩	𑵓	𑶣	𑣣	᱓	𞓳	𞗴	𑁩	𑃳	𑁩	𞋳	𖫃	𑁩
+U+1106A	BRAHMI DIGIT FOUR	𑁪	൪	௪	௪	౪	४	੪	৪	৪	𑁪	꯴	𑜴	𑄺	𑁪	᱄	᥊	༤	꣔	𑓔	೪	૪	୪	𑵔	𑶤	𑣤	᱔	𞓴	𞗵	𑁪	𑃴	𑁪	𞋴	𖫄	𑁪
+U+1106B	BRAHMI DIGIT FIVE	𑁫	൫	௫	௫	౫	५	੫	৫	৫	𑁫	꯵	𑜵	𑄻	𑁫	᱅	᥋	༥	꣕	𑓕	೫	૫	୫	𑵕	𑶥	𑣥	᱕	𞓵	𞗶	𑁫	𑃵	𑁫	𞋵	𖫅	𑁫
+U+1106C	BRAHMI DIGIT SIX	𑁬	൬	௬	௬	౬	६	੬	৬	৬	𑁬	꯶	𑜶	𑄼	𑁬	᱆	᥌	༦	꣖	𑓖	೬	૬	୬	𑵖	𑶦	𑣦	᱖	𞓶	𞗷	𑁬	𑃶	𑁬	𞋶	𖫆	𑁬
+U+1106D	BRAHMI DIGIT SEVEN	𑁭	൭	௭	௭	౭	७	੭	৭	৭	𑁭	꯷	𑜷	𑄽	𑁭	᱇	᥍	༧	꣗	𑓗	೭	૭	୭	𑵗	𑶧	𑣧	᱗	𞓷	𞗸	𑁭	𑃷	𑁭	𞋷	𖫇	𑁭
+U+1106E	BRAHMI DIGIT EIGHT	𑁮	൮	௮	௮	౮	८	੮	৮	৮	𑁮	꯸	𑜸	𑄾	𑁮	᱈	᥎	༨	꣘	𑓘	೮	૮	୮	𑵘	𑶨	𑣨	᱘	𞓸	𞗹	𑁮	𑃸	𑁮	𞋸	𖫈	𑁮
+U+1106F	BRAHMI DIGIT NINE	𑁯	൯	௯	௯	౯	९	੯	৯	৯	𑁯	꯹	𑜹	𑄿	𑁯	᱉	᥏	༩	꣙	𑓙	೯	૯	୯	𑵙	𑶩	𑣩	᱙	𞓹	𞗺	𑁯	𑃹	𑁯	𞋹	𖫉	𑁯
+U+11070	BRAHMI SIGN OLD TAMIL VIRAMA	𑁰	്	𑍍	்	్	्	੍	্	্	𑏎	꯭	𑜫	𑄴	꠬	𑁰	᤻	྄	꣄	𑓂	್	્	୍	𑵄	𑶗	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]	𑁰	Kodava SIGN OLD TAMIL VIRAMA	[suppress inherent a]	[suppress inherent a]	[suppress inherent a]
+U+11071	BRAHMI LETTER OLD TAMIL SHORT E	𑁱	എ	𑁱	எ	ఎ	ऎ	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	ᤀᤧ	𑁱	ꢌ	𑁱	ಎ	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑁱	𑃧	Kodava LETTER OLD TAMIL SHORT E	𑁱	𑁱	𑁱
+U+11072	BRAHMI LETTER OLD TAMIL SHORT O	𑁲	ഒ	𑁲	ஒ	ఒ	ऒ	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	ᰣᰨ	ᤀᤨ	𑁲	ꢏ	𑁲	ಒ	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	𑁲	Kodava LETTER OLD TAMIL SHORT O	𑁲	𑁲	𑁲
+U+11073	BRAHMI VOWEL SIGN OLD TAMIL SHORT E	𑁳	െ	𑁳	ெ	ె	ॆ	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	ᤧ	𑁳	ꢾ	𑁳	ೆ	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑁳	𑃧	Kodava VOWEL SIGN OLD TAMIL SHORT E	𑁳	𑁳	𑁳
+U+11074	BRAHMI VOWEL SIGN OLD TAMIL SHORT O	𑁴	ൊ	𑁴	ொ	ొ	ॊ	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	ᰨ	ᤨ	𑁴	ꣁ	𑁴	ೊ	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	𑁴	Kodava VOWEL SIGN OLD TAMIL SHORT O	𑁴	𑁴	𑁴
+U+11075	BRAHMI LETTER OLD TAMIL LLA	𑁵	ള	𑌳	ள	ళ	ळ	ਲ਼	𑁵	𑁵	𑎳	𑁵	𑁵	𑁵	𑁵	𑁵	𑁵	𑁵	ꢳ	𑁵	ಳ	ળ	ଳ	𑴭	𑵿	𑁵	𑁵	𞓪	𑁵	𑁵	𑁵	Kodava LETTER OLD TAMIL LLA	𑁵	𑁵	𑁵
+U+1107F	BRAHMI NUMBER JOINER	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿	𑁿

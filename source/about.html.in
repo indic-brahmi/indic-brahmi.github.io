@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Indic Brahmi</title>
+  <link rel="icon" href="favicon.ico?v=4" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml" sizes="any">
+  <style>
+    * { box-sizing: border-box }
+    body { max-width: 1220px; margin: auto; padding: clamp(18px,3.4vw,44px) clamp(15px,4vw,58px);
+           background: #fbfaf4; color: #123e36; font: 16px/1.65 system-ui, sans-serif }
+    a { color: #145447; text-underline-offset: .25em; text-decoration-color: #85a39a; font-weight: 550 }
+    a:hover, a[aria-current] { color: #9c421c; text-decoration-color: currentColor }
+    a:focus-visible { outline: 3px solid #9c421c; outline-offset: 4px }
+    header, nav { display: flex; align-items: center; gap: 16px; flex-wrap: wrap }
+    header { justify-content: space-between; border-bottom: 2px solid; padding-bottom: 15px }
+    nav { font-size: 15px; gap: 1.2em }
+    .title { color: inherit; text-decoration: none; font: clamp(36px,5vw,58px)/1.05 Georgia,serif; letter-spacing: -.04em }
+    main { max-width: 760px; margin: clamp(28px,4vw,48px) auto; color: #263f39 }
+    h1 { font: 13px/1.4 Menlo,monospace; letter-spacing: .09em; color: #9c421c; text-transform: uppercase }
+    h2, .opening { font: 27px/1.25 Georgia,serif; color: #123e36; margin: 1.15em 0 .3em }
+    .opening { font-size: clamp(25px,3.2vw,36px); letter-spacing: -.02em; margin: 12px 0 20px }
+    p { margin: .7em 0 }
+    p span { font-size: 1.2em; line-height: 1.1 }
+    p span[lang="und-Brah"] { white-space: nowrap }
+    figure { margin: 24px 0; break-inside: avoid }
+    .samples { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5,1fr);
+               text-align: center; border-block: 1px solid #123e36; font-size: 14px }
+    li { padding: 10px 4px 14px }
+    li:first-child { background: #f4eee1; color: #9c421c }
+    li span { display: block; font-size: clamp(42px,6vw,60px); line-height: 1.65 }
+    figcaption { font-size: 14px; color: #4d5b55; margin-top: 10px }
+    main > a { display: inline-block; margin-top: 12px }
+    .brahmi { font-family: 'Brahmi', serif }
+    .malayalam { font-family: 'Malayalam-Brahmi', serif }
+    .nagari { font-family: 'Nagari-Brahmi', serif }
+    .tamil { font-family: 'Tamil-Brahmi', serif }
+    .kannada { font-family: 'Kannada-Brahmi', serif }
+    @media (max-width: 560px) {
+      .samples { grid-template-columns: 1fr 1fr }
+      li:first-child { grid-column: 1/-1 }
+      li { padding: 3px 0 8px }
+    }
+    @media print { nav, main > a { display: none } h2 { break-after: avoid } }
+  </style>
+  <style>
+    /*
+Noto Sans Brahmi
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/brahmi)
+
+Noto Sans Devanagari
+Copyright 2015-2022 Google Inc. All Rights Reserved.
+
+Noto Sans Kannada
+Copyright 2018-2022 Google Inc. All Rights Reserved.
+
+Noto Sans Tamil
+Copyright 2017-2022 Google Inc. All Rights Reserved.
+
+Noto Serif Malayalam
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)
+
+Noto Serif Tibetan
+Copyright 2022 Google LLC. All Rights Reserved.
+
+@@OFL_TERMS@@
+    */
+    @font-face { font-family: 'Brahmi'; font-display: swap; src: url(data:font/woff2;base64,@@FONT:Brahmi@@) format('woff2') }
+    @font-face { font-family: 'Malayalam-Brahmi'; font-display: swap; src: url(data:font/woff2;base64,@@FONT:Malayalam-Brahmi@@) format('woff2') }
+    @font-face { font-family: 'Nagari-Brahmi'; font-display: swap; src: url(data:font/woff2;base64,@@FONT:Nagari-Brahmi@@) format('woff2') }
+    @font-face { font-family: 'Tamil-Brahmi'; font-display: swap; src: url(data:font/woff2;base64,@@FONT:Tamil-Brahmi@@) format('woff2') }
+    @font-face { font-family: 'Kannada-Brahmi'; font-display: swap; src: url(data:font/woff2;base64,@@FONT:Kannada-Brahmi@@) format('woff2') }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="title" href="index.html">Indic Brahmi</a>
+    <nav aria-label="Main">
+      <a href="index.html#document">Editor</a>
+      <a href="index.html#compare">All 34 fonts</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="https://rahul.gopinath.org" target="_blank" rel="noopener" aria-label="Contact (opens in a new tab)">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About Indic Brahmi</h1>
+    <p class="opening">Indic Brahmi is a collection of 34 experimental fonts
+      for reading the same text in different scripts.</p>
+
+    <p>Many Indian scripts derived from Brahmi have corresponding letters
+      and vowel signs. Indic Brahmi uses these correspondences to store
+      text in Unicode Brahmi and let each reader choose a script by
+      selecting a font.</p>
+
+    <p>For example, Malayalam <span class="malayalam" lang="ml">കി</span>
+      and Kannada <span class="kannada" lang="kn">ಕಿ</span> use different
+      Unicode characters for the syllable <i>ki</i>. In Indic Brahmi,
+      both are renderings of <span class="brahmi" lang="und-Brah">𑀓𑀺</span>.</p>
+
+    <figure>
+      <ul class="samples">
+        <li><span class="brahmi" lang="und-Brah">𑀓𑀺</span>Brahmi</li>
+        <li><span class="malayalam" lang="und-Brah">𑀓𑀺</span>Malayalam</li>
+        <li><span class="nagari" lang="und-Brah">𑀓𑀺</span>Devanagari</li>
+        <li><span class="tamil" lang="und-Brah">𑀓𑀺</span>Tamil</li>
+        <li><span class="kannada" lang="und-Brah">𑀓𑀺</span>Kannada</li>
+      </ul>
+      <figcaption>Five fonts, the same two characters. The Brahmi letter
+        <i>ka</i> (U+11013) is followed by the vowel sign <i>i</i> (U+1103A).</figcaption>
+    </figure>
+
+    <h2>How it works</h2>
+    <p>The <a href="index.html#tester">editor</a> accepts Latin input in
+      ISO 15919 or ITRANS, as well as Unicode text in supported scripts.
+      It converts the input to Brahmi. Switching fonts for a word or an
+      entire passage preserves the original language and the underlying text.</p>
+
+    <p><b>Copy Brahmi</b> preserves the Brahmi characters and includes the
+      font name for rich text. <b>Copy Unicode</b> converts the text to
+      the Unicode characters of the displayed script, so it can be used
+      in other applications without the project fonts.</p>
+
+    <h2>Limits of the mapping</h2>
+    <p>The four Brahmi letters <i>ka</i>, <i>kha</i>, <i>ga</i> and
+      <i>gha</i> appear as <span class="malayalam" lang="und-Brah">𑀓 𑀔 𑀕 𑀖</span>
+      in the Malayalam font and as
+      <span class="tamil" lang="und-Brah">𑀓 𑀔 𑀕 𑀖</span> in the Tamil font.
+      Switching back to Malayalam reveals all four letters again.
+      Converting the text to Tamil Unicode loses that distinction.</p>
+
+    <p>When a script has no equivalent for a letter, the font retains
+      its Brahmi form.</p>
+
+    <a href="index.html#compare">Compare all 34 fonts</a>
+  </main>
+</body>
+</html>

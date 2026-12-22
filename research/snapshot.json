@@ -1,0 +1,9597 @@
+{
+ "glottolog": [
+  {
+   "name": "Hruso",
+   "iso": "hru",
+   "glotto": "hrus1242",
+   "family": "Isolate",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Shom Peng",
+   "iso": "sii",
+   "glotto": "shom1245",
+   "family": "Isolate",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Burushaski",
+   "iso": "bsk",
+   "glotto": "buru1296",
+   "family": "Isolate",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Nihali",
+   "iso": "nll",
+   "glotto": "niha1238",
+   "family": "Isolate",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Sentinel",
+   "iso": "std",
+   "glotto": "sent1241",
+   "family": "Unattested",
+   "category": "Unattested",
+   "aes": "threatened"
+  },
+  {
+   "name": "Harappan",
+   "iso": "xiv",
+   "glotto": "hara1272",
+   "family": "Unattested",
+   "category": "Unattested",
+   "aes": "extinct"
+  },
+  {
+   "name": "Ladakhi Sign",
+   "iso": "",
+   "glotto": "lada1245",
+   "family": "Artificial Language",
+   "category": "Artificial Language",
+   "aes": ""
+  },
+  {
+   "name": "Bazigar",
+   "iso": "bfr",
+   "glotto": "bazi1237",
+   "family": "Unclassifiable",
+   "category": "Unclassifiable",
+   "aes": "shifting"
+  },
+  {
+   "name": "Parsi",
+   "iso": "prp",
+   "glotto": "pars1251",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "threatened"
+  },
+  {
+   "name": "Dafla",
+   "iso": "dap",
+   "glotto": "nisi1239",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Dhanwar (India)",
+   "iso": "dha",
+   "glotto": "dhan1267",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Pao",
+   "iso": "ppa",
+   "glotto": "paoo1245",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Gowli",
+   "iso": "gok",
+   "glotto": "gowl1241",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Purum (Retired)",
+   "iso": "puz",
+   "glotto": "puru1262",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Savara",
+   "iso": "svr",
+   "glotto": "sava1244",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Lui",
+   "iso": "lba",
+   "glotto": "luia1234",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "extinct"
+  },
+  {
+   "name": "Desiya",
+   "iso": "dso",
+   "glotto": "desi1235",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Degaru",
+   "iso": "dgu",
+   "glotto": "dega1238",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "threatened"
+  },
+  {
+   "name": "Aariya",
+   "iso": "aay",
+   "glotto": "aari1240",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Gowlan",
+   "iso": "goj",
+   "glotto": "gowl1242",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhalay",
+   "iso": "bhx",
+   "glotto": "bhal1245",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhatola",
+   "iso": "btl",
+   "glotto": "bhat1237",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": ""
+  },
+  {
+   "name": "Mina (India)",
+   "iso": "myi",
+   "glotto": "mina1267",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Ahirani",
+   "iso": "ahr",
+   "glotto": "ahir1243",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kukna",
+   "iso": "kex",
+   "glotto": "kukn1238",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Tawang Monpa",
+   "iso": "twm",
+   "glotto": "tawa1289",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kumbaran",
+   "iso": "wkb",
+   "glotto": "kumb1267",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "threatened"
+  },
+  {
+   "name": "Puimei Naga",
+   "iso": "npu",
+   "glotto": "puim1234",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mirgan",
+   "iso": "zrg",
+   "glotto": "mirg1238",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Old Indic",
+   "iso": "qmx",
+   "glotto": "oldi1244",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "extinct"
+  },
+  {
+   "name": "Chamari",
+   "iso": "cdg",
+   "glotto": "cham1329",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kurumba, Kannada",
+   "iso": "kfi",
+   "glotto": "kann1253",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Norra",
+   "iso": "nrr",
+   "glotto": "norr1243",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "extinct"
+  },
+  {
+   "name": "Munda",
+   "iso": "unx",
+   "glotto": "mund1321",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Jarawa (India)",
+   "iso": "anq",
+   "glotto": "jara1245",
+   "family": "Jarawa-Onge",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Önge",
+   "iso": "oon",
+   "glotto": "onge1236",
+   "family": "Jarawa-Onge",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Akabea",
+   "iso": "abj",
+   "glotto": "akab1249",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Akarbale",
+   "iso": "acl",
+   "glotto": "akar1243",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Akakede",
+   "iso": "akx",
+   "glotto": "akak1252",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Okojuwoi",
+   "iso": "okj",
+   "glotto": "okoj1239",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Agariya",
+   "iso": "agi",
+   "glotto": "agar1251",
+   "family": "Unattested",
+   "category": "Unattested",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Nagarchal",
+   "iso": "nbg",
+   "glotto": "naga1399",
+   "family": "Unattested",
+   "category": "Unattested",
+   "aes": "extinct"
+  },
+  {
+   "name": "Pardhan",
+   "iso": "pch",
+   "glotto": "pard1245",
+   "family": "Unattested",
+   "category": "Unattested",
+   "aes": "threatened"
+  },
+  {
+   "name": "Dawik Kui",
+   "iso": "dwk",
+   "glotto": "dawi1234",
+   "family": "Bookkeeping",
+   "category": "Bookkeeping",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dadhkai Village Sign Language",
+   "iso": "",
+   "glotto": "dadh1234",
+   "family": "Sign Language",
+   "category": "Sign Language",
+   "aes": ""
+  },
+  {
+   "name": "Alipur Sign Language",
+   "iso": "",
+   "glotto": "alip1234",
+   "family": "Sign Language",
+   "category": "Sign Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Angami Naga Sign Language",
+   "iso": "",
+   "glotto": "anga1315",
+   "family": "Sign Language",
+   "category": "Sign Language",
+   "aes": ""
+  },
+  {
+   "name": "Khirwar",
+   "iso": "kwx",
+   "glotto": "khir1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Lepcha",
+   "iso": "lep",
+   "glotto": "lepc1244",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Bugun",
+   "iso": "bgg",
+   "glotto": "bugu1246",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Zakhring",
+   "iso": "zkr",
+   "glotto": "zakh1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kman",
+   "iso": "mxj",
+   "glotto": "miju1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Dhimal",
+   "iso": "dhi",
+   "glotto": "dhim1246",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Toto",
+   "iso": "txo",
+   "glotto": "toto1302",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bangru",
+   "iso": "",
+   "glotto": "bang1369",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sajolang",
+   "iso": "sjl",
+   "glotto": "saja1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Idu",
+   "iso": "clk",
+   "glotto": "idum1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Tawra",
+   "iso": "mhu",
+   "glotto": "diga1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Rawang",
+   "iso": "raw",
+   "glotto": "rawa1265",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Raji",
+   "iso": "rji",
+   "glotto": "raji1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Mru",
+   "iso": "mro",
+   "glotto": "mruu1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Manipuri",
+   "iso": "mni",
+   "glotto": "mani1292",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Nefamese",
+   "iso": "nef",
+   "glotto": "nefa1235",
+   "family": "Pidgin",
+   "category": "Pidgin",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Butler English",
+   "iso": "",
+   "glotto": "butl1235",
+   "family": "Pidgin",
+   "category": "Pidgin",
+   "aes": ""
+  },
+  {
+   "name": "Car Nicobarese",
+   "iso": "caq",
+   "glotto": "carn1240",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kharia",
+   "iso": "khr",
+   "glotto": "khar1287",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Juang",
+   "iso": "jun",
+   "glotto": "juan1238",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Gata'",
+   "iso": "gaq",
+   "glotto": "gata1239",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Apucikwar",
+   "iso": "apq",
+   "glotto": "apuc1241",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Akakol",
+   "iso": "aky",
+   "glotto": "akak1253",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Southeastern Kolami",
+   "iso": "nit",
+   "glotto": "sout1549",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Northwestern Kolami",
+   "iso": "kfb",
+   "glotto": "nort2699",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Duruwa",
+   "iso": "pci",
+   "glotto": "duru1236",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kurukh",
+   "iso": "kru",
+   "glotto": "kuru1301",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mavilan",
+   "iso": "",
+   "glotto": "mavi1239",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Chairel",
+   "iso": "",
+   "glotto": "chai1254",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Deori",
+   "iso": "der",
+   "glotto": "deor1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Koro",
+   "iso": "jkr",
+   "glotto": "koro1316",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Milang",
+   "iso": "",
+   "glotto": "mila1245",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Eastern Puroik",
+   "iso": "suv",
+   "glotto": "sulu1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Western Puroik",
+   "iso": "",
+   "glotto": "west2873",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kalaktang Monpa",
+   "iso": "kkf",
+   "glotto": "kala1376",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Tshangla",
+   "iso": "tsj",
+   "glotto": "tsha1245",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Raute",
+   "iso": "rau",
+   "glotto": "raut1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Rawat",
+   "iso": "jnl",
+   "glotto": "rawa1264",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Inpui Naga",
+   "iso": "nkf",
+   "glotto": "inpu1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rongmei Naga",
+   "iso": "nbu",
+   "glotto": "rong1266",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Thangal Naga",
+   "iso": "nki",
+   "glotto": "than1255",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Maram Naga",
+   "iso": "nma",
+   "glotto": "mara1379",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Hills Karbi",
+   "iso": "mjw",
+   "glotto": "karb1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Amri Karbi",
+   "iso": "ajz",
+   "glotto": "amri1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "War-Jaintia",
+   "iso": "aml",
+   "glotto": "warj1242",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bodo Gadaba",
+   "iso": "gbj",
+   "glotto": "bodo1267",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bondo",
+   "iso": "bfw",
+   "glotto": "bond1245",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Gorum-Parenga",
+   "iso": "pcj",
+   "glotto": "pare1266",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Korku",
+   "iso": "kfq",
+   "glotto": "kork1243",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Akabo",
+   "iso": "akm",
+   "glotto": "akab1248",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Akacari",
+   "iso": "aci",
+   "glotto": "akac1240",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Akajeru",
+   "iso": "akj",
+   "glotto": "akaj1239",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Akakora",
+   "iso": "ack",
+   "glotto": "akak1251",
+   "family": "Great Andamanese",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Khowar",
+   "iso": "khw",
+   "glotto": "khow1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sanskrit",
+   "iso": "san",
+   "glotto": "sans1269",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Indian Sign Language",
+   "iso": "ins",
+   "glotto": "indi1237",
+   "family": "Sign Language",
+   "category": "Sign Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mudhili Gadaba",
+   "iso": "gau",
+   "glotto": "mudh1235",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Pottangi Ollar Gadaba",
+   "iso": "gdb",
+   "glotto": "pott1240",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Sauria Paharia",
+   "iso": "mjt",
+   "glotto": "saur1249",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kumarbhag Paharia",
+   "iso": "kmj",
+   "glotto": "kuma1274",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Old Telugu",
+   "iso": "",
+   "glotto": "oldt1249",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Waddar",
+   "iso": "wbq",
+   "glotto": "wadd1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mukha-Dora",
+   "iso": "mmk",
+   "glotto": "mukh1238",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Telugu",
+   "iso": "tel",
+   "glotto": "telu1262",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chenchu",
+   "iso": "cde",
+   "glotto": "chen1255",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Konda-Dora",
+   "iso": "kfc",
+   "glotto": "kond1295",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bellari",
+   "iso": "brw",
+   "glotto": "bell1261",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Northern Jinghpaw",
+   "iso": "sgp",
+   "glotto": "sing1264",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Chak",
+   "iso": "ckh",
+   "glotto": "chak1270",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bori-Karko",
+   "iso": "adi",
+   "glotto": "bori1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mising-Padam-Miri-Minyong",
+   "iso": "mrg",
+   "glotto": "misi1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sartang",
+   "iso": "onp",
+   "glotto": "sart1249",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sherdukpen",
+   "iso": "sdp",
+   "glotto": "sher1257",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Duhumbi",
+   "iso": "cvg",
+   "glotto": "chug1252",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khispi",
+   "iso": "lsh",
+   "glotto": "lish1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Dzalakha",
+   "iso": "dzl",
+   "glotto": "dzal1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Dakpakha",
+   "iso": "dka",
+   "glotto": "dakp1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Lotha Naga",
+   "iso": "njh",
+   "glotto": "loth1237",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Wui",
+   "iso": "",
+   "glotto": "wuii1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Sangtam Naga",
+   "iso": "nsa",
+   "glotto": "sang1321",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Ao Naga",
+   "iso": "njo",
+   "glotto": "aona1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khoibu",
+   "iso": "nkb",
+   "glotto": "khoi1251",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Maring Naga",
+   "iso": "nng",
+   "glotto": "mari1416",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Suansu",
+   "iso": "",
+   "glotto": "suan1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "East Tusom",
+   "iso": "",
+   "glotto": "east2902",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kongai",
+   "iso": "",
+   "glotto": "kong1298",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Challow",
+   "iso": "",
+   "glotto": "chal1279",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Chothe",
+   "iso": "nct",
+   "glotto": "chot1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Sorbung",
+   "iso": "",
+   "glotto": "sorb1250",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Liangmai Naga",
+   "iso": "njn",
+   "glotto": "lian1251",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Central Nicobarese",
+   "iso": "ncb",
+   "glotto": "cent1990",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Southern Nicobarese",
+   "iso": "nik",
+   "glotto": "sout2689",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Teressa",
+   "iso": "tef",
+   "glotto": "tere1272",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Chaura",
+   "iso": "crv",
+   "glotto": "chau1258",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Juray",
+   "iso": "juy",
+   "glotto": "jura1242",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Sora",
+   "iso": "srb",
+   "glotto": "sora1254",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Northern Gondi",
+   "iso": "gno",
+   "glotto": "nort2702",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Maria (India)",
+   "iso": "mrr",
+   "glotto": "mari1414",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Korra Koraga",
+   "iso": "kfd",
+   "glotto": "korr1238",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mudu Koraga",
+   "iso": "vmd",
+   "glotto": "mudu1241",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Tulu",
+   "iso": "tcy",
+   "glotto": "tulu1258",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kudiya",
+   "iso": "kfg",
+   "glotto": "kudi1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kota (India)",
+   "iso": "kfe",
+   "glotto": "kota1263",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Badaga",
+   "iso": "bfq",
+   "glotto": "bada1257",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Eastern Magar",
+   "iso": "mgp",
+   "glotto": "east2352",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Thulung",
+   "iso": "tdh",
+   "glotto": "thul1246",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Khaling",
+   "iso": "klr",
+   "glotto": "khal1275",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Thangmi",
+   "iso": "thf",
+   "glotto": "than1259",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kathmandu Valley Newari",
+   "iso": "new",
+   "glotto": "newa1246",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Tikhakic",
+   "iso": "",
+   "glotto": "tikh1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Pangwa Naga",
+   "iso": "nst",
+   "glotto": "tase1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Nahenic",
+   "iso": "",
+   "glotto": "nahe1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Nocte Naga",
+   "iso": "njb",
+   "glotto": "noct1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Atong (India)",
+   "iso": "aot",
+   "glotto": "aton1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Rabha",
+   "iso": "rah",
+   "glotto": "rabh1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Koch",
+   "iso": "kdq",
+   "glotto": "koch1250",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Ruga",
+   "iso": "ruh",
+   "glotto": "ruga1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Garo",
+   "iso": "grt",
+   "glotto": "garo1247",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bokar-Ramo",
+   "iso": "",
+   "glotto": "boka1249",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Apatani",
+   "iso": "apt",
+   "glotto": "apat1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Tangam",
+   "iso": "",
+   "glotto": "tang1377",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Damu",
+   "iso": "",
+   "glotto": "damu1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Chhitkul-Rakchham",
+   "iso": "cik",
+   "glotto": "chit1279",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kanashi",
+   "iso": "xns",
+   "glotto": "kana1283",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kinnauri",
+   "iso": "kfk",
+   "glotto": "kinn1249",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Pattani",
+   "iso": "lae",
+   "glotto": "patt1248",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Tinani",
+   "iso": "lbf",
+   "glotto": "tina1246",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Rangkas",
+   "iso": "rgk",
+   "glotto": "rang1266",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Sunam",
+   "iso": "ssk",
+   "glotto": "suna1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bunan",
+   "iso": "bfu",
+   "glotto": "gahr1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Rongpo",
+   "iso": "rnp",
+   "glotto": "rong1264",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Southern Rengma Naga",
+   "iso": "nre",
+   "glotto": "sout2732",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Sumi Naga",
+   "iso": "nsm",
+   "glotto": "sumi1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Pochuri Naga",
+   "iso": "npo",
+   "glotto": "poch1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Northern Rengma Naga",
+   "iso": "nnl",
+   "glotto": "nort2725",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Khezha Naga",
+   "iso": "nkh",
+   "glotto": "khez1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Yimchungru Naga",
+   "iso": "yim",
+   "glotto": "yimc1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Jejara Naga",
+   "iso": "pzn",
+   "glotto": "para1302",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Southern Tangkhul Naga",
+   "iso": "",
+   "glotto": "khan1277",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "East-Central Tangkhul Naga",
+   "iso": "nmf",
+   "glotto": "tang1336",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Lairamlo",
+   "iso": "",
+   "glotto": "lair1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Northern Tangkhul Naga",
+   "iso": "",
+   "glotto": "nort3286",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "North-Central Tangkhul Naga",
+   "iso": "",
+   "glotto": "nort3287",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khumi Chin",
+   "iso": "cnk",
+   "glotto": "khum1248",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Pangkhua",
+   "iso": "pkh",
+   "glotto": "pank1249",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Sakachep-Chorei",
+   "iso": "sch",
+   "glotto": "saka1283",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Syriem",
+   "iso": "",
+   "glotto": "syri1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Halam",
+   "iso": "rnl",
+   "glotto": "rang1267",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Kharam Naga",
+   "iso": "kfw",
+   "glotto": "khar1288",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Purum",
+   "iso": "pub",
+   "glotto": "puru1266",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Aimol",
+   "iso": "aim",
+   "glotto": "aimo1244",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Chiru",
+   "iso": "cdf",
+   "glotto": "chir1283",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Tarao",
+   "iso": "tro",
+   "glotto": "tara1313",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Zeme Naga",
+   "iso": "nzm",
+   "glotto": "zeme1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Mzieme Naga",
+   "iso": "nme",
+   "glotto": "mzie1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Pnar",
+   "iso": "pbv",
+   "glotto": "pnar1238",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Khasi",
+   "iso": "kha",
+   "glotto": "khas1269",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "India Lyngam",
+   "iso": "lyg",
+   "glotto": "lyng1241",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bangladesh Lyngam",
+   "iso": "mef",
+   "glotto": "mega1243",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Majhwar",
+   "iso": "mmj",
+   "glotto": "majh1236",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Turi",
+   "iso": "trd",
+   "glotto": "turi1246",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Birhor",
+   "iso": "biy",
+   "glotto": "birh1242",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Koda",
+   "iso": "cdz",
+   "glotto": "koda1236",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mahali",
+   "iso": "mjx",
+   "glotto": "maha1291",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Santali",
+   "iso": "sat",
+   "glotto": "sant1410",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Dhivehi",
+   "iso": "div",
+   "glotto": "dhiv1236",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Uighur",
+   "iso": "uig",
+   "glotto": "uigh1240",
+   "family": "Turkic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Koya",
+   "iso": "kff",
+   "glotto": "koya1251",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dandami Maria",
+   "iso": "daq",
+   "glotto": "dand1238",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Manda (India)",
+   "iso": "mha",
+   "glotto": "mand1413",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Pengo",
+   "iso": "peg",
+   "glotto": "peng1244",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kui (India)",
+   "iso": "kxu",
+   "glotto": "kuii1252",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kuvi",
+   "iso": "kxv",
+   "glotto": "kuvi1243",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Toda",
+   "iso": "tcx",
+   "glotto": "toda1252",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Alu Kurumba",
+   "iso": "xua",
+   "glotto": "aluk1238",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Betta Kurumba",
+   "iso": "xub",
+   "glotto": "bett1235",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Sholaga",
+   "iso": "sle",
+   "glotto": "shol1240",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Maundadan Chetti",
+   "iso": "cty",
+   "glotto": "maun1243",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Jennu Kurumba",
+   "iso": "xuj",
+   "glotto": "jenn1240",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Holiya",
+   "iso": "hoy",
+   "glotto": "holi1239",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Limbu",
+   "iso": "lif",
+   "glotto": "limb1266",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Wancho Naga",
+   "iso": "nnp",
+   "glotto": "wanc1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Chang Naga",
+   "iso": "nbc",
+   "glotto": "chan1313",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Muklomic",
+   "iso": "",
+   "glotto": "mukl1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Ponthai",
+   "iso": "",
+   "glotto": "pont1258",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Tutsa Naga",
+   "iso": "tvt",
+   "glotto": "tuts1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Phayeng",
+   "iso": "",
+   "glotto": "phay1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Galo",
+   "iso": "adl",
+   "glotto": "galo1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Nyishi-Hill Miri",
+   "iso": "njz",
+   "glotto": "nyis1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Shumcho",
+   "iso": "scu",
+   "glotto": "shum1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Jangshung",
+   "iso": "jna",
+   "glotto": "jang1254",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Chaudangsi",
+   "iso": "cdn",
+   "glotto": "chau1259",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Gurung",
+   "iso": "gvr",
+   "glotto": "guru1261",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Eastern Tamang",
+   "iso": "taj",
+   "glotto": "east2347",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Changthang",
+   "iso": "cna",
+   "glotto": "chan1309",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Zangskari",
+   "iso": "zau",
+   "glotto": "zang1248",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Leh Ladakhi",
+   "iso": "lbj",
+   "glotto": "lada1244",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Balti",
+   "iso": "bft",
+   "glotto": "balt1258",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Purik-Sham-Nubra",
+   "iso": "prx",
+   "glotto": "puri1258",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Angami Naga",
+   "iso": "njm",
+   "glotto": "anga1288",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Chokri Naga",
+   "iso": "nri",
+   "glotto": "chok1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mao Naga",
+   "iso": "nbi",
+   "glotto": "maon1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Simte",
+   "iso": "smt",
+   "glotto": "simt1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Zou",
+   "iso": "zom",
+   "glotto": "zouu1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Thado Chin",
+   "iso": "tcz",
+   "glotto": "thad1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Tedim Chin",
+   "iso": "ctd",
+   "glotto": "tedi1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Nga La",
+   "iso": "hlt",
+   "glotto": "ngal1291",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mara",
+   "iso": "mrh",
+   "glotto": "mara1382",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Zyphe",
+   "iso": "zyp",
+   "glotto": "zyph1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Shendu",
+   "iso": "shl",
+   "glotto": "shen1247",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Haka Chin",
+   "iso": "cnh",
+   "glotto": "haka1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Mizo",
+   "iso": "lus",
+   "glotto": "lush1249",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Darlong",
+   "iso": "dln",
+   "glotto": "darl1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Anal",
+   "iso": "anm",
+   "glotto": "anal1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Lamkang",
+   "iso": "lmk",
+   "glotto": "lamk1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Moyon",
+   "iso": "nmo",
+   "glotto": "moyo1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Monsang Naga",
+   "iso": "nmh",
+   "glotto": "mons1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kom (India)",
+   "iso": "kmm",
+   "glotto": "komi1270",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Koireng",
+   "iso": "nkd",
+   "glotto": "koir1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mundari",
+   "iso": "unr",
+   "glotto": "mund1320",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Ho",
+   "iso": "hoc",
+   "glotto": "hooo1248",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kodaku",
+   "iso": "ksz",
+   "glotto": "koda1254",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Korwa",
+   "iso": "kfp",
+   "glotto": "korw1242",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Asuri",
+   "iso": "asr",
+   "glotto": "asur1254",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bijori",
+   "iso": "bix",
+   "glotto": "bijo1238",
+   "family": "Austroasiatic",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Jaunsari",
+   "iso": "jns",
+   "glotto": "jaun1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mandeali",
+   "iso": "mjl",
+   "glotto": "mand1409",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kashmiri",
+   "iso": "kas",
+   "glotto": "kash1277",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Khah",
+   "iso": "hkh",
+   "glotto": "khah1234",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Paisaci Prakrit",
+   "iso": "qpp",
+   "glotto": "pais1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Maharastri Prakrit",
+   "iso": "pmh",
+   "glotto": "maha1305",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Northern Pashto",
+   "iso": "pbu",
+   "glotto": "nort2646",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Eastern Muria",
+   "iso": "emu",
+   "glotto": "east2340",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Western Muria",
+   "iso": "mut",
+   "glotto": "west2408",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Adilabad Gondi",
+   "iso": "wsg",
+   "glotto": "utno1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Old Kannada",
+   "iso": "qkn",
+   "glotto": "oldk1250",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Kannada",
+   "iso": "kan",
+   "glotto": "nucl1305",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kulung (Nepal)",
+   "iso": "kle",
+   "glotto": "kulu1253",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Yakkha",
+   "iso": "ybh",
+   "glotto": "yakk1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Khiamniungan Naga",
+   "iso": "kix",
+   "glotto": "khia1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Phom Naga",
+   "iso": "nph",
+   "glotto": "phom1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Konyak Naga",
+   "iso": "nbe",
+   "glotto": "kony1248",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Sengmai",
+   "iso": "",
+   "glotto": "seng1275",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Dimasa",
+   "iso": "dis",
+   "glotto": "dima1251",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Tiwa (India)",
+   "iso": "lax",
+   "glotto": "tiwa1253",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Tagin",
+   "iso": "tgj",
+   "glotto": "tagi1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Na",
+   "iso": "nbt",
+   "glotto": "naaa1245",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Byangsi",
+   "iso": "bee",
+   "glotto": "byan1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Brokpake",
+   "iso": "sgt",
+   "glotto": "brok1248",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Tibetan",
+   "iso": "bod",
+   "glotto": "tibe1272",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Khams Tibetan",
+   "iso": "khg",
+   "glotto": "kham1282",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Khunu-Töt",
+   "iso": "nes",
+   "glotto": "bhot1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Stod Bhoti",
+   "iso": "sbu",
+   "glotto": "stod1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Poumei Naga",
+   "iso": "pmx",
+   "glotto": "poum1235",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Oinam",
+   "iso": "",
+   "glotto": "oina1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Gangte",
+   "iso": "gnb",
+   "glotto": "gang1266",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Vaiphei",
+   "iso": "vap",
+   "glotto": "vaip1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Ralte",
+   "iso": "ral",
+   "glotto": "ralt1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Paite Chin",
+   "iso": "pck",
+   "glotto": "pait1244",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Falam Chin",
+   "iso": "cfm",
+   "glotto": "fala1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bawm Chin",
+   "iso": "bgr",
+   "glotto": "bawm1236",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Hmar",
+   "iso": "hmr",
+   "glotto": "hmar1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Hrangkhol",
+   "iso": "hra",
+   "glotto": "hran1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Biete",
+   "iso": "biu",
+   "glotto": "biet1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Judeo-Iraqi Arabic",
+   "iso": "yhd",
+   "glotto": "jude1266",
+   "family": "Afro-Asiatic",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Brokskat",
+   "iso": "bkk",
+   "glotto": "brok1247",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Shina",
+   "iso": "scl",
+   "glotto": "shin1264",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Indo-Aryan Kinnauri",
+   "iso": "kjo",
+   "glotto": "hari1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sirmauri",
+   "iso": "srx",
+   "glotto": "sirm1239",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kullu Pahari",
+   "iso": "kfx",
+   "glotto": "kull1236",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Mahasu Pahari",
+   "iso": "bfz",
+   "glotto": "maha1287",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Hinduri",
+   "iso": "hii",
+   "glotto": "hind1267",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Katkari",
+   "iso": "kfu",
+   "glotto": "katk1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Late Middle Indo-Aryan",
+   "iso": "",
+   "glotto": "midd1350",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Dhanki",
+   "iso": "dhn",
+   "glotto": "dhan1264",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Khandesi",
+   "iso": "khn",
+   "glotto": "khan1272",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Pardhi",
+   "iso": "pcl",
+   "glotto": "pard1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chodri",
+   "iso": "cdi",
+   "glotto": "chod1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhili",
+   "iso": "bhb",
+   "glotto": "bhil1251",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dhodia-Kukna",
+   "iso": "dho",
+   "glotto": "dhod1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Nimadi",
+   "iso": "noe",
+   "glotto": "nima1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mawchi",
+   "iso": "mke",
+   "glotto": "mawc1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Gamit",
+   "iso": "gbl",
+   "glotto": "gami1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Malvi",
+   "iso": "mup",
+   "glotto": "malv1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Wagdi",
+   "iso": "wbr",
+   "glotto": "wagd1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dungra Bhil",
+   "iso": "duh",
+   "glotto": "dung1251",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Vaagri Booli",
+   "iso": "vaa",
+   "glotto": "vaag1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bauria",
+   "iso": "bge",
+   "glotto": "baur1251",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sauraseni Prakrit",
+   "iso": "psu",
+   "glotto": "saur1252",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Kamar",
+   "iso": "keq",
+   "glotto": "kama1350",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Halbi",
+   "iso": "hlb",
+   "glotto": "halb1244",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Nahari",
+   "iso": "nhh",
+   "glotto": "naha1262",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bhatri",
+   "iso": "bgw",
+   "glotto": "bhat1265",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhunjia",
+   "iso": "bhu",
+   "glotto": "bhun1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Far Western Muria",
+   "iso": "fmu",
+   "glotto": "farw1235",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Aheri Gondi",
+   "iso": "esg",
+   "glotto": "aher1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kodava",
+   "iso": "kfa",
+   "glotto": "koda1255",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Urali of Idukki",
+   "iso": "url",
+   "glotto": "ural1274",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Irula of the Nilgiri",
+   "iso": "iru",
+   "glotto": "irul1243",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Marma",
+   "iso": "rmz",
+   "glotto": "marm1234",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Lisu",
+   "iso": "lis",
+   "glotto": "lisu1250",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kok Borok",
+   "iso": "trp",
+   "glotto": "kokb1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Tippera",
+   "iso": "tpe",
+   "glotto": "tipp1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kachari",
+   "iso": "xac",
+   "glotto": "kach1279",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bodo-Mech",
+   "iso": "brx",
+   "glotto": "bodo1269",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Darma",
+   "iso": "drd",
+   "glotto": "darm1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Sikkimese",
+   "iso": "sip",
+   "glotto": "sikk1242",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Groma",
+   "iso": "gro",
+   "glotto": "grom1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khamba",
+   "iso": "kbg",
+   "glotto": "kham1283",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Spiti Bhoti",
+   "iso": "spt",
+   "glotto": "spit1240",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Jad",
+   "iso": "jda",
+   "glotto": "jadd1243",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bilaspuri",
+   "iso": "kfs",
+   "glotto": "bila1253",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhattiyali",
+   "iso": "bht",
+   "glotto": "bhat1263",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chambeali",
+   "iso": "cdh",
+   "glotto": "cham1307",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Gaddi",
+   "iso": "gbk",
+   "glotto": "gadd1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Pangwali",
+   "iso": "pgg",
+   "glotto": "pang1282",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kangri",
+   "iso": "xnr",
+   "glotto": "kang1280",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dogri",
+   "iso": "dgo",
+   "glotto": "dogr1250",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Western Panjabi",
+   "iso": "pnb",
+   "glotto": "west2386",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Goan Konkani",
+   "iso": "gom",
+   "glotto": "goan1235",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Garhwali",
+   "iso": "gbm",
+   "glotto": "garh1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kumaoni",
+   "iso": "kfy",
+   "glotto": "kuma1273",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Pauri Bareli",
+   "iso": "bfb",
+   "glotto": "paur1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Nahali-Baglani",
+   "iso": "nlx",
+   "glotto": "naha1261",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Bhilali",
+   "iso": "bhi",
+   "glotto": "bhil1253",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rathwi Bareli",
+   "iso": "bgd",
+   "glotto": "rath1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Palya Bareli",
+   "iso": "bpx",
+   "glotto": "paly1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rathawi",
+   "iso": "rtw",
+   "glotto": "rath1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Vasavi",
+   "iso": "vas",
+   "glotto": "vasa1239",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Noiri",
+   "iso": "noi",
+   "glotto": "noir1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Adiwasi Garasia",
+   "iso": "gas",
+   "glotto": "adiw1235",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rajput Garasia",
+   "iso": "gra",
+   "glotto": "rajp1235",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chhattisgarhi",
+   "iso": "hne",
+   "glotto": "chha1249",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Powari",
+   "iso": "pwr",
+   "glotto": "powa1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Pali",
+   "iso": "pli",
+   "glotto": "pali1273",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Kupia",
+   "iso": "key",
+   "glotto": "kupi1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kotia-Adivasi Oriya-Desiya",
+   "iso": "ort",
+   "glotto": "adiv1239",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bodo Parja",
+   "iso": "bdv",
+   "glotto": "bodo1266",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sambalpuri",
+   "iso": "spv",
+   "glotto": "samb1325",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Reli",
+   "iso": "rei",
+   "glotto": "reli1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Odia",
+   "iso": "ory",
+   "glotto": "oriy1255",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Muduga",
+   "iso": "udg",
+   "glotto": "mudu1239",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Attapady Kurumba",
+   "iso": "pkr",
+   "glotto": "atta1243",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Usui",
+   "iso": "usi",
+   "glotto": "usui1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Riang (India)",
+   "iso": "ria",
+   "glotto": "rian1262",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Dzongkha",
+   "iso": "dzo",
+   "glotto": "dzon1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mugom",
+   "iso": "muk",
+   "glotto": "mugo1238",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Solu-Khumbu Sherpa",
+   "iso": "xsr",
+   "glotto": "sher1255",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Walungge",
+   "iso": "ola",
+   "glotto": "walu1241",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Churahi",
+   "iso": "cdj",
+   "glotto": "chur1258",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Pahari Potwari",
+   "iso": "phr",
+   "glotto": "paha1251",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sirajic",
+   "iso": "",
+   "glotto": "sira1263",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sansi",
+   "iso": "ssi",
+   "glotto": "sans1271",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Eastern Panjabi",
+   "iso": "pan",
+   "glotto": "panj1256",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sindhi",
+   "iso": "snd",
+   "glotto": "sind1272",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kachchi",
+   "iso": "kfr",
+   "glotto": "kach1277",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Old Marathi",
+   "iso": "omr",
+   "glotto": "oldm1244",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Merwari",
+   "iso": "wry",
+   "glotto": "merw1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Shekhawati",
+   "iso": "swv",
+   "glotto": "shek1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Gujarati",
+   "iso": "guj",
+   "glotto": "guja1252",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dubli",
+   "iso": "dub",
+   "glotto": "dubl1239",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Saurashtra",
+   "iso": "saz",
+   "glotto": "saur1248",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Awadhi",
+   "iso": "awa",
+   "glotto": "awad1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bagheli",
+   "iso": "bfy",
+   "glotto": "bagh1251",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Magahi",
+   "iso": "mag",
+   "glotto": "maga1260",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Angika",
+   "iso": "anp",
+   "glotto": "angi1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Maithili",
+   "iso": "mai",
+   "glotto": "mait1250",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rana Tharu",
+   "iso": "thr",
+   "glotto": "rana1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Lodhi",
+   "iso": "lbm",
+   "glotto": "lodh1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kharia Thar",
+   "iso": "ksy",
+   "glotto": "khar1283",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bishnupriya Manipuri",
+   "iso": "bpy",
+   "glotto": "bish1244",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Mar Paharia of Dumka",
+   "iso": "mkb",
+   "glotto": "malp1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bengali",
+   "iso": "ben",
+   "glotto": "beng1280",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mullu Kurumba",
+   "iso": "kpb",
+   "glotto": "mull1244",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Allar",
+   "iso": "all",
+   "glotto": "alla1247",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Vishavan",
+   "iso": "vis",
+   "glotto": "vish1243",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Malaryan",
+   "iso": "mjq",
+   "glotto": "mala1466",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Kadar",
+   "iso": "kej",
+   "glotto": "kada1242",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kurichiya",
+   "iso": "kfh",
+   "glotto": "kuri1256",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Malayalam",
+   "iso": "mal",
+   "glotto": "mala1464",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Wayanad Chetti",
+   "iso": "ctt",
+   "glotto": "waya1264",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "moribund"
+  },
+  {
+   "name": "Aranadan",
+   "iso": "aaf",
+   "glotto": "aran1261",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Kanikkaran",
+   "iso": "kev",
+   "glotto": "kani1275",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Malankuravan",
+   "iso": "mjo",
+   "glotto": "mala1459",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Thachanadan",
+   "iso": "thn",
+   "glotto": "thac1235",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Ullatan",
+   "iso": "ull",
+   "glotto": "ulla1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Malavedan",
+   "iso": "mjr",
+   "glotto": "mala1463",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Malapandaram",
+   "iso": "mjp",
+   "glotto": "mala1468",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Old Tamil",
+   "iso": "oty",
+   "glotto": "oldt1248",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Mala Malasar",
+   "iso": "ima",
+   "glotto": "mala1457",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kakkala",
+   "iso": "",
+   "glotto": "kakk1234",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Lhomi",
+   "iso": "lhm",
+   "glotto": "lhom1239",
+   "family": "Sino-Tibetan",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bateri",
+   "iso": "btv",
+   "glotto": "bate1261",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bhadrawahi",
+   "iso": "bhd",
+   "glotto": "bhad1241",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Saraiki",
+   "iso": "skr",
+   "glotto": "sera1259",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Marathi",
+   "iso": "mar",
+   "glotto": "mara1378",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Samvedi",
+   "iso": "smv",
+   "glotto": "samv1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dungar Varli",
+   "iso": "vav",
+   "glotto": "varl1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Varhadi-Nagpuri",
+   "iso": "vah",
+   "glotto": "varh1239",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kanjari",
+   "iso": "kft",
+   "glotto": "kanj1259",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Gade Lohar",
+   "iso": "gda",
+   "glotto": "gade1236",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mewari",
+   "iso": "mtr",
+   "glotto": "mewa1249",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dhundari",
+   "iso": "dhd",
+   "glotto": "dhun1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Hadothi",
+   "iso": "hoj",
+   "glotto": "hado1235",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Lambadi",
+   "iso": "lmn",
+   "glotto": "lamb1269",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mewati",
+   "iso": "wtm",
+   "glotto": "mewa1250",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Gujari",
+   "iso": "gju",
+   "glotto": "guja1253",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Marwari (India)",
+   "iso": "rwr",
+   "glotto": "marw1260",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Godwari",
+   "iso": "gdx",
+   "glotto": "godw1241",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Bagri",
+   "iso": "bgq",
+   "glotto": "bagr1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Wadiyara Koli",
+   "iso": "kxp",
+   "glotto": "wadi1248",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kachi Koli",
+   "iso": "gjk",
+   "glotto": "kach1272",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhariati",
+   "iso": "bha",
+   "glotto": "bhar1241",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bundeli",
+   "iso": "bns",
+   "glotto": "bund1253",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Braj",
+   "iso": "bra",
+   "glotto": "braj1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kanauji",
+   "iso": "bjj",
+   "glotto": "kana1281",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Haryanvi",
+   "iso": "bgc",
+   "glotto": "hary1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Hindi",
+   "iso": "hin",
+   "glotto": "hind1269",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Andaman Creole Hindi",
+   "iso": "hca",
+   "glotto": "anda1280",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Urdu",
+   "iso": "urd",
+   "glotto": "urdu1245",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kudmali",
+   "iso": "kyw",
+   "glotto": "kudm1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Bhojpuri",
+   "iso": "bho",
+   "glotto": "bhoj1244",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kochila Tharu",
+   "iso": "thq",
+   "glotto": "koch1247",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kathoriya Tharu",
+   "iso": "tkt",
+   "glotto": "kath1250",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chitwania Tharu",
+   "iso": "the",
+   "glotto": "chit1274",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Majhi",
+   "iso": "mjz",
+   "glotto": "majh1253",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Buksa",
+   "iso": "tkb",
+   "glotto": "buks1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Hajong",
+   "iso": "haj",
+   "glotto": "hajo1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Sylheti",
+   "iso": "syl",
+   "glotto": "sylh1242",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Tangchangya",
+   "iso": "tnv",
+   "glotto": "tang1330",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Chakma",
+   "iso": "ccp",
+   "glotto": "chak1266",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kurmukar",
+   "iso": "kfv",
+   "glotto": "kurm1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Naga Pidgin",
+   "iso": "nag",
+   "glotto": "naga1394",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Assamese",
+   "iso": "asm",
+   "glotto": "assa1263",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Central-Eastern Kamta",
+   "iso": "rkt",
+   "glotto": "rang1265",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Ahom",
+   "iso": "aho",
+   "glotto": "ahom1240",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "extinct"
+  },
+  {
+   "name": "Paniya",
+   "iso": "pcg",
+   "glotto": "pani1256",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Ravula",
+   "iso": "yea",
+   "glotto": "ravu1237",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kunduvadi",
+   "iso": "wku",
+   "glotto": "kund1253",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Pathiya",
+   "iso": "pty",
+   "glotto": "path1235",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Kalanadi",
+   "iso": "wkl",
+   "glotto": "kala1255",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Paliyan",
+   "iso": "pcf",
+   "glotto": "pali1274",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Tamil",
+   "iso": "tam",
+   "glotto": "tami1289",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Kaikadi",
+   "iso": "kep",
+   "glotto": "kaik1244",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Yerukula",
+   "iso": "yeu",
+   "glotto": "yeru1240",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Pattapu",
+   "iso": "ptq",
+   "glotto": "patt1247",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Mannan",
+   "iso": "mjv",
+   "glotto": "mann1246",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Muthuvan",
+   "iso": "muv",
+   "glotto": "muth1236",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Malasar",
+   "iso": "ymr",
+   "glotto": "mala1458",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Eravallan",
+   "iso": "era",
+   "glotto": "erav1242",
+   "family": "Dravidian",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Chinali",
+   "iso": "cih",
+   "glotto": "chin1475",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Lahul Lohar",
+   "iso": "lhl",
+   "glotto": "lahu1250",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Konkan Marathi",
+   "iso": "knn",
+   "glotto": "konk1267",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Phudagi",
+   "iso": "phd",
+   "glotto": "phud1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Dhatki",
+   "iso": "mki",
+   "glotto": "dhat1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Od",
+   "iso": "odk",
+   "glotto": "oddd1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Marwari (Pakistan)",
+   "iso": "mve",
+   "glotto": "marw1256",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Parkari Koli",
+   "iso": "kvx",
+   "glotto": "park1237",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Panchpargania",
+   "iso": "tdb",
+   "glotto": "panc1246",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Dangaura Tharu",
+   "iso": "thl",
+   "glotto": "dang1260",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Rajbanshi",
+   "iso": "rjs",
+   "glotto": "rajb1243",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Surjapuri",
+   "iso": "sjp",
+   "glotto": "surj1235",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Turung",
+   "iso": "try",
+   "glotto": "turu1249",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khamti",
+   "iso": "kht",
+   "glotto": "kham1290",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Khamyang",
+   "iso": "ksu",
+   "glotto": "kham1291",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Oraon Sadri",
+   "iso": "sdr",
+   "glotto": "orao1237",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  },
+  {
+   "name": "Sadri",
+   "iso": "sck",
+   "glotto": "sadr1248",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Phake",
+   "iso": "phk",
+   "glotto": "phak1238",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Aiton",
+   "iso": "aio",
+   "glotto": "aito1238",
+   "family": "Tai-Kadai",
+   "category": "Spoken L1 Language",
+   "aes": "shifting"
+  },
+  {
+   "name": "Malabar-Sri Lanka Portuguese",
+   "iso": "",
+   "glotto": "mala1544",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "nearly extinct"
+  },
+  {
+   "name": "Korlai Portuguese",
+   "iso": "vkp",
+   "glotto": "korl1238",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "not endangered"
+  },
+  {
+   "name": "Daman-Diu Portuguese",
+   "iso": "idb",
+   "glotto": "dama1278",
+   "family": "Indo-European",
+   "category": "Spoken L1 Language",
+   "aes": "threatened"
+  }
+ ],
+ "langtags": [
+  [
+   "aaf",
+   "Aranadan",
+   "Mlym",
+   "aaf",
+   "primary"
+  ],
+  [
+   "aaf",
+   "Aranadan",
+   "Arab",
+   "aaf-Arab",
+   "primary"
+  ],
+  [
+   "abj",
+   "Aka-Bea",
+   "Latn",
+   "abj",
+   "primary"
+  ],
+  [
+   "aci",
+   "Aka-Cari",
+   "Latn",
+   "aci",
+   "primary"
+  ],
+  [
+   "ack",
+   "Aka-Kora",
+   "Latn",
+   "ack",
+   "primary"
+  ],
+  [
+   "acl",
+   "Akar-Bale",
+   "Latn",
+   "acl",
+   "primary"
+  ],
+  [
+   "adi",
+   "Adi",
+   "Latn",
+   "adi",
+   "primary"
+  ],
+  [
+   "adi",
+   "Luoba, Boga’er",
+   "Tibt",
+   "adi-Tibt",
+   "additional"
+  ],
+  [
+   "adl",
+   "Adi, Galo",
+   "Latn",
+   "adl",
+   "primary"
+  ],
+  [
+   "agi",
+   "Agariya",
+   "Deva",
+   "agi",
+   "primary"
+  ],
+  [
+   "aho",
+   "Ahom",
+   "Ahom",
+   "aho",
+   "primary"
+  ],
+  [
+   "ahr",
+   "Ahirani",
+   "Deva",
+   "ahr",
+   "primary"
+  ],
+  [
+   "aim",
+   "Aimol",
+   "Latn",
+   "aim",
+   "primary"
+  ],
+  [
+   "aio",
+   "Aiton",
+   "Mymr",
+   "aio",
+   "primary"
+  ],
+  [
+   "ajz",
+   "Amri Karbi",
+   "Latn",
+   "ajz",
+   "primary"
+  ],
+  [
+   "akj",
+   "Aka-Jeru",
+   "Latn",
+   "akj",
+   "primary"
+  ],
+  [
+   "akm",
+   "Aka-Bo",
+   "Latn",
+   "akm",
+   "primary"
+  ],
+  [
+   "akx",
+   "Aka-Kede",
+   "Latn",
+   "akx",
+   "primary"
+  ],
+  [
+   "aky",
+   "Aka-Kol",
+   "Latn",
+   "aky",
+   "primary"
+  ],
+  [
+   "all",
+   "Allar",
+   "Mlym",
+   "all",
+   "primary"
+  ],
+  [
+   "aml",
+   "War-Jaintia",
+   "Latn",
+   "aml",
+   "additional"
+  ],
+  [
+   "aml",
+   "War-Jaintia",
+   "Beng",
+   "aml-Beng",
+   "additional"
+  ],
+  [
+   "anm",
+   "Anal",
+   "Latn",
+   "anm",
+   "primary"
+  ],
+  [
+   "anp",
+   "Angika",
+   "Deva",
+   "anp",
+   "primary"
+  ],
+  [
+   "anq",
+   "Jarawa",
+   "Deva",
+   "anq",
+   "primary"
+  ],
+  [
+   "anq",
+   "Jarawa",
+   "Latn",
+   "anq-Latn",
+   "primary"
+  ],
+  [
+   "anr",
+   "Andh",
+   "Deva",
+   "anr",
+   "primary"
+  ],
+  [
+   "aot",
+   "Atong",
+   "Beng",
+   "aot",
+   "additional"
+  ],
+  [
+   "aot",
+   "Atong",
+   "Latn",
+   "aot-Latn",
+   "primary"
+  ],
+  [
+   "apq",
+   "A-Pucikwar",
+   "Latn",
+   "apq",
+   "primary"
+  ],
+  [
+   "apt",
+   "Apatani",
+   "Latn",
+   "apt",
+   "primary"
+  ],
+  [
+   "asm",
+   "Assamese",
+   "Beng",
+   "as",
+   "primary"
+  ],
+  [
+   "ase",
+   "American Sign Language",
+   "Sgnw",
+   "ase",
+   "additional"
+  ],
+  [
+   "ase",
+   "American Sign Language",
+   "Zxxx",
+   "ase-Zxxx",
+   "additional"
+  ],
+  [
+   "asr",
+   "Asuri",
+   "Deva",
+   "asr",
+   "primary"
+  ],
+  [
+   "awa",
+   "Awadhi",
+   "Deva",
+   "awa",
+   "primary"
+  ],
+  [
+   "awa",
+   "Awadhi",
+   "Kthi",
+   "awa-Kthi",
+   "primary"
+  ],
+  [
+   "bap",
+   "Bantawa",
+   "Deva",
+   "bap",
+   "additional"
+  ],
+  [
+   "bap",
+   "Bantawa",
+   "Krai",
+   "bap-Krai",
+   "primary"
+  ],
+  [
+   "bdv",
+   "Bodo Parja",
+   "Orya",
+   "bdv",
+   "primary"
+  ],
+  [
+   "bee",
+   "Byangsi",
+   "Deva",
+   "bee",
+   "primary"
+  ],
+  [
+   "bfb",
+   "Bareli, Pauri",
+   "Deva",
+   "bfb",
+   "primary"
+  ],
+  [
+   "bfq",
+   "Badaga",
+   "Taml",
+   "bfq",
+   "primary"
+  ],
+  [
+   "bfq",
+   "Badaga",
+   "Knda",
+   "bfq-Knda",
+   "primary"
+  ],
+  [
+   "bfq",
+   "Badaga",
+   "Latn",
+   "bfq-Latn",
+   "primary"
+  ],
+  [
+   "bfq",
+   "Badaga",
+   "Zzzz",
+   "bfq-Zzzz-x-badaga",
+   "primary"
+  ],
+  [
+   "bfr",
+   "Bazigar",
+   "Zyyy",
+   "bfr",
+   "primary"
+  ],
+  [
+   "bft",
+   "Balti",
+   "Arab",
+   "bft",
+   "additional"
+  ],
+  [
+   "bft",
+   "Balti",
+   "Tibt",
+   "bft-Tibt",
+   "additional"
+  ],
+  [
+   "bft",
+   "Balti",
+   "Zzzz",
+   "bft-Zzzz-x-baltia",
+   "additional"
+  ],
+  [
+   "bfu",
+   "Gahri",
+   "Tibt",
+   "bfu",
+   "primary"
+  ],
+  [
+   "bfu",
+   "Gahri",
+   "Takr",
+   "bfu-Takr",
+   "primary"
+  ],
+  [
+   "bfw",
+   "Bondo",
+   "Orya",
+   "bfw",
+   "primary"
+  ],
+  [
+   "bfy",
+   "Bagheli",
+   "Deva",
+   "bfy",
+   "primary"
+  ],
+  [
+   "bfz",
+   "Pahari, Mahasu",
+   "Deva",
+   "bfz",
+   "primary"
+  ],
+  [
+   "bgc",
+   "Haryanvi",
+   "Deva",
+   "bgc",
+   "primary"
+  ],
+  [
+   "bgd",
+   "Bareli, Rathwi",
+   "Deva",
+   "bgd",
+   "primary"
+  ],
+  [
+   "bge",
+   "Bauria",
+   "Zyyy",
+   "bge",
+   "primary"
+  ],
+  [
+   "bgg",
+   "Bugun",
+   "Latn",
+   "bgg",
+   "primary"
+  ],
+  [
+   "bgp",
+   "Balochi, Eastern",
+   "Arab",
+   "bgp",
+   "additional"
+  ],
+  [
+   "bgp",
+   "Balochi, Eastern",
+   "Latn",
+   "bgp-Latn",
+   "additional"
+  ],
+  [
+   "bgq",
+   "Bagri",
+   "Deva",
+   "bgq",
+   "primary"
+  ],
+  [
+   "bgr",
+   "Chin, Bawm",
+   "Latn",
+   "bgr",
+   "primary"
+  ],
+  [
+   "bgw",
+   "Bhatri",
+   "Deva",
+   "bgw",
+   "primary"
+  ],
+  [
+   "bha",
+   "Bhariati",
+   "Deva",
+   "bha",
+   "primary"
+  ],
+  [
+   "bhb",
+   "Bhili",
+   "Deva",
+   "bhb",
+   "primary"
+  ],
+  [
+   "bhb",
+   "Bhili",
+   "Gujr",
+   "bhb-Gujr",
+   "primary"
+  ],
+  [
+   "bhd",
+   "Bhadrawahi",
+   "Deva",
+   "bhd",
+   "primary"
+  ],
+  [
+   "bhd",
+   "Bhadrawahi",
+   "Arab",
+   "bhd-Arab",
+   "primary"
+  ],
+  [
+   "bhd",
+   "Bhadrawahi",
+   "Takr",
+   "bhd-Takr",
+   "primary"
+  ],
+  [
+   "bhi",
+   "Bhilali",
+   "Deva",
+   "bhi",
+   "primary"
+  ],
+  [
+   "bho",
+   "Bhojpuri",
+   "Deva",
+   "bho",
+   "primary"
+  ],
+  [
+   "bho",
+   "Bhojpuri",
+   "Kthi",
+   "bho-Kthi",
+   "primary"
+  ],
+  [
+   "bht",
+   "Bhattiyali",
+   "Deva",
+   "bht",
+   "primary"
+  ],
+  [
+   "bht",
+   "Bhattiyali",
+   "Takr",
+   "bht-Takr",
+   "primary"
+  ],
+  [
+   "bhu",
+   "Bhunjia",
+   "Deva",
+   "bhu",
+   "primary"
+  ],
+  [
+   "bhx",
+   "Bhalay",
+   "Zyyy",
+   "bhx",
+   "primary"
+  ],
+  [
+   "biu",
+   "Biate",
+   "Latn",
+   "biu",
+   "primary"
+  ],
+  [
+   "bix",
+   "Bijori",
+   "Deva",
+   "bix",
+   "primary"
+  ],
+  [
+   "biy",
+   "Birhor",
+   "Deva",
+   "biy",
+   "primary"
+  ],
+  [
+   "bjj",
+   "Kanauji",
+   "Deva",
+   "bjj",
+   "primary"
+  ],
+  [
+   "bkk",
+   "Brokskat",
+   "Tibt",
+   "bkk",
+   "primary"
+  ],
+  [
+   "bkk",
+   "Brokskat",
+   "Zzzz",
+   "bkk-Zzzz-x-baltia",
+   "primary"
+  ],
+  [
+   "ben",
+   "Bengali",
+   "Brai",
+   "bn-Brai",
+   "additional"
+  ],
+  [
+   "ben",
+   "Bengali",
+   "Beng",
+   "bn-IN",
+   "primary"
+  ],
+  [
+   "ben",
+   "Bengali",
+   "Kthi",
+   "bn-Kthi",
+   "primary"
+  ],
+  [
+   "ben",
+   "Bengali",
+   "Latn",
+   "bn-Latn",
+   "additional"
+  ],
+  [
+   "ben",
+   "Bengali",
+   "Newa",
+   "bn-Newa",
+   "additional"
+  ],
+  [
+   "bns",
+   "Bundeli",
+   "Deva",
+   "bns",
+   "primary"
+  ],
+  [
+   "bod",
+   "Tibetan, Central",
+   "Brai",
+   "bo-Brai",
+   "additional"
+  ],
+  [
+   "bod",
+   "Tibetan",
+   "Tibt",
+   "bo-IN",
+   "primary"
+  ],
+  [
+   "bod",
+   "Tibetan, Central",
+   "Marc",
+   "bo-Marc",
+   "additional"
+  ],
+  [
+   "bod",
+   "Tibetan, Central",
+   "Phag",
+   "bo-Phag",
+   "additional"
+  ],
+  [
+   "bod",
+   "Tibetan, Central",
+   "Soyo",
+   "bo-Soyo",
+   "additional"
+  ],
+  [
+   "bpx",
+   "Bareli, Palya",
+   "Deva",
+   "bpx",
+   "primary"
+  ],
+  [
+   "bpy",
+   "Bishnupuriya",
+   "Beng",
+   "bpy",
+   "primary"
+  ],
+  [
+   "bra",
+   "Braj Bhasha",
+   "Deva",
+   "bra",
+   "primary"
+  ],
+  [
+   "brw",
+   "Bellari",
+   "Knda",
+   "brw",
+   "primary"
+  ],
+  [
+   "brw",
+   "Bellari",
+   "Mlym",
+   "brw-Mlym",
+   "primary"
+  ],
+  [
+   "brx",
+   "Boro",
+   "Deva",
+   "brx",
+   "primary"
+  ],
+  [
+   "brx",
+   "Boro",
+   "Beng",
+   "brx-Beng",
+   "primary"
+  ],
+  [
+   "brx",
+   "Boro",
+   "Latn",
+   "brx-Latn",
+   "primary"
+  ],
+  [
+   "bsk",
+   "Burushaski",
+   "Arab",
+   "bsk",
+   "additional"
+  ],
+  [
+   "bsk",
+   "Burushaski",
+   "Latn",
+   "bsk-Latn",
+   "additional"
+  ],
+  [
+   "btv",
+   "Bateri",
+   "Deva",
+   "btv",
+   "additional"
+  ],
+  [
+   "caq",
+   "Nicobarese, Car",
+   "Latn",
+   "caq",
+   "primary"
+  ],
+  [
+   "ccp",
+   "Chakma",
+   "Cakm",
+   "ccp",
+   "additional"
+  ],
+  [
+   "ccp",
+   "Chakma",
+   "Beng",
+   "ccp-Beng",
+   "primary"
+  ],
+  [
+   "ccp",
+   "Chakma",
+   "Latn",
+   "ccp-Latn",
+   "additional"
+  ],
+  [
+   "cde",
+   "Chenchu",
+   "Telu",
+   "cde",
+   "primary"
+  ],
+  [
+   "cdf",
+   "Chiru",
+   "Latn",
+   "cdf",
+   "primary"
+  ],
+  [
+   "cdf",
+   "Chiru",
+   "Beng",
+   "cdf-Beng",
+   "primary"
+  ],
+  [
+   "cdg",
+   "Chamari",
+   "Zyyy",
+   "cdg",
+   "primary"
+  ],
+  [
+   "cdh",
+   "Chambeali",
+   "Deva",
+   "cdh",
+   "primary"
+  ],
+  [
+   "cdh",
+   "Chambeali",
+   "Takr",
+   "cdh-Takr",
+   "primary"
+  ],
+  [
+   "cdi",
+   "Chodri",
+   "Gujr",
+   "cdi",
+   "primary"
+  ],
+  [
+   "cdj",
+   "Churahi",
+   "Deva",
+   "cdj",
+   "primary"
+  ],
+  [
+   "cdn",
+   "Chaudangsi",
+   "Deva",
+   "cdn",
+   "primary"
+  ],
+  [
+   "cdz",
+   "Koda",
+   "Beng",
+   "cdz",
+   "primary"
+  ],
+  [
+   "cfm",
+   "Chin, Falam",
+   "Latn",
+   "cfm",
+   "additional"
+  ],
+  [
+   "cfm",
+   "Chin, Falam",
+   "Beng",
+   "cfm-Beng",
+   "primary"
+  ],
+  [
+   "cfm",
+   "Chin, Falam",
+   "Latn",
+   "cfm-Latn-x-khuals",
+   "additional"
+  ],
+  [
+   "cfm",
+   "Chin, Falam",
+   "Latn",
+   "cfm-Latn-x-lente",
+   "additional"
+  ],
+  [
+   "cfm",
+   "Chin, Falam",
+   "Latn",
+   "cfm-Latn-x-zannia",
+   "additional"
+  ],
+  [
+   "cih",
+   "Chinali",
+   "Deva",
+   "cih",
+   "primary"
+  ],
+  [
+   "cik",
+   "Kinnauri, Chitkuli",
+   "Zyyy",
+   "cik",
+   "primary"
+  ],
+  [
+   "clk",
+   "Idu-Mishmi",
+   "Latn",
+   "clk",
+   "primary"
+  ],
+  [
+   "clk",
+   "Luoba, Yidu",
+   "Tibt",
+   "clk-Tibt",
+   "additional"
+  ],
+  [
+   "cna",
+   "Changthang",
+   "Tibt",
+   "cna",
+   "primary"
+  ],
+  [
+   "cnh",
+   "Chin, Hakha",
+   "Latn",
+   "cnh",
+   "additional"
+  ],
+  [
+   "cnk",
+   "Chin, Khumi",
+   "Latn",
+   "cnk",
+   "additional"
+  ],
+  [
+   "crv",
+   "Chaura",
+   "Latn",
+   "crv",
+   "primary"
+  ],
+  [
+   "ctd",
+   "Chin, Tedim",
+   "Pauc",
+   "ctd",
+   "additional"
+  ],
+  [
+   "ctd",
+   "Chin, Tedim",
+   "Latn",
+   "ctd-Latn",
+   "additional"
+  ],
+  [
+   "ctt",
+   "Chetti, Wayanad",
+   "Taml",
+   "ctt",
+   "primary"
+  ],
+  [
+   "cty",
+   "Chetti, Moundadan",
+   "Taml",
+   "cty",
+   "primary"
+  ],
+  [
+   "cty",
+   "Chetti, Moundadan",
+   "Mlym",
+   "cty-Mlym",
+   "primary"
+  ],
+  [
+   "cvg",
+   "Chug",
+   "Latn",
+   "cvg",
+   "primary"
+  ],
+  [
+   "cvg",
+   "Chug",
+   "Tibt",
+   "cvg-Tibt",
+   "primary"
+  ],
+  [
+   "daq",
+   "Maria, Dandami",
+   "Deva",
+   "daq",
+   "primary"
+  ],
+  [
+   "dcc",
+   "Deccan",
+   "Arab",
+   "dcc",
+   "primary"
+  ],
+  [
+   "dcc",
+   "Deccan",
+   "Deva",
+   "dcc-Deva",
+   "primary"
+  ],
+  [
+   "der",
+   "Deori",
+   "Beng",
+   "der",
+   "primary"
+  ],
+  [
+   "der",
+   "Deori",
+   "Latn",
+   "der-Latn",
+   "primary"
+  ],
+  [
+   "dgu",
+   "Degaru",
+   "Zyyy",
+   "dgu",
+   "primary"
+  ],
+  [
+   "dhi",
+   "Dhimal",
+   "Deva",
+   "dhi",
+   "additional"
+  ],
+  [
+   "dhn",
+   "Dangi",
+   "Gujr",
+   "dhn",
+   "primary"
+  ],
+  [
+   "dho",
+   "Dhodia",
+   "Gujr",
+   "dho",
+   "primary"
+  ],
+  [
+   "dho",
+   "Dhodia",
+   "Deva",
+   "dho-Deva",
+   "primary"
+  ],
+  [
+   "dis",
+   "Dimasa",
+   "Latn",
+   "dis",
+   "primary"
+  ],
+  [
+   "dis",
+   "Dimasa",
+   "Beng",
+   "dis-Beng",
+   "primary"
+  ],
+  [
+   "dln",
+   "Darlong",
+   "Latn",
+   "dln",
+   "primary"
+  ],
+  [
+   "doi",
+   "Dogri (macrolanguage)",
+   "Deva",
+   "doi",
+   "primary"
+  ],
+  [
+   "doi",
+   "Dogri (macrolanguage)",
+   "Arab",
+   "doi-Arab",
+   "primary"
+  ],
+  [
+   "doi",
+   "Dogri (macrolanguage)",
+   "Dogr",
+   "doi-Dogr",
+   "primary"
+  ],
+  [
+   "doi",
+   "Dogri (macrolanguage)",
+   "Takr",
+   "doi-Takr",
+   "primary"
+  ],
+  [
+   "drd",
+   "Darmiya",
+   "Zyyy",
+   "drd",
+   "primary"
+  ],
+  [
+   "dso",
+   "Desiya",
+   "Orya",
+   "dso",
+   "primary"
+  ],
+  [
+   "dty",
+   "Dotyali",
+   "Deva",
+   "dty",
+   "additional"
+  ],
+  [
+   "dub",
+   "Dubli",
+   "Gujr",
+   "dub",
+   "primary"
+  ],
+  [
+   "duh",
+   "Dungra Bhil",
+   "Deva",
+   "duh",
+   "primary"
+  ],
+  [
+   "duh",
+   "Dungra Bhil",
+   "Gujr",
+   "duh-Gujr",
+   "primary"
+  ],
+  [
+   "div",
+   "Dhivehi",
+   "Thaa",
+   "dv",
+   "additional"
+  ],
+  [
+   "div",
+   "Dhivehi",
+   "Diak",
+   "dv-Diak",
+   "additional"
+  ],
+  [
+   "dwk",
+   "Kui, Dawik",
+   "Orya",
+   "dwk",
+   "primary"
+  ],
+  [
+   "dzo",
+   "Dzongkha",
+   "Tibt",
+   "dz",
+   "additional"
+  ],
+  [
+   "dzo",
+   "Dzongkha",
+   "Brai",
+   "dz-Brai",
+   "additional"
+  ],
+  [
+   "emu",
+   "Muria, Eastern",
+   "Deva",
+   "emu",
+   "primary"
+  ],
+  [
+   "eng",
+   "English",
+   "Brai",
+   "en-Brai",
+   "additional"
+  ],
+  [
+   "eng",
+   "English",
+   "Dsrt",
+   "en-Dsrt",
+   "additional"
+  ],
+  [
+   "eng",
+   "English",
+   "Latn",
+   "en-IN",
+   "primary"
+  ],
+  [
+   "eng",
+   "English",
+   "Shaw",
+   "en-Shaw",
+   "additional"
+  ],
+  [
+   "era",
+   "Eravallan",
+   "Taml",
+   "era",
+   "primary"
+  ],
+  [
+   "esg",
+   "Gondi, Aheri",
+   "Gonm",
+   "esg",
+   "primary"
+  ],
+  [
+   "esg",
+   "Gondi, Aheri",
+   "Deva",
+   "esg-Deva",
+   "primary"
+  ],
+  [
+   "esg",
+   "Gondi, Aheri",
+   "Telu",
+   "esg-Telu",
+   "primary"
+  ],
+  [
+   "fas",
+   "Persian",
+   "Arab",
+   "fa",
+   "additional"
+  ],
+  [
+   "fas",
+   "Persian",
+   "Brai",
+   "fa-Brai",
+   "additional"
+  ],
+  [
+   "fmu",
+   "Muria, Far Western",
+   "Deva",
+   "fmu",
+   "primary"
+  ],
+  [
+   "fra",
+   "French",
+   "Latn",
+   "fr",
+   "additional"
+  ],
+  [
+   "fra",
+   "French",
+   "Brai",
+   "fr-Brai",
+   "additional"
+  ],
+  [
+   "fra",
+   "French",
+   "Dupl",
+   "fr-Dupl",
+   "additional"
+  ],
+  [
+   "gac",
+   "Great Andamanese, Mixed",
+   "Latn",
+   "gac",
+   "primary"
+  ],
+  [
+   "gac",
+   "Great Andamanese, Mixed",
+   "Deva",
+   "gac-Deva",
+   "primary"
+  ],
+  [
+   "gaq",
+   "Gata’",
+   "Orya",
+   "gaq",
+   "primary"
+  ],
+  [
+   "gas",
+   "Garasia, Adiwasi",
+   "Gujr",
+   "gas",
+   "primary"
+  ],
+  [
+   "gau",
+   "Gadaba, Mudhili",
+   "Telu",
+   "gau",
+   "primary"
+  ],
+  [
+   "gbj",
+   "Gadaba, Bodo",
+   "Orya",
+   "gbj",
+   "primary"
+  ],
+  [
+   "gbk",
+   "Gaddi",
+   "Deva",
+   "gbk",
+   "primary"
+  ],
+  [
+   "gbk",
+   "Gaddi",
+   "Takr",
+   "gbk-Takr",
+   "primary"
+  ],
+  [
+   "gbl",
+   "Gamit",
+   "Gujr",
+   "gbl",
+   "primary"
+  ],
+  [
+   "gbl",
+   "Gamit",
+   "Deva",
+   "gbl-Deva",
+   "primary"
+  ],
+  [
+   "gbm",
+   "Garhwali",
+   "Deva",
+   "gbm",
+   "primary"
+  ],
+  [
+   "gda",
+   "Lohar, Gade",
+   "Zyyy",
+   "gda",
+   "primary"
+  ],
+  [
+   "gdb",
+   "Gadaba, Pottangi Ollar",
+   "Orya",
+   "gdb",
+   "primary"
+  ],
+  [
+   "gdb",
+   "Gadaba, Pottangi Ollar",
+   "Telu",
+   "gdb-Telu",
+   "primary"
+  ],
+  [
+   "gdx",
+   "Godwari",
+   "Deva",
+   "gdx",
+   "primary"
+  ],
+  [
+   "gjk",
+   "Koli, Kachi",
+   "Arab",
+   "gjk",
+   "additional"
+  ],
+  [
+   "gjk",
+   "Koli, Kachi",
+   "Gujr",
+   "gjk-Gujr",
+   "additional"
+  ],
+  [
+   "gju",
+   "Gojri",
+   "Arab",
+   "gju",
+   "additional"
+  ],
+  [
+   "gju",
+   "Gujari",
+   "Deva",
+   "gju-Deva",
+   "primary"
+  ],
+  [
+   "gnb",
+   "Gangte",
+   "Latn",
+   "gnb",
+   "primary"
+  ],
+  [
+   "goj",
+   "Gowlan",
+   "Deva",
+   "goj",
+   "primary"
+  ],
+  [
+   "gok",
+   "Gowli",
+   "Deva",
+   "gok",
+   "primary"
+  ],
+  [
+   "gom",
+   "Konkani, Goan",
+   "Deva",
+   "gom",
+   "primary"
+  ],
+  [
+   "gom",
+   "Konkani, Goan",
+   "Knda",
+   "gom-Knda",
+   "primary"
+  ],
+  [
+   "gom",
+   "Konkani, Goan",
+   "Latn",
+   "gom-Latn",
+   "primary"
+  ],
+  [
+   "gon",
+   "Gondi",
+   "Telu",
+   "gon",
+   "primary"
+  ],
+  [
+   "gon",
+   "Gondi",
+   "Deva",
+   "gon-Deva",
+   "primary"
+  ],
+  [
+   "gon",
+   "Gondi",
+   "Gong",
+   "gon-Gong",
+   "primary"
+  ],
+  [
+   "gon",
+   "Gondi",
+   "Gonm",
+   "gon-Gonm",
+   "primary"
+  ],
+  [
+   "gra",
+   "Garasia, Rajput",
+   "Deva",
+   "gra",
+   "primary"
+  ],
+  [
+   "gra",
+   "Garasia, Rajput",
+   "Gujr",
+   "gra-Gujr",
+   "primary"
+  ],
+  [
+   "gro",
+   "Groma",
+   "Zyyy",
+   "gro",
+   "additional"
+  ],
+  [
+   "grt",
+   "Garo",
+   "Beng",
+   "grt",
+   "primary"
+  ],
+  [
+   "grt",
+   "Garo",
+   "Brai",
+   "grt-Brai",
+   "primary"
+  ],
+  [
+   "grt",
+   "Garo",
+   "Latn",
+   "grt-Latn",
+   "primary"
+  ],
+  [
+   "guj",
+   "Gujarati",
+   "Gujr",
+   "gu",
+   "primary"
+  ],
+  [
+   "guj",
+   "Gujarati",
+   "Brai",
+   "gu-Brai",
+   "primary"
+  ],
+  [
+   "guj",
+   "Gujarati",
+   "Khoj",
+   "gu-Khoj",
+   "primary"
+  ],
+  [
+   "gvr",
+   "Gurung",
+   "Deva",
+   "gvr",
+   "additional"
+  ],
+  [
+   "gvr",
+   "Gurung",
+   "Gukh",
+   "gvr-Gukh",
+   "primary"
+  ],
+  [
+   "gvr",
+   "Gurung",
+   "Latn",
+   "gvr-Latn",
+   "primary"
+  ],
+  [
+   "haj",
+   "Hajong",
+   "Latn",
+   "haj",
+   "primary"
+  ],
+  [
+   "haj",
+   "Hajong",
+   "Beng",
+   "haj-Beng",
+   "primary"
+  ],
+  [
+   "hca",
+   "Andaman Hindi Creole",
+   "Zyyy",
+   "hca",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Deva",
+   "hi",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Brai",
+   "hi-Brai",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Latn",
+   "hi-Latn",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Mahj",
+   "hi-Mahj",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Modi",
+   "hi-Modi",
+   "primary"
+  ],
+  [
+   "hin",
+   "Hindi",
+   "Newa",
+   "hi-Newa",
+   "primary"
+  ],
+  [
+   "hii",
+   "Hinduri",
+   "Takr",
+   "hii",
+   "primary"
+  ],
+  [
+   "hii",
+   "Hinduri",
+   "Deva",
+   "hii-Deva",
+   "primary"
+  ],
+  [
+   "hkh",
+   "Khah",
+   "Arab",
+   "hkh",
+   "primary"
+  ],
+  [
+   "hkh",
+   "Khah",
+   "Deva",
+   "hkh-Deva",
+   "primary"
+  ],
+  [
+   "hkh",
+   "Khah",
+   "Latn",
+   "hkh-Latn",
+   "primary"
+  ],
+  [
+   "hlb",
+   "Halbi",
+   "Deva",
+   "hlb",
+   "primary"
+  ],
+  [
+   "hlt",
+   "Chin, Matu",
+   "Latn",
+   "hlt",
+   "additional"
+  ],
+  [
+   "hmr",
+   "Hmar",
+   "Latn",
+   "hmr",
+   "primary"
+  ],
+  [
+   "hne",
+   "Chhattisgarhi",
+   "Deva",
+   "hne",
+   "primary"
+  ],
+  [
+   "hoc",
+   "Ho",
+   "Deva",
+   "hoc",
+   "primary"
+  ],
+  [
+   "hoc",
+   "Ho",
+   "Latn",
+   "hoc-Latn",
+   "primary"
+  ],
+  [
+   "hoc",
+   "Ho",
+   "Orya",
+   "hoc-Orya",
+   "primary"
+  ],
+  [
+   "hoc",
+   "Ho",
+   "Telu",
+   "hoc-Telu",
+   "primary"
+  ],
+  [
+   "hoc",
+   "Ho",
+   "Wara",
+   "hoc-Wara",
+   "primary"
+  ],
+  [
+   "hoj",
+   "Haroti",
+   "Deva",
+   "hoj",
+   "primary"
+  ],
+  [
+   "hoy",
+   "Holiya",
+   "Deva",
+   "hoy",
+   "primary"
+  ],
+  [
+   "hra",
+   "Hrangkhol",
+   "Latn",
+   "hra",
+   "primary"
+  ],
+  [
+   "hru",
+   "Hruso",
+   "Latn",
+   "hru",
+   "primary"
+  ],
+  [
+   "hye",
+   "Armenian",
+   "Armn",
+   "hy",
+   "additional"
+  ],
+  [
+   "hye",
+   "Armenian",
+   "Brai",
+   "hy-Brai",
+   "additional"
+  ],
+  [
+   "idb",
+   "Indo-Portuguese",
+   "Latn",
+   "idb",
+   "primary"
+  ],
+  [
+   "ima",
+   "Mala Malasar",
+   "Zyyy",
+   "ima",
+   "primary"
+  ],
+  [
+   "ins",
+   "Indian Sign Language",
+   "Zxxx",
+   "ins",
+   "primary"
+  ],
+  [
+   "iru",
+   "Irula",
+   "Taml",
+   "iru",
+   "primary"
+  ],
+  [
+   "iru",
+   "Irula",
+   "Mlym",
+   "iru-Mlym",
+   "primary"
+  ],
+  [
+   "jda",
+   "Jad",
+   "Tibt",
+   "jda",
+   "primary"
+  ],
+  [
+   "jkr",
+   "Koro",
+   "Zyyy",
+   "jkr",
+   "primary"
+  ],
+  [
+   "jmn",
+   "Naga, Makuri",
+   "Latn",
+   "jmn",
+   "additional"
+  ],
+  [
+   "jna",
+   "Jangshung",
+   "Takr",
+   "jna",
+   "primary"
+  ],
+  [
+   "jnl",
+   "Rawat",
+   "Deva",
+   "jnl",
+   "primary"
+  ],
+  [
+   "jns",
+   "Jaunsari",
+   "Deva",
+   "jns",
+   "primary"
+  ],
+  [
+   "jns",
+   "Jaunsari",
+   "Latn",
+   "jns-Latn",
+   "primary"
+  ],
+  [
+   "jns",
+   "Jaunsari",
+   "Takr",
+   "jns-Takr",
+   "primary"
+  ],
+  [
+   "jun",
+   "Juang",
+   "Orya",
+   "jun",
+   "primary"
+  ],
+  [
+   "juy",
+   "Juray",
+   "Orya",
+   "juy",
+   "primary"
+  ],
+  [
+   "kbg",
+   "Khamba",
+   "Tibt",
+   "kbg",
+   "primary"
+  ],
+  [
+   "kdq",
+   "Koch",
+   "Beng",
+   "kdq",
+   "primary"
+  ],
+  [
+   "kej",
+   "Kadar",
+   "Zyyy",
+   "kej",
+   "primary"
+  ],
+  [
+   "kep",
+   "Kaikadi",
+   "Zyyy",
+   "kep",
+   "primary"
+  ],
+  [
+   "keq",
+   "Kamar",
+   "Zyyy",
+   "keq",
+   "primary"
+  ],
+  [
+   "kev",
+   "Kanikkaran",
+   "Mlym",
+   "kev",
+   "primary"
+  ],
+  [
+   "kev",
+   "Kanikkaran",
+   "Taml",
+   "kev-Taml",
+   "primary"
+  ],
+  [
+   "kex",
+   "Kukna",
+   "Deva",
+   "kex",
+   "primary"
+  ],
+  [
+   "kex",
+   "Kukna",
+   "Gujr",
+   "kex-Gujr",
+   "primary"
+  ],
+  [
+   "key",
+   "Kupia",
+   "Telu",
+   "key",
+   "primary"
+  ],
+  [
+   "kfa",
+   "Kodava",
+   "Knda",
+   "kfa",
+   "primary"
+  ],
+  [
+   "kfb",
+   "Kolami, Northwestern",
+   "Deva",
+   "kfb",
+   "primary"
+  ],
+  [
+   "kfc",
+   "Konda-Dora",
+   "Telu",
+   "kfc",
+   "primary"
+  ],
+  [
+   "kfd",
+   "Koraga, Korra",
+   "Knda",
+   "kfd",
+   "primary"
+  ],
+  [
+   "kfe",
+   "Kota",
+   "Taml",
+   "kfe",
+   "primary"
+  ],
+  [
+   "kff",
+   "Koya",
+   "Latn",
+   "kff",
+   "primary"
+  ],
+  [
+   "kff",
+   "Koya",
+   "Deva",
+   "kff-Deva",
+   "primary"
+  ],
+  [
+   "kff",
+   "Koya",
+   "Orya",
+   "kff-Orya",
+   "primary"
+  ],
+  [
+   "kff",
+   "Koya",
+   "Telu",
+   "kff-Telu",
+   "primary"
+  ],
+  [
+   "kfg",
+   "Kudiya",
+   "Knda",
+   "kfg",
+   "primary"
+  ],
+  [
+   "kfg",
+   "Kudiya",
+   "Mlym",
+   "kfg-Mlym",
+   "primary"
+  ],
+  [
+   "kfh",
+   "Kurichiya",
+   "Mlym",
+   "kfh",
+   "primary"
+  ],
+  [
+   "kfi",
+   "Kurumba, Kannada",
+   "Taml",
+   "kfi",
+   "primary"
+  ],
+  [
+   "kfi",
+   "Kurumba, Kannada",
+   "Knda",
+   "kfi-Knda",
+   "primary"
+  ],
+  [
+   "kfk",
+   "Kinnauri",
+   "Deva",
+   "kfk",
+   "primary"
+  ],
+  [
+   "kfk",
+   "Kinnauri",
+   "Takr",
+   "kfk-Takr",
+   "primary"
+  ],
+  [
+   "kfp",
+   "Korwa",
+   "Deva",
+   "kfp",
+   "primary"
+  ],
+  [
+   "kfq",
+   "Korku",
+   "Deva",
+   "kfq",
+   "primary"
+  ],
+  [
+   "kfr",
+   "Kacchi",
+   "Deva",
+   "kfr",
+   "primary"
+  ],
+  [
+   "kfr",
+   "Kacchi",
+   "Gujr",
+   "kfr-Gujr",
+   "primary"
+  ],
+  [
+   "kfs",
+   "Bilaspuri",
+   "Deva",
+   "kfs",
+   "primary"
+  ],
+  [
+   "kft",
+   "Kanjari",
+   "Zyyy",
+   "kft",
+   "primary"
+  ],
+  [
+   "kfu",
+   "Katkari",
+   "Deva",
+   "kfu",
+   "primary"
+  ],
+  [
+   "kfv",
+   "Kurmukar",
+   "Latn",
+   "kfv",
+   "primary"
+  ],
+  [
+   "kfw",
+   "Naga, Kharam",
+   "Latn",
+   "kfw",
+   "primary"
+  ],
+  [
+   "kfx",
+   "Pahari, Kullu",
+   "Deva",
+   "kfx",
+   "primary"
+  ],
+  [
+   "kfx",
+   "Pahari, Kullu",
+   "Takr",
+   "kfx-Takr",
+   "primary"
+  ],
+  [
+   "kfx",
+   "Pahari, Kullu",
+   "Deva",
+   "kfx-x-inner",
+   "primary"
+  ],
+  [
+   "kfx",
+   "Pahari, Kullu",
+   "Deva",
+   "kfx-x-mandi",
+   "primary"
+  ],
+  [
+   "kfy",
+   "Kumaoni",
+   "Deva",
+   "kfy",
+   "primary"
+  ],
+  [
+   "kfy",
+   "Kumaoni",
+   "Deva",
+   "kfy-x-pash",
+   "primary"
+  ],
+  [
+   "kfy",
+   "Kumaoni",
+   "Deva",
+   "kfy-x-soriyali",
+   "primary"
+  ],
+  [
+   "kha",
+   "Khasi",
+   "Latn",
+   "kha",
+   "primary"
+  ],
+  [
+   "kha",
+   "Khasi",
+   "Beng",
+   "kha-Beng",
+   "primary"
+  ],
+  [
+   "khn",
+   "Khandesi",
+   "Deva",
+   "khn",
+   "primary"
+  ],
+  [
+   "khr",
+   "Kharia",
+   "Latn",
+   "khr",
+   "primary"
+  ],
+  [
+   "khr",
+   "Kharia",
+   "Deva",
+   "khr-Deva",
+   "primary"
+  ],
+  [
+   "kht",
+   "Khamti",
+   "Mymr",
+   "kht",
+   "primary"
+  ],
+  [
+   "khw",
+   "Khowar",
+   "Arab",
+   "khw",
+   "additional"
+  ],
+  [
+   "kix",
+   "Naga, Khiamniungan",
+   "Latn",
+   "kix",
+   "primary"
+  ],
+  [
+   "kjo",
+   "Kinnauri, Pahari",
+   "Deva",
+   "kjo",
+   "primary"
+  ],
+  [
+   "kkf",
+   "Monpa, Kalaktang",
+   "Tibt",
+   "kkf",
+   "primary"
+  ],
+  [
+   "kle",
+   "Kulung",
+   "Deva",
+   "kle",
+   "additional"
+  ],
+  [
+   "klr",
+   "Khaling",
+   "Deva",
+   "klr",
+   "additional"
+  ],
+  [
+   "kmj",
+   "Kumarbhag Paharia",
+   "Deva",
+   "kmj",
+   "primary"
+  ],
+  [
+   "kmm",
+   "Kom",
+   "Latn",
+   "kmm",
+   "primary"
+  ],
+  [
+   "kan",
+   "Kannada",
+   "Knda",
+   "kn",
+   "primary"
+  ],
+  [
+   "kan",
+   "Kannada",
+   "Brai",
+   "kn-Brai",
+   "primary"
+  ],
+  [
+   "kan",
+   "Kannada",
+   "Nand",
+   "kn-Nand",
+   "primary"
+  ],
+  [
+   "kok",
+   "Konkani (macrolanguage)",
+   "Deva",
+   "kok",
+   "primary"
+  ],
+  [
+   "kok",
+   "Konkani (macrolanguage)",
+   "Knda",
+   "kok-Knda",
+   "primary"
+  ],
+  [
+   "kok",
+   "Konkani (macrolanguage)",
+   "Latn",
+   "kok-Latn",
+   "primary"
+  ],
+  [
+   "kpb",
+   "Kurumba, Mullu",
+   "Zyyy",
+   "kpb",
+   "primary"
+  ],
+  [
+   "kru",
+   "Kurux",
+   "Deva",
+   "kru",
+   "primary"
+  ],
+  [
+   "kru",
+   "Kurux",
+   "Tols",
+   "kru-Tols",
+   "primary"
+  ],
+  [
+   "kas",
+   "Kashmiri",
+   "Arab",
+   "ks",
+   "primary"
+  ],
+  [
+   "kas",
+   "Kashmiri",
+   "Deva",
+   "ks-Deva",
+   "primary"
+  ],
+  [
+   "kas",
+   "Kashmiri",
+   "Latn",
+   "ks-Latn",
+   "primary"
+  ],
+  [
+   "kas",
+   "Kashmiri",
+   "Shrd",
+   "ks-Shrd",
+   "primary"
+  ],
+  [
+   "ksu",
+   "Khamyang",
+   "Mymr",
+   "ksu",
+   "primary"
+  ],
+  [
+   "ksy",
+   "Kharia Thar",
+   "Zyyy",
+   "ksy",
+   "primary"
+  ],
+  [
+   "ksz",
+   "Kodaku",
+   "Deva",
+   "ksz",
+   "primary"
+  ],
+  [
+   "kwx",
+   "Khirwar",
+   "Deva",
+   "kwx",
+   "primary"
+  ],
+  [
+   "kxp",
+   "Koli, Wadiyari",
+   "Arab",
+   "kxp",
+   "additional"
+  ],
+  [
+   "kxp",
+   "Koli, Wadiyari",
+   "Gujr",
+   "kxp-Gujr",
+   "primary"
+  ],
+  [
+   "kxp",
+   "Koli, Wadiyari",
+   "Arab",
+   "kxp-x-thr",
+   "additional"
+  ],
+  [
+   "kxu",
+   "Kui (India)",
+   "Orya",
+   "kxu",
+   "primary"
+  ],
+  [
+   "kxv",
+   "Kuvi",
+   "Latn",
+   "kxv",
+   "primary"
+  ],
+  [
+   "kxv",
+   "Kuvi",
+   "Deva",
+   "kxv-Deva",
+   "primary"
+  ],
+  [
+   "kxv",
+   "Kuvi",
+   "Orya",
+   "kxv-Orya",
+   "primary"
+  ],
+  [
+   "kxv",
+   "Kuvi",
+   "Telu",
+   "kxv-Telu",
+   "primary"
+  ],
+  [
+   "kyw",
+   "Kudmali",
+   "Deva",
+   "kyw",
+   "primary"
+  ],
+  [
+   "kyw",
+   "Kudmali",
+   "Beng",
+   "kyw-Beng",
+   "primary"
+  ],
+  [
+   "kyw",
+   "Kudmali",
+   "Chis",
+   "kyw-Chis",
+   "primary"
+  ],
+  [
+   "kyw",
+   "Kudmali",
+   "Orya",
+   "kyw-Orya",
+   "primary"
+  ],
+  [
+   "lae",
+   "Pattani",
+   "Deva",
+   "lae",
+   "primary"
+  ],
+  [
+   "lae",
+   "Pattani",
+   "Tibt",
+   "lae-Tibt",
+   "primary"
+  ],
+  [
+   "lah",
+   "Lahnda",
+   "Arab",
+   "lah",
+   "additional"
+  ],
+  [
+   "lah",
+   "Lahnda",
+   "Khoj",
+   "lah-Khoj",
+   "additional"
+  ],
+  [
+   "lah",
+   "Lahnda",
+   "Latn",
+   "lah-Latn",
+   "additional"
+  ],
+  [
+   "lah",
+   "Lahnda",
+   "Mahj",
+   "lah-Mahj",
+   "primary"
+  ],
+  [
+   "pnb",
+   "Punjabi, Western",
+   "Zzzz",
+   "lah-Zzzz-PK-x-landa",
+   "additional"
+  ],
+  [
+   "lax",
+   "Tiwa",
+   "Latn",
+   "lax",
+   "primary"
+  ],
+  [
+   "lax",
+   "Tiwa",
+   "Beng",
+   "lax-Beng",
+   "primary"
+  ],
+  [
+   "lba",
+   "Lui",
+   "Zyyy",
+   "lba",
+   "primary"
+  ],
+  [
+   "lbf",
+   "Tinani",
+   "Deva",
+   "lbf",
+   "primary"
+  ],
+  [
+   "lbf",
+   "Tinani",
+   "Tibt",
+   "lbf-Tibt",
+   "additional"
+  ],
+  [
+   "lbj",
+   "Ladakhi",
+   "Tibt",
+   "lbj",
+   "primary"
+  ],
+  [
+   "lbj",
+   "Ladakhi",
+   "Arab",
+   "lbj-Arab",
+   "primary"
+  ],
+  [
+   "lbm",
+   "Lodhi",
+   "Deva",
+   "lbm",
+   "primary"
+  ],
+  [
+   "lep",
+   "Lepcha",
+   "Lepc",
+   "lep",
+   "primary"
+  ],
+  [
+   "lep",
+   "Lepcha",
+   "Tibt",
+   "lep-Tibt",
+   "primary"
+  ],
+  [
+   "lhl",
+   "Lohar, Lahul",
+   "Zyyy",
+   "lhl",
+   "primary"
+  ],
+  [
+   "lhm",
+   "Lhomi",
+   "Deva",
+   "lhm",
+   "additional"
+  ],
+  [
+   "lif",
+   "Limbu",
+   "Deva",
+   "lif",
+   "additional"
+  ],
+  [
+   "lif",
+   "Limbu",
+   "Limb",
+   "lif-Limb",
+   "primary"
+  ],
+  [
+   "lis",
+   "Lisu",
+   "Lisu",
+   "lis",
+   "additional"
+  ],
+  [
+   "lis",
+   "Lisu",
+   "Latn",
+   "lis-Latn",
+   "additional"
+  ],
+  [
+   "lmk",
+   "Lamkang",
+   "Latn",
+   "lmk",
+   "primary"
+  ],
+  [
+   "lmk",
+   "Lamkang",
+   "Mymr",
+   "lmk-Mymr",
+   "primary"
+  ],
+  [
+   "lmn",
+   "Lambadi",
+   "Telu",
+   "lmn",
+   "primary"
+  ],
+  [
+   "lmn",
+   "Lambadi",
+   "Deva",
+   "lmn-Deva",
+   "primary"
+  ],
+  [
+   "lmn",
+   "Lambadi",
+   "Knda",
+   "lmn-Knda",
+   "primary"
+  ],
+  [
+   "lpn",
+   "Naga, Long Phuri",
+   "Latn",
+   "lpn",
+   "additional"
+  ],
+  [
+   "lsh",
+   "Lish",
+   "Zyyy",
+   "lsh",
+   "primary"
+  ],
+  [
+   "lus",
+   "Mizo",
+   "Latn",
+   "lus",
+   "primary"
+  ],
+  [
+   "lus",
+   "Mizo",
+   "Beng",
+   "lus-Beng",
+   "additional"
+  ],
+  [
+   "lus",
+   "Mizo",
+   "Brai",
+   "lus-Brai",
+   "primary"
+  ],
+  [
+   "lyg",
+   "Lyngngam",
+   "Zyyy",
+   "lyg",
+   "primary"
+  ],
+  [
+   "mag",
+   "Magahi",
+   "Deva",
+   "mag",
+   "primary"
+  ],
+  [
+   "mag",
+   "Magahi",
+   "Kthi",
+   "mag-Kthi",
+   "primary"
+  ],
+  [
+   "mai",
+   "Maithili",
+   "Deva",
+   "mai",
+   "primary"
+  ],
+  [
+   "mai",
+   "Maithili",
+   "Kthi",
+   "mai-Kthi",
+   "primary"
+  ],
+  [
+   "mai",
+   "Maithili",
+   "Newa",
+   "mai-Newa",
+   "primary"
+  ],
+  [
+   "mai",
+   "Maithili",
+   "Tirh",
+   "mai-Tirh",
+   "primary"
+  ],
+  [
+   "mgp",
+   "Magar, Eastern",
+   "Deva",
+   "mgp",
+   "additional"
+  ],
+  [
+   "mgp",
+   "Magar, Eastern",
+   "Brah",
+   "mgp-Brah-x-akkha",
+   "additional"
+  ],
+  [
+   "mha",
+   "Manda",
+   "Zyyy",
+   "mha",
+   "primary"
+  ],
+  [
+   "mhu",
+   "Digaro-Mishmi",
+   "Latn",
+   "mhu",
+   "primary"
+  ],
+  [
+   "mjl",
+   "Mandeali",
+   "Deva",
+   "mjl",
+   "primary"
+  ],
+  [
+   "mjl",
+   "Mandeali",
+   "Takr",
+   "mjl-Takr",
+   "primary"
+  ],
+  [
+   "mjo",
+   "Malankuravan",
+   "Zyyy",
+   "mjo",
+   "primary"
+  ],
+  [
+   "mjp",
+   "Malapandaram",
+   "Zyyy",
+   "mjp",
+   "primary"
+  ],
+  [
+   "mjq",
+   "Malaryan",
+   "Mlym",
+   "mjq",
+   "primary"
+  ],
+  [
+   "mjr",
+   "Malavedan",
+   "Mlym",
+   "mjr",
+   "primary"
+  ],
+  [
+   "mjt",
+   "Sauria Paharia",
+   "Deva",
+   "mjt",
+   "primary"
+  ],
+  [
+   "mjt",
+   "Sauria Paharia",
+   "Beng",
+   "mjt-Beng",
+   "additional"
+  ],
+  [
+   "mju",
+   "Manna-Dora",
+   "Telu",
+   "mju",
+   "primary"
+  ],
+  [
+   "mjv",
+   "Mannan",
+   "Mlym",
+   "mjv",
+   "primary"
+  ],
+  [
+   "mjw",
+   "Karbi",
+   "Latn",
+   "mjw",
+   "primary"
+  ],
+  [
+   "mjx",
+   "Mahali",
+   "Latn",
+   "mjx",
+   "additional"
+  ],
+  [
+   "mjz",
+   "Majhi",
+   "Deva",
+   "mjz",
+   "additional"
+  ],
+  [
+   "mkb",
+   "Mal Paharia",
+   "Deva",
+   "mkb",
+   "primary"
+  ],
+  [
+   "mke",
+   "Mawchi",
+   "Deva",
+   "mke",
+   "primary"
+  ],
+  [
+   "mki",
+   "Dhatki",
+   "Arab",
+   "mki",
+   "additional"
+  ],
+  [
+   "mki",
+   "Dhatki",
+   "Deva",
+   "mki-Deva",
+   "primary"
+  ],
+  [
+   "mal",
+   "Malayalam",
+   "Mlym",
+   "ml",
+   "primary"
+  ],
+  [
+   "mal",
+   "Malayalam",
+   "Arab",
+   "ml-Arab",
+   "primary"
+  ],
+  [
+   "mal",
+   "Malayalam",
+   "Brai",
+   "ml-Brai",
+   "primary"
+  ],
+  [
+   "mmj",
+   "Majhwar",
+   "Zyyy",
+   "mmj",
+   "primary"
+  ],
+  [
+   "mmk",
+   "Mukha-Dora",
+   "Zyyy",
+   "mmk",
+   "primary"
+  ],
+  [
+   "mni",
+   "Meitei",
+   "Beng",
+   "mni",
+   "primary"
+  ],
+  [
+   "mni",
+   "Meitei",
+   "Brai",
+   "mni-Brai",
+   "primary"
+  ],
+  [
+   "mni",
+   "Meitei",
+   "Latn",
+   "mni-Latn",
+   "primary"
+  ],
+  [
+   "mni",
+   "Meitei",
+   "Mtei",
+   "mni-Mtei",
+   "primary"
+  ],
+  [
+   "mar",
+   "Marathi",
+   "Deva",
+   "mr",
+   "primary"
+  ],
+  [
+   "mar",
+   "Marathi",
+   "Brai",
+   "mr-Brai",
+   "primary"
+  ],
+  [
+   "mar",
+   "Marathi",
+   "Latn",
+   "mr-Latn",
+   "primary"
+  ],
+  [
+   "mar",
+   "Marathi",
+   "Modi",
+   "mr-Modi",
+   "primary"
+  ],
+  [
+   "mrg",
+   "Mising",
+   "Latn",
+   "mrg",
+   "primary"
+  ],
+  [
+   "mrg",
+   "Mising",
+   "Beng",
+   "mrg-Beng",
+   "primary"
+  ],
+  [
+   "mrg",
+   "Mising",
+   "Deva",
+   "mrg-Deva",
+   "primary"
+  ],
+  [
+   "mrh",
+   "Mara",
+   "Latn",
+   "mrh",
+   "primary"
+  ],
+  [
+   "mro",
+   "Mru",
+   "Mroo",
+   "mro",
+   "additional"
+  ],
+  [
+   "mro",
+   "Mru",
+   "Latn",
+   "mro-Latn",
+   "additional"
+  ],
+  [
+   "mrr",
+   "Maria",
+   "Deva",
+   "mrr",
+   "primary"
+  ],
+  [
+   "mtr",
+   "Mewari",
+   "Deva",
+   "mtr",
+   "primary"
+  ],
+  [
+   "muk",
+   "Mugom-Karmarong",
+   "Tibt",
+   "muk",
+   "additional"
+  ],
+  [
+   "mut",
+   "Muria, Western",
+   "Deva",
+   "mut",
+   "primary"
+  ],
+  [
+   "muv",
+   "Muthuvan",
+   "Taml",
+   "muv",
+   "primary"
+  ],
+  [
+   "mwr",
+   "Marwari",
+   "Deva",
+   "mwr",
+   "primary"
+  ],
+  [
+   "mwr",
+   "Marwari",
+   "Mahj",
+   "mwr-Mahj",
+   "primary"
+  ],
+  [
+   "mxj",
+   "Miju-Mishmi",
+   "Latn",
+   "mxj",
+   "primary"
+  ],
+  [
+   "myi",
+   "Mina (India)",
+   "Zyyy",
+   "myi",
+   "primary"
+  ],
+  [
+   "nag",
+   "Nagamese",
+   "Latn",
+   "nag",
+   "primary"
+  ],
+  [
+   "nbc",
+   "Naga, Chang",
+   "Latn",
+   "nbc",
+   "primary"
+  ],
+  [
+   "nbe",
+   "Naga, Konyak",
+   "Latn",
+   "nbe",
+   "primary"
+  ],
+  [
+   "nbg",
+   "Nagarchal",
+   "Zyyy",
+   "nbg",
+   "primary"
+  ],
+  [
+   "nbi",
+   "Naga, Mao",
+   "Latn",
+   "nbi",
+   "primary"
+  ],
+  [
+   "nbt",
+   "Na",
+   "Latn",
+   "nbt",
+   "primary"
+  ],
+  [
+   "nbt",
+   "Na",
+   "Deva",
+   "nbt-Deva",
+   "primary"
+  ],
+  [
+   "nbu",
+   "Naga, Rongmei",
+   "Latn",
+   "nbu",
+   "primary"
+  ],
+  [
+   "ncb",
+   "Nicobarese, Central",
+   "Latn",
+   "ncb",
+   "primary"
+  ],
+  [
+   "ncb",
+   "Nicobarese, Central",
+   "Deva",
+   "ncb-Deva",
+   "primary"
+  ],
+  [
+   "nct",
+   "Naga, Chothe",
+   "Latn",
+   "nct",
+   "primary"
+  ],
+  [
+   "nct",
+   "Naga, Chothe",
+   "Beng",
+   "nct-Beng",
+   "primary"
+  ],
+  [
+   "nep",
+   "Nepali (macrolanguage)",
+   "Brai",
+   "ne-Brai",
+   "additional"
+  ],
+  [
+   "nep",
+   "Nepali (macrolanguage)",
+   "Deva",
+   "ne-IN",
+   "primary"
+  ],
+  [
+   "nep",
+   "Nepali (macrolanguage)",
+   "Latn",
+   "ne-Latn",
+   "primary"
+  ],
+  [
+   "nef",
+   "Nefamese",
+   "Zyyy",
+   "nef",
+   "primary"
+  ],
+  [
+   "nes",
+   "Kinnauri, Bhoti",
+   "Zyyy",
+   "nes",
+   "primary"
+  ],
+  [
+   "new",
+   "Nepal Bhasa",
+   "Deva",
+   "new",
+   "additional"
+  ],
+  [
+   "new",
+   "Nepal Bhasa",
+   "Newa",
+   "new-Newa",
+   "additional"
+  ],
+  [
+   "new",
+   "Nepal Bhasa",
+   "Ranj",
+   "new-Ranj",
+   "additional"
+  ],
+  [
+   "nhh",
+   "Nahari",
+   "Zyyy",
+   "nhh",
+   "primary"
+  ],
+  [
+   "nik",
+   "Nicobarese, Southern",
+   "Latn",
+   "nik",
+   "primary"
+  ],
+  [
+   "nit",
+   "Kolami, Southeastern",
+   "Telu",
+   "nit",
+   "primary"
+  ],
+  [
+   "njb",
+   "Naga, Nocte",
+   "Latn",
+   "njb",
+   "primary"
+  ],
+  [
+   "njh",
+   "Naga, Lotha",
+   "Latn",
+   "njh",
+   "primary"
+  ],
+  [
+   "njm",
+   "Naga, Angami",
+   "Latn",
+   "njm",
+   "primary"
+  ],
+  [
+   "njn",
+   "Naga, Liangmai",
+   "Latn",
+   "njn",
+   "primary"
+  ],
+  [
+   "njo",
+   "Naga, Ao",
+   "Latn",
+   "njo",
+   "primary"
+  ],
+  [
+   "njz",
+   "Nyishi",
+   "Latn",
+   "njz",
+   "primary"
+  ],
+  [
+   "njz",
+   "Nyishi",
+   "Beng",
+   "njz-Beng",
+   "primary"
+  ],
+  [
+   "nkb",
+   "Naga, Khoibu",
+   "Latn",
+   "nkb",
+   "primary"
+  ],
+  [
+   "nkd",
+   "Koireng",
+   "Latn",
+   "nkd",
+   "primary"
+  ],
+  [
+   "nkf",
+   "Naga, Inpui",
+   "Latn",
+   "nkf",
+   "primary"
+  ],
+  [
+   "nkh",
+   "Naga, Khezha",
+   "Latn",
+   "nkh",
+   "primary"
+  ],
+  [
+   "nki",
+   "Naga, Thangal",
+   "Latn",
+   "nki",
+   "primary"
+  ],
+  [
+   "nki",
+   "Naga, Thangal",
+   "Beng",
+   "nki-Beng",
+   "primary"
+  ],
+  [
+   "nll",
+   "Nihali",
+   "Deva",
+   "nll",
+   "primary"
+  ],
+  [
+   "nlx",
+   "Nahali",
+   "Deva",
+   "nlx",
+   "primary"
+  ],
+  [
+   "nma",
+   "Naga, Maram",
+   "Latn",
+   "nma",
+   "primary"
+  ],
+  [
+   "nme",
+   "Naga, Mzieme",
+   "Latn",
+   "nme",
+   "primary"
+  ],
+  [
+   "nmf",
+   "Naga, Tangkhul",
+   "Latn",
+   "nmf",
+   "primary"
+  ],
+  [
+   "nmh",
+   "Naga, Monsang",
+   "Latn",
+   "nmh",
+   "primary"
+  ],
+  [
+   "nmo",
+   "Naga, Moyon",
+   "Latn",
+   "nmo",
+   "primary"
+  ],
+  [
+   "nmo",
+   "Naga, Moyon",
+   "Beng",
+   "nmo-Beng",
+   "primary"
+  ],
+  [
+   "nng",
+   "Naga, Maring",
+   "Latn",
+   "nng",
+   "primary"
+  ],
+  [
+   "nng",
+   "Naga, Maring",
+   "Beng",
+   "nng-Beng",
+   "primary"
+  ],
+  [
+   "nnl",
+   "Naga, Northern Rengma",
+   "Latn",
+   "nnl",
+   "primary"
+  ],
+  [
+   "nnp",
+   "Naga, Wancho",
+   "Wcho",
+   "nnp",
+   "primary"
+  ],
+  [
+   "nnp",
+   "Naga, Wancho",
+   "Deva",
+   "nnp-Deva",
+   "primary"
+  ],
+  [
+   "nnp",
+   "Naga, Wancho",
+   "Latn",
+   "nnp-Latn",
+   "primary"
+  ],
+  [
+   "noe",
+   "Nimadi",
+   "Deva",
+   "noe",
+   "primary"
+  ],
+  [
+   "noi",
+   "Noiri",
+   "Deva",
+   "noi",
+   "primary"
+  ],
+  [
+   "nph",
+   "Naga, Phom",
+   "Latn",
+   "nph",
+   "primary"
+  ],
+  [
+   "npo",
+   "Naga, Pochuri",
+   "Latn",
+   "npo",
+   "primary"
+  ],
+  [
+   "npu",
+   "Naga, Puimei",
+   "Latn",
+   "npu",
+   "primary"
+  ],
+  [
+   "nqq",
+   "Naga, Chen-Kayu",
+   "Latn",
+   "nqq",
+   "additional"
+  ],
+  [
+   "nre",
+   "Naga, Southern Rengma",
+   "Latn",
+   "nre",
+   "primary"
+  ],
+  [
+   "nri",
+   "Naga, Chokri",
+   "Latn",
+   "nri",
+   "primary"
+  ],
+  [
+   "nrr",
+   "Nora",
+   "Zyyy",
+   "nrr",
+   "primary"
+  ],
+  [
+   "nsa",
+   "Naga, Sangtam",
+   "Latn",
+   "nsa",
+   "primary"
+  ],
+  [
+   "nsm",
+   "Naga, Sumi",
+   "Latn",
+   "nsm",
+   "primary"
+  ],
+  [
+   "nst",
+   "Naga, Tangsa",
+   "Tnsa",
+   "nst",
+   "primary"
+  ],
+  [
+   "nst",
+   "Naga, Tangshang",
+   "Latn",
+   "nst-Latn",
+   "additional"
+  ],
+  [
+   "nst",
+   "Naga, Tangshang",
+   "Latn",
+   "nst-x-moshang",
+   "additional"
+  ],
+  [
+   "nzm",
+   "Naga, Zeme",
+   "Latn",
+   "nzm",
+   "primary"
+  ],
+  [
+   "oak",
+   "Noakhali",
+   "Beng",
+   "oak",
+   "additional"
+  ],
+  [
+   "oak",
+   "Noakhali",
+   "Latn",
+   "oak-Latn",
+   "primary"
+  ],
+  [
+   "odk",
+   "Oadki",
+   "Arab",
+   "odk",
+   "additional"
+  ],
+  [
+   "okj",
+   "Oko-Juwoi",
+   "Zyyy",
+   "okj",
+   "primary"
+  ],
+  [
+   "ola",
+   "Walungge",
+   "Deva",
+   "ola",
+   "additional"
+  ],
+  [
+   "ola",
+   "Walungge",
+   "Tibt",
+   "ola-Tibt",
+   "additional"
+  ],
+  [
+   "omp",
+   "Old Manipuri",
+   "Mtei",
+   "omp",
+   "primary"
+  ],
+  [
+   "omr",
+   "Old Marathi",
+   "Modi",
+   "omr",
+   "primary"
+  ],
+  [
+   "onp",
+   "Sartang",
+   "Latn",
+   "onp",
+   "primary"
+  ],
+  [
+   "onp",
+   "Sartang",
+   "Deva",
+   "onp-Deva",
+   "primary"
+  ],
+  [
+   "oon",
+   "Öñge",
+   "Deva",
+   "oon",
+   "primary"
+  ],
+  [
+   "ori",
+   "Oriya (macrolanguage)",
+   "Orya",
+   "or",
+   "primary"
+  ],
+  [
+   "ori",
+   "Oriya (macrolanguage)",
+   "Brai",
+   "or-Brai",
+   "primary"
+  ],
+  [
+   "ort",
+   "Oriya, Adivasi",
+   "Telu",
+   "ort",
+   "primary"
+  ],
+  [
+   "oty",
+   "Old Tamil",
+   "Gran",
+   "oty",
+   "primary"
+  ],
+  [
+   "pan",
+   "Punjabi, Eastern",
+   "Guru",
+   "pa",
+   "primary"
+  ],
+  [
+   "pan",
+   "Punjabi, Eastern",
+   "Khoj",
+   "pa-Khoj",
+   "primary"
+  ],
+  [
+   "pan",
+   "Punjabi, Eastern",
+   "Mahj",
+   "pa-Mahj",
+   "primary"
+  ],
+  [
+   "pan",
+   "Punjabi, Eastern",
+   "Arab",
+   "pa-PK",
+   "additional"
+  ],
+  [
+   "pbv",
+   "Pnar",
+   "Latn",
+   "pbv",
+   "primary"
+  ],
+  [
+   "pcf",
+   "Paliyan",
+   "Mlym",
+   "pcf",
+   "primary"
+  ],
+  [
+   "pcg",
+   "Paniya",
+   "Mlym",
+   "pcg",
+   "primary"
+  ],
+  [
+   "pcg",
+   "Paniya",
+   "Knda",
+   "pcg-Knda",
+   "primary"
+  ],
+  [
+   "pcg",
+   "Paniya",
+   "Taml",
+   "pcg-Taml",
+   "primary"
+  ],
+  [
+   "pch",
+   "Pardhan",
+   "Deva",
+   "pch",
+   "primary"
+  ],
+  [
+   "pci",
+   "Duruwa",
+   "Deva",
+   "pci",
+   "primary"
+  ],
+  [
+   "pci",
+   "Duruwa",
+   "Orya",
+   "pci-Orya",
+   "primary"
+  ],
+  [
+   "pcj",
+   "Parenga",
+   "Telu",
+   "pcj",
+   "primary"
+  ],
+  [
+   "pck",
+   "Chin, Paite",
+   "Latn",
+   "pck",
+   "primary"
+  ],
+  [
+   "pcl",
+   "Pardhi",
+   "Zyyy",
+   "pcl",
+   "primary"
+  ],
+  [
+   "peg",
+   "Pengo",
+   "Orya",
+   "peg",
+   "primary"
+  ],
+  [
+   "pgg",
+   "Pangwali",
+   "Deva",
+   "pgg",
+   "primary"
+  ],
+  [
+   "phd",
+   "Phudagi",
+   "Deva",
+   "phd",
+   "primary"
+  ],
+  [
+   "phk",
+   "Phake",
+   "Mymr",
+   "phk",
+   "primary"
+  ],
+  [
+   "phr",
+   "Pahari-Potwari",
+   "Arab",
+   "phr",
+   "additional"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Deva",
+   "pi",
+   "primary"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Brah",
+   "pi-Brah",
+   "primary"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Khar",
+   "pi-Khar",
+   "primary"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Khmr",
+   "pi-Khmr",
+   "additional"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Mymr",
+   "pi-MM",
+   "additional"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Sinh",
+   "pi-Sinh",
+   "additional"
+  ],
+  [
+   "pli",
+   "Pali",
+   "Thai",
+   "pi-Thai",
+   "additional"
+  ],
+  [
+   "pka",
+   "Ardhamāgadhī Prākrit",
+   "Brah",
+   "pka",
+   "primary"
+  ],
+  [
+   "pkh",
+   "Pangkhua",
+   "Latn",
+   "pkh",
+   "additional"
+  ],
+  [
+   "pkh",
+   "Pangkhua",
+   "Deva",
+   "pkh-Deva",
+   "additional"
+  ],
+  [
+   "pkr",
+   "Kurumba, Attapady",
+   "Mlym",
+   "pkr",
+   "primary"
+  ],
+  [
+   "pmh",
+   "Māhārāṣṭri Prākrit",
+   "Brah",
+   "pmh",
+   "primary"
+  ],
+  [
+   "pmx",
+   "Naga, Poumai",
+   "Latn",
+   "pmx",
+   "primary"
+  ],
+  [
+   "prx",
+   "Purig",
+   "Arab",
+   "prx",
+   "primary"
+  ],
+  [
+   "prx",
+   "Purig",
+   "Tibt",
+   "prx-Tibt",
+   "primary"
+  ],
+  [
+   "pus",
+   "Pushto",
+   "Arab",
+   "ps",
+   "additional"
+  ],
+  [
+   "psu",
+   "Sauraseni Prākrit",
+   "Brah",
+   "psu",
+   "primary"
+  ],
+  [
+   "psu",
+   "Sauraseni Prākrit",
+   "Deva",
+   "psu-Deva",
+   "primary"
+  ],
+  [
+   "por",
+   "Portuguese",
+   "Latn",
+   "pt",
+   "additional"
+  ],
+  [
+   "por",
+   "Portuguese",
+   "Brai",
+   "pt-Brai",
+   "additional"
+  ],
+  [
+   "ptq",
+   "Pattapu",
+   "Zyyy",
+   "ptq",
+   "primary"
+  ],
+  [
+   "pty",
+   "Pathiya",
+   "Zyyy",
+   "pty",
+   "primary"
+  ],
+  [
+   "pub",
+   "Purum",
+   "Latn",
+   "pub",
+   "primary"
+  ],
+  [
+   "pwr",
+   "Powari",
+   "Deva",
+   "pwr",
+   "primary"
+  ],
+  [
+   "rab",
+   "Chamling",
+   "Deva",
+   "rab",
+   "additional"
+  ],
+  [
+   "rah",
+   "Rabha",
+   "Beng",
+   "rah",
+   "primary"
+  ],
+  [
+   "rah",
+   "Rabha",
+   "Latn",
+   "rah-Latn",
+   "primary"
+  ],
+  [
+   "raj",
+   "Rajasthani",
+   "Deva",
+   "raj",
+   "primary"
+  ],
+  [
+   "raj",
+   "Rajasthani",
+   "Latn",
+   "raj-Latn",
+   "primary"
+  ],
+  [
+   "ral",
+   "Ralte",
+   "Zyyy",
+   "ral",
+   "primary"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw",
+   "additional"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw-x-daruzerw",
+   "additional"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw-x-longmin",
+   "additional"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw-x-longmis",
+   "additional"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw-x-tangsare",
+   "additional"
+  ],
+  [
+   "raw",
+   "Rawang",
+   "Latn",
+   "raw-x-tangsarw",
+   "additional"
+  ],
+  [
+   "rei",
+   "Reli",
+   "Orya",
+   "rei",
+   "primary"
+  ],
+  [
+   "rei",
+   "Reli",
+   "Telu",
+   "rei-Telu",
+   "primary"
+  ],
+  [
+   "rgk",
+   "Rangkas",
+   "Zyyy",
+   "rgk",
+   "primary"
+  ],
+  [
+   "ria",
+   "Riang",
+   "Latn",
+   "ria",
+   "primary"
+  ],
+  [
+   "rkt",
+   "Rangpuri",
+   "Beng",
+   "rkt",
+   "additional"
+  ],
+  [
+   "rmt",
+   "Domari",
+   "Arab",
+   "rmt",
+   "additional"
+  ],
+  [
+   "rmz",
+   "Marma",
+   "Mymr",
+   "rmz",
+   "primary"
+  ],
+  [
+   "rnl",
+   "Ranglong",
+   "Latn",
+   "rnl",
+   "primary"
+  ],
+  [
+   "rnp",
+   "Rongpo",
+   "Zyyy",
+   "rnp",
+   "primary"
+  ],
+  [
+   "rtw",
+   "Rathawi",
+   "Deva",
+   "rtw",
+   "primary"
+  ],
+  [
+   "ruh",
+   "Ruga",
+   "Zyyy",
+   "ruh",
+   "primary"
+  ],
+  [
+   "rwr",
+   "Marwari",
+   "Deva",
+   "rwr",
+   "primary"
+  ],
+  [
+   "rwr",
+   "Marwari",
+   "Kthi",
+   "rwr-Kthi",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Deva",
+   "sa",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Bhks",
+   "sa-Bhks",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Gran",
+   "sa-Gran",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Kawi",
+   "sa-Kawi",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Khar",
+   "sa-Khar",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Latn",
+   "sa-Latn",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Modi",
+   "sa-Modi",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Mong",
+   "sa-Mong",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Mymr",
+   "sa-Mymr",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Nand",
+   "sa-Nand",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Newa",
+   "sa-Newa",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Shrd",
+   "sa-Shrd",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Sidd",
+   "sa-Sidd",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Sinh",
+   "sa-Sinh",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Soyo",
+   "sa-Soyo",
+   "primary"
+  ],
+  [
+   "san",
+   "Sanskrit",
+   "Tirh",
+   "sa-Tirh",
+   "primary"
+  ],
+  [
+   "sat",
+   "Santhali",
+   "Olck",
+   "sat",
+   "primary"
+  ],
+  [
+   "sat",
+   "Santhali",
+   "Beng",
+   "sat-Beng",
+   "primary"
+  ],
+  [
+   "sat",
+   "Santhali",
+   "Deva",
+   "sat-Deva",
+   "additional"
+  ],
+  [
+   "sat",
+   "Santhali",
+   "Latn",
+   "sat-Latn",
+   "primary"
+  ],
+  [
+   "sat",
+   "Santhali",
+   "Orya",
+   "sat-Orya",
+   "primary"
+  ],
+  [
+   "saz",
+   "Sourashtra",
+   "Saur",
+   "saz",
+   "primary"
+  ],
+  [
+   "saz",
+   "Sourashtra",
+   "Deva",
+   "saz-Deva",
+   "primary"
+  ],
+  [
+   "saz",
+   "Sourashtra",
+   "Taml",
+   "saz-Taml",
+   "primary"
+  ],
+  [
+   "saz",
+   "Sourashtra",
+   "Telu",
+   "saz-Telu",
+   "primary"
+  ],
+  [
+   "sbu",
+   "Stod Bhoti",
+   "Tibt",
+   "sbu",
+   "primary"
+  ],
+  [
+   "sbu",
+   "Stod Bhoti",
+   "Deva",
+   "sbu-Deva",
+   "primary"
+  ],
+  [
+   "sch",
+   "Sakachep",
+   "Latn",
+   "sch",
+   "primary"
+  ],
+  [
+   "sck",
+   "Sadri",
+   "Deva",
+   "sck",
+   "primary"
+  ],
+  [
+   "sck",
+   "Sadri",
+   "Beng",
+   "sck-Beng",
+   "primary"
+  ],
+  [
+   "scl",
+   "Shina",
+   "Arab",
+   "scl-IN",
+   "primary"
+  ],
+  [
+   "scu",
+   "Shumcho",
+   "Takr",
+   "scu",
+   "primary"
+  ],
+  [
+   "snd",
+   "Sindhi",
+   "Arab",
+   "sd",
+   "additional"
+  ],
+  [
+   "snd",
+   "Sindhi",
+   "Guru",
+   "sd-Guru",
+   "primary"
+  ],
+  [
+   "snd",
+   "Sindhi",
+   "Deva",
+   "sd-IN",
+   "primary"
+  ],
+  [
+   "snd",
+   "Sindhi",
+   "Khoj",
+   "sd-Khoj",
+   "primary"
+  ],
+  [
+   "snd",
+   "Sindhi",
+   "Sind",
+   "sd-Sind",
+   "primary"
+  ],
+  [
+   "sdp",
+   "Sherdukpen",
+   "Zyyy",
+   "sdp",
+   "primary"
+  ],
+  [
+   "sgj",
+   "Surgujia",
+   "Deva",
+   "sgj",
+   "primary"
+  ],
+  [
+   "sgp",
+   "Singpho",
+   "Latn",
+   "sgp",
+   "primary"
+  ],
+  [
+   "shl",
+   "Shendu",
+   "Zyyy",
+   "shl",
+   "primary"
+  ],
+  [
+   "sii",
+   "Shom Peng",
+   "Latn",
+   "sii",
+   "primary"
+  ],
+  [
+   "sip",
+   "Sikkimese",
+   "Tibt",
+   "sip",
+   "primary"
+  ],
+  [
+   "sjl",
+   "Miji",
+   "Latn",
+   "sjl",
+   "primary"
+  ],
+  [
+   "sjp",
+   "Surjapuri",
+   "Deva",
+   "sjp",
+   "primary"
+  ],
+  [
+   "sjp",
+   "Surjapuri",
+   "Beng",
+   "sjp-Beng",
+   "primary"
+  ],
+  [
+   "skr",
+   "Saraiki",
+   "Arab",
+   "skr",
+   "additional"
+  ],
+  [
+   "skr",
+   "Saraiki",
+   "Deva",
+   "skr-Deva",
+   "additional"
+  ],
+  [
+   "skr",
+   "Saraiki",
+   "Guru",
+   "skr-Guru",
+   "additional"
+  ],
+  [
+   "skr",
+   "Saraiki",
+   "Khoj",
+   "skr-Khoj",
+   "additional"
+  ],
+  [
+   "skr",
+   "Saraiki",
+   "Mult",
+   "skr-Mult",
+   "primary"
+  ],
+  [
+   "sle",
+   "Sholaga",
+   "Knda",
+   "sle",
+   "primary"
+  ],
+  [
+   "sle",
+   "Sholaga",
+   "Taml",
+   "sle-Taml",
+   "primary"
+  ],
+  [
+   "smt",
+   "Simte",
+   "Latn",
+   "smt",
+   "primary"
+  ],
+  [
+   "smv",
+   "Samvedi",
+   "Zyyy",
+   "smv",
+   "primary"
+  ],
+  [
+   "spt",
+   "Spiti Bhoti",
+   "Tibt",
+   "spt",
+   "primary"
+  ],
+  [
+   "spv",
+   "Sambalpuri",
+   "Orya",
+   "spv",
+   "primary"
+  ],
+  [
+   "srb",
+   "Sora",
+   "Sora",
+   "srb",
+   "primary"
+  ],
+  [
+   "srb",
+   "Sora",
+   "Latn",
+   "srb-Latn",
+   "primary"
+  ],
+  [
+   "srb",
+   "Sora",
+   "Orya",
+   "srb-Orya",
+   "primary"
+  ],
+  [
+   "srb",
+   "Sora",
+   "Telu",
+   "srb-Telu",
+   "primary"
+  ],
+  [
+   "srx",
+   "Sirmauri",
+   "Deva",
+   "srx",
+   "primary"
+  ],
+  [
+   "srx",
+   "Sirmauri",
+   "Takr",
+   "srx-Takr",
+   "primary"
+  ],
+  [
+   "ssi",
+   "Sansi",
+   "Zyyy",
+   "ssi",
+   "primary"
+  ],
+  [
+   "ssk",
+   "Sunam",
+   "Zyyy",
+   "ssk",
+   "primary"
+  ],
+  [
+   "std",
+   "Sentinel",
+   "Latn",
+   "std",
+   "primary"
+  ],
+  [
+   "suv",
+   "Puroik",
+   "Latn",
+   "suv",
+   "primary"
+  ],
+  [
+   "suv",
+   "Puroik",
+   "Beng",
+   "suv-Beng",
+   "primary"
+  ],
+  [
+   "suv",
+   "Puroik",
+   "Deva",
+   "suv-Deva",
+   "primary"
+  ],
+  [
+   "swv",
+   "Shekhawati",
+   "Deva",
+   "swv",
+   "primary"
+  ],
+  [
+   "syc",
+   "Syriac",
+   "Syrc",
+   "syc",
+   "additional"
+  ],
+  [
+   "syl",
+   "Sylheti",
+   "Beng",
+   "syl",
+   "additional"
+  ],
+  [
+   "syl",
+   "Sylheti",
+   "Latn",
+   "syl-Latn",
+   "additional"
+  ],
+  [
+   "syl",
+   "Sylheti",
+   "Sylo",
+   "syl-Sylo",
+   "additional"
+  ],
+  [
+   "tam",
+   "Tamil",
+   "Taml",
+   "ta",
+   "primary"
+  ],
+  [
+   "tam",
+   "Tamil",
+   "Arab",
+   "ta-Arab",
+   "primary"
+  ],
+  [
+   "tam",
+   "Tamil",
+   "Brai",
+   "ta-Brai",
+   "primary"
+  ],
+  [
+   "tam",
+   "Tamil",
+   "Latn",
+   "ta-Latn",
+   "primary"
+  ],
+  [
+   "taj",
+   "Tamang, Eastern",
+   "Deva",
+   "taj",
+   "additional"
+  ],
+  [
+   "taj",
+   "Tamang, Eastern",
+   "Tibt",
+   "taj-Tibt",
+   "additional"
+  ],
+  [
+   "taj",
+   "Tamang, Eastern",
+   "Tibt",
+   "taj-Tibt-x-tamhig",
+   "additional"
+  ],
+  [
+   "tcx",
+   "Toda",
+   "Taml",
+   "tcx",
+   "primary"
+  ],
+  [
+   "tcy",
+   "Tulu",
+   "Tutg",
+   "tcy-Tutg",
+   "primary"
+  ],
+  [
+   "tcz",
+   "Chin, Thado",
+   "Latn",
+   "tcz",
+   "primary"
+  ],
+  [
+   "tdb",
+   "Panchpargania",
+   "Deva",
+   "tdb",
+   "primary"
+  ],
+  [
+   "tdb",
+   "Panchpargania",
+   "Beng",
+   "tdb-Beng",
+   "primary"
+  ],
+  [
+   "tdb",
+   "Panchpargania",
+   "Kthi",
+   "tdb-Kthi",
+   "primary"
+  ],
+  [
+   "tdh",
+   "Thulung",
+   "Deva",
+   "tdh",
+   "additional"
+  ],
+  [
+   "tel",
+   "Telugu",
+   "Telu",
+   "te",
+   "primary"
+  ],
+  [
+   "tel",
+   "Telugu",
+   "Brai",
+   "te-Brai",
+   "primary"
+  ],
+  [
+   "tef",
+   "Teressa",
+   "Latn",
+   "tef",
+   "primary"
+  ],
+  [
+   "tgj",
+   "Tagin",
+   "Latn",
+   "tgj",
+   "primary"
+  ],
+  [
+   "the",
+   "Tharu, Central",
+   "Deva",
+   "the",
+   "additional"
+  ],
+  [
+   "thf",
+   "Thangmi",
+   "Deva",
+   "thf",
+   "additional"
+  ],
+  [
+   "thl",
+   "Tharu, Dangaura",
+   "Deva",
+   "thl",
+   "additional"
+  ],
+  [
+   "thn",
+   "Thachanadan",
+   "Zyyy",
+   "thn",
+   "primary"
+  ],
+  [
+   "thq",
+   "Tharu, Mid-Eastern",
+   "Deva",
+   "thq",
+   "additional"
+  ],
+  [
+   "thr",
+   "Tharu, Rana",
+   "Deva",
+   "thr",
+   "additional"
+  ],
+  [
+   "tkb",
+   "Buksa",
+   "Deva",
+   "tkb",
+   "primary"
+  ],
+  [
+   "tkt",
+   "Tharu, Kathariya",
+   "Deva",
+   "tkt",
+   "additional"
+  ],
+  [
+   "tpq",
+   "Kinnauri, Chhoyul",
+   "Zyyy",
+   "tpq",
+   "primary"
+  ],
+  [
+   "trd",
+   "Turi",
+   "Zyyy",
+   "trd",
+   "primary"
+  ],
+  [
+   "tro",
+   "Naga, Tarao",
+   "Latn",
+   "tro",
+   "primary"
+  ],
+  [
+   "trp",
+   "Kok Borok",
+   "Latn",
+   "trp",
+   "primary"
+  ],
+  [
+   "trp",
+   "Kok Borok",
+   "Beng",
+   "trp-Beng",
+   "primary"
+  ],
+  [
+   "try",
+   "Turung",
+   "Latn",
+   "try",
+   "primary"
+  ],
+  [
+   "tsj",
+   "Tshangla",
+   "Tibt",
+   "tsj",
+   "additional"
+  ],
+  [
+   "tvt",
+   "Naga, Tutsa",
+   "Latn",
+   "tvt",
+   "primary"
+  ],
+  [
+   "twm",
+   "Monpa, Tawang",
+   "Tibt",
+   "twm",
+   "primary"
+  ],
+  [
+   "twm",
+   "Monpa, Tawang",
+   "Deva",
+   "twm-Deva",
+   "primary"
+  ],
+  [
+   "twm",
+   "Monpa, Tawang",
+   "Latn",
+   "twm-Latn",
+   "primary"
+  ],
+  [
+   "txo",
+   "Toto",
+   "Toto",
+   "txo",
+   "primary"
+  ],
+  [
+   "txo",
+   "Toto",
+   "Beng",
+   "txo-Beng",
+   "primary"
+  ],
+  [
+   "txo",
+   "Toto",
+   "Deva",
+   "txo-Deva",
+   "primary"
+  ],
+  [
+   "udg",
+   "Muduga",
+   "Mlym",
+   "udg",
+   "primary"
+  ],
+  [
+   "uig",
+   "Uyghur",
+   "Arab",
+   "ug",
+   "additional"
+  ],
+  [
+   "uig",
+   "Uyghur",
+   "Cyrl",
+   "ug-KZ",
+   "additional"
+  ],
+  [
+   "uig",
+   "Uyghur",
+   "Latn",
+   "ug-Latn",
+   "additional"
+  ],
+  [
+   "uki",
+   "Kui",
+   "Orya",
+   "uki",
+   "primary"
+  ],
+  [
+   "ull",
+   "Ullatan",
+   "Zyyy",
+   "ull",
+   "primary"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Beng",
+   "unr",
+   "primary"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Latn",
+   "unr-Latn",
+   "primary"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Deva",
+   "unr-NP",
+   "additional"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Nagm",
+   "unr-Nagm",
+   "additional"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Onao",
+   "unr-Onao",
+   "primary"
+  ],
+  [
+   "unr",
+   "Mundari",
+   "Orya",
+   "unr-Orya",
+   "primary"
+  ],
+  [
+   "unx",
+   "Munda",
+   "Beng",
+   "unx",
+   "primary"
+  ],
+  [
+   "unx",
+   "Munda",
+   "Deva",
+   "unx-Deva",
+   "primary"
+  ],
+  [
+   "unx",
+   "Munda",
+   "Orya",
+   "unx-Orya",
+   "primary"
+  ],
+  [
+   "urd",
+   "Urdu",
+   "Brai",
+   "ur-Brai",
+   "additional"
+  ],
+  [
+   "urd",
+   "Urdu",
+   "Deva",
+   "ur-Deva",
+   "primary"
+  ],
+  [
+   "urd",
+   "Urdu",
+   "Arab",
+   "ur-IN",
+   "primary"
+  ],
+  [
+   "urd",
+   "Urdu",
+   "Kthi",
+   "ur-Kthi",
+   "primary"
+  ],
+  [
+   "url",
+   "Urali",
+   "Zyyy",
+   "url",
+   "primary"
+  ],
+  [
+   "vaa",
+   "Vaagri Booli",
+   "Taml",
+   "vaa",
+   "primary"
+  ],
+  [
+   "vah",
+   "Varhadi-Nagpuri",
+   "Deva",
+   "vah",
+   "primary"
+  ],
+  [
+   "vap",
+   "Vaiphei",
+   "Latn",
+   "vap",
+   "primary"
+  ],
+  [
+   "vas",
+   "Vasavi",
+   "Deva",
+   "vas",
+   "primary"
+  ],
+  [
+   "vas",
+   "Vasavi",
+   "Gujr",
+   "vas-Gujr",
+   "primary"
+  ],
+  [
+   "vav",
+   "Varli",
+   "Deva",
+   "vav",
+   "primary"
+  ],
+  [
+   "vav",
+   "Varli",
+   "Gujr",
+   "vav-Gujr",
+   "primary"
+  ],
+  [
+   "vis",
+   "Vishavan",
+   "Zyyy",
+   "vis",
+   "primary"
+  ],
+  [
+   "vjk",
+   "Bajjika",
+   "Deva",
+   "vjk",
+   "primary"
+  ],
+  [
+   "vkp",
+   "Korlai Portuguese Creole",
+   "Latn",
+   "vkp",
+   "primary"
+  ],
+  [
+   "vkp",
+   "Korlai Portuguese Creole",
+   "Deva",
+   "vkp-Deva",
+   "primary"
+  ],
+  [
+   "vmd",
+   "Koraga, Mudu",
+   "Knda",
+   "vmd",
+   "primary"
+  ],
+  [
+   "wbq",
+   "Waddar",
+   "Telu",
+   "wbq",
+   "primary"
+  ],
+  [
+   "wbq",
+   "Waddar",
+   "Arab",
+   "wbq-Arab",
+   "primary"
+  ],
+  [
+   "wbr",
+   "Wagdi",
+   "Deva",
+   "wbr",
+   "primary"
+  ],
+  [
+   "wbs",
+   "West Bengal Sign Language",
+   "Zxxx",
+   "wbs",
+   "primary"
+  ],
+  [
+   "wkb",
+   "Kumbaran",
+   "Zyyy",
+   "wkb",
+   "primary"
+  ],
+  [
+   "wkl",
+   "Kalanadi",
+   "Zyyy",
+   "wkl",
+   "primary"
+  ],
+  [
+   "wku",
+   "Kunduvadi",
+   "Zyyy",
+   "wku",
+   "primary"
+  ],
+  [
+   "wry",
+   "Merwari",
+   "Zyyy",
+   "wry",
+   "primary"
+  ],
+  [
+   "wsg",
+   "Gondi, Adilabad",
+   "Telu",
+   "wsg",
+   "primary"
+  ],
+  [
+   "wsg",
+   "Gondi, Adilabad",
+   "Deva",
+   "wsg-Deva",
+   "primary"
+  ],
+  [
+   "wsg",
+   "Gondi, Adilabad",
+   "Gong",
+   "wsg-Gong",
+   "primary"
+  ],
+  [
+   "wsg",
+   "Gondi, Adilabad",
+   "Gonm",
+   "wsg-Gonm",
+   "primary"
+  ],
+  [
+   "wtm",
+   "Mewati",
+   "Deva",
+   "wtm",
+   "primary"
+  ],
+  [
+   "xac",
+   "Kachari",
+   "Zyyy",
+   "xac",
+   "primary"
+  ],
+  [
+   "xis",
+   "Kisan",
+   "Orya",
+   "xis",
+   "primary"
+  ],
+  [
+   "xnr",
+   "Kangri",
+   "Deva",
+   "xnr",
+   "primary"
+  ],
+  [
+   "xnr",
+   "Kangri",
+   "Takr",
+   "xnr-Takr",
+   "primary"
+  ],
+  [
+   "xns",
+   "Kanashi",
+   "Zyyy",
+   "xns",
+   "primary"
+  ],
+  [
+   "xsr",
+   "Sherpa",
+   "Deva",
+   "xsr",
+   "additional"
+  ],
+  [
+   "xsr",
+   "Sherpa",
+   "Tibt",
+   "xsr-Tibt",
+   "additional"
+  ],
+  [
+   "xtr",
+   "Early Tripuri",
+   "Zyyy",
+   "xtr",
+   "primary"
+  ],
+  [
+   "xua",
+   "Kurumba, Alu",
+   "Taml",
+   "xua",
+   "primary"
+  ],
+  [
+   "xub",
+   "Kurumba, Betta",
+   "Taml",
+   "xub",
+   "primary"
+  ],
+  [
+   "xub",
+   "Kurumba, Betta",
+   "Knda",
+   "xub-Knda",
+   "primary"
+  ],
+  [
+   "xub",
+   "Kurumba, Betta",
+   "Mlym",
+   "xub-Mlym",
+   "primary"
+  ],
+  [
+   "xuj",
+   "Kurumba, Jennu",
+   "Taml",
+   "xuj",
+   "primary"
+  ],
+  [
+   "ybh",
+   "Yakkha",
+   "Deva",
+   "ybh",
+   "additional"
+  ],
+  [
+   "yea",
+   "Ravula",
+   "Mlym",
+   "yea",
+   "primary"
+  ],
+  [
+   "yea",
+   "Ravula",
+   "Knda",
+   "yea-Knda",
+   "primary"
+  ],
+  [
+   "yeu",
+   "Yerukula",
+   "Telu",
+   "yeu",
+   "primary"
+  ],
+  [
+   "yhd",
+   "Arabic, Judeo-Iraqi",
+   "Hebr",
+   "yhd",
+   "additional"
+  ],
+  [
+   "yim",
+   "Naga, Yimchungru",
+   "Latn",
+   "yim",
+   "primary"
+  ],
+  [
+   "ymr",
+   "Malasar",
+   "Zyyy",
+   "ymr",
+   "primary"
+  ],
+  [
+   "zau",
+   "Zangskari",
+   "Tibt",
+   "zau",
+   "primary"
+  ],
+  [
+   "zau",
+   "Zangskari",
+   "Arab",
+   "zau-Arab",
+   "primary"
+  ],
+  [
+   "zkr",
+   "Zakhring",
+   "Zyyy",
+   "zkr",
+   "additional"
+  ],
+  [
+   "zom",
+   "Zou",
+   "Latn",
+   "zom",
+   "primary"
+  ],
+  [
+   "zrg",
+   "Mirgan",
+   "Orya",
+   "zrg",
+   "primary"
+  ],
+  [
+   "zrg",
+   "Mirgan",
+   "Telu",
+   "zrg-Telu",
+   "primary"
+  ],
+  [
+   "zyp",
+   "Chin, Zyphe",
+   "Latn",
+   "zyp",
+   "additional"
+  ]
+ ],
+ "date": "2026-06-09",
+ "sha256": {
+  "languages.csv": "ecadbfd440f3d0c28182f676b7e49c6e38fd3d40774c7ae3d90bf28ca137fe90",
+  "codes.csv": "64b1d63ec83a91067cb255df76376e83f4e0be66c0e48b120ce237b74b3fd80a",
+  "values.csv": "f7f39813ed2ff80f71172a1f962b7ac19fb5306ac8aea55af168ad1219e330d7",
+  "langtags.json": "b4976f2cb0d000a4c1671e72c41c71d0530f9be36092831566330d76db52d57f"
+ }
+}

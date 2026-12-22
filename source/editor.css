@@ -1,0 +1,83 @@
+#home,#tester{scroll-margin-top:12rem}
+header h1 a{color:inherit;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem}
+header nav a{font-size:15px;font-weight:550;text-underline-offset:.3em;text-decoration-color:#85a39a}
+header nav a{color:var(--pine)}
+header nav a:hover,header nav a[aria-current]{color:var(--clay);text-decoration-color:currentColor}
+header nav a[aria-current]{text-decoration-thickness:2px}
+/* The writing area stays independent of the changing sample above it. */
+#document,#compare{scroll-margin-top:18px}
+#document{margin-top:19px}
+.docHead{margin-bottom:11px}
+#example,.place{background:transparent;color:var(--pine);font-size:14px;border-color:transparent;padding:5px 8px}
+#example:hover,.place:hover{background:var(--soft);border-color:var(--line)}
+#copy{background:transparent;color:var(--pine);border-color:#92afa4}
+#copy:hover{background:var(--soft)}
+button:disabled,button:disabled:hover{cursor:default;opacity:.5}
+.sheet{border:1px solid #98aea4;border-radius:8px;background:#fff}
+.docToolbar{padding:11px 15px;background:#eff3ec;border-bottom:1px solid var(--line);border-radius:7px 7px 0 0}
+.docToolbar button,.docToolbar select{background:#fff;min-height:36px}
+.docToolbar button:not(:disabled):hover{background:#e3ebe3}
+.docToolbar button.primary{background:var(--pine)}
+.docToolbar button.primary:not(:disabled):hover{background:#0c4236}
+.docToolbar .ctl{gap:7px}
+#docFont{min-width:13rem;max-width:100%;margin-right:7px}
+/* The open list floats across the sheet, leaving the selected words in place. */
+#tester .ctl,.docToolbar .ctl{min-width:0;max-width:100%}
+.fontPicker{position:relative;flex:0 1 18.5rem;width:18.5rem;min-width:0;max-width:100%;color:var(--ink)}
+.fontPicker input{display:block;width:100%;height:39px;border:1px solid #92afa4;border-radius:6px;background:white;color:inherit;font:15px/1.35 system-ui,sans-serif;padding:0 34px;text-overflow:ellipsis}
+.fontPicker input:hover{border-color:var(--pine)}
+.fontPicker input:focus{border-color:var(--pine);outline:2px solid var(--pine);outline-offset:1px}
+.fontPicker input::placeholder{color:#536b64;opacity:1}
+.searchIcon{position:absolute;left:10px;top:11px;pointer-events:none;color:var(--pine)}
+.fontPicker button.showFonts{position:absolute;right:1px;top:1px;height:37px;width:33px;padding:0;background:none;border:0;border-radius:0 5px 5px 0;color:var(--pine)}
+.fontPicker button.showFonts:hover{background:var(--soft)}
+.showFonts:after{content:"";display:block;margin:0 auto 3px;width:7px;height:7px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.6px 1.6px 0}
+.showFonts[aria-expanded=true]:after{transform:rotate(225deg);margin:3px auto 0}
+.fontPopup{position:absolute;top:calc(100% + 6px);left:0;width:100%;z-index:10;padding:4px;background:#fff;border:1px solid #9ab1a7;border-radius:8px;box-shadow:0 6px 22px #123e3626}
+.fontPopup.above{bottom:calc(100% + 6px);top:auto}
+.fontChoices{max-height:min(19rem,var(--available,45vh));overflow-y:auto;overscroll-behavior:contain;cursor:pointer}
+.fontChoices [role=option]{display:flex;gap:7px;align-items:center;padding:3px 8px 3px 3px;min-height:42px;border-radius:4px;font-size:14px;line-height:1.35}
+.fontChoices [role=option]:hover{background:#eff3ec}
+.fontChoices [aria-selected=true]{background:#dcece3;box-shadow:inset 3px 0 var(--pine)}
+.fontGlyph{flex:0 0 38px;text-align:center;color:var(--pine);font-size:21px;line-height:1.65}
+.fontName{overflow-wrap:anywhere}
+.fontCode{margin-left:auto;font:11px/1.2 var(--mono);color:var(--muted)}
+.fontChoices [data-current] .fontName{font-weight:650}
+.noFonts{padding:12px;color:var(--muted);font-size:14px}
+.visuallyHidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(forced-colors:active){.fontChoices [aria-selected=true]{outline:2px solid Highlight;outline-offset:-2px}}
+#paper{position:relative;display:block;background:white;color:#152b27;min-height:170px;max-height:64vh;overflow:auto;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;cursor:text;caret-color:var(--pine);padding:18px clamp(16px,2.4vw,32px);font:normal clamp(25px,2.75vw,34px)/1.95 system-ui,sans-serif}
+#paper:focus{outline:2px solid var(--pine);outline-offset:-2px}
+#paper:empty::before{content:attr(data-placeholder);position:absolute;color:#717e79;pointer-events:none;font:italic 22px/2.55 var(--serif)}
+#paper ::selection,#paper::selection{background:#c1e2d3;color:#102821}
+.docFoot{border-top:1px solid #e5eae5;padding:9px 16px;color:var(--muted);font-size:13px}
+#docStats{white-space:nowrap}
+#docStatus{color:var(--pine);font-weight:500}
+#docHelp{margin-top:9px;padding-top:0;border:0;font-size:14px;color:var(--muted)}
+#grid article{display:flex;flex-direction:column}
+#grid .print{flex-grow:1}
+.place{align-self:flex-end;margin-top:3px;font-size:13px}
+@media(max-width:650px){
+ header nav{gap:14px}
+ header nav a{font-size:14px}
+ .docToolbar{padding:10px}
+ .docToolbar .ctl{flex:1 1 100%}
+ #docFont{min-width:0;max-width:calc(100% - 50px);flex-grow:1;margin-right:0}
+ .fontPicker{flex:1 1 17.5rem}
+ .fontPicker input{font-size:16px}
+ #tester .ctl:first-child{width:100%}
+ .fontChoices [role=option]{min-height:45px}
+ #document .cap{font-size:11px}
+ #paper{min-height:145px}
+ .docFoot{gap:4px;padding:8px 12px}
+ #tester .ctl{gap:7px}
+}
+@media(max-width:390px){.fontCode{display:none}}
+@media print{
+ body{margin:0;padding:0;background:white;max-width:none}
+ header,main>:not(#document),footer,#document>:not(.sheet),.sheet>:not(#paper){display:none!important}
+ #document,.sheet,#paper{margin:0;border:0;overflow:visible;resize:none;max-height:none;height:auto!important}
+ #paper{padding:0;outline:none!important;font-size:16pt}
+ #paper:empty::before{display:none}
+}
